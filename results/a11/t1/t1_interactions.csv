@@ -1,0 +1,235 @@
+dataset,experiment,backbone,name,arms,seeds,windows,subjects,metric,point,ci_lo,ci_hi
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_high,1.1112382629107993,-2.9494438006484502,5.555596227307276
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_low,6.027560479746317,3.7239807853377447,8.765675611624115
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_all,5.633440557960104,3.4411746818508178,8.15343287565266
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_high,0.6272007042253552,-4.234429464223772,5.12623187569162
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_low,8.168361932283146,5.305783501431587,11.610271280135155
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_all,7.563820215468573,4.749816767575431,10.859515539042466
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,slope_high,-0.06279153090050098,-0.5145505011161038,0.1201647253632119
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,spearman_high,-0.1914538250882131,-0.393654270303994,0.01728917751809343
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,kendall_high,-0.15769641596848047,-0.31694379363550995,-0.0006532784282503057
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,pearson_high,-0.0702493259721534,-0.34839553066111895,0.1442403796813162
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,AUROC,-0.09999849524497412,-0.167132479131304,-0.02905642881003032
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,hit_high,-0.03364632237871675,-0.09932108524160835,0.03054167905073275
+VIPL-HR,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_verified,5.633440557960104,3.4411746818508178,8.15343287565266
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_high,-0.7794038536776199,-3.3651401768804035,2.0269113647374906
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_low,9.18198500579651,7.467204395736262,10.999196337696413
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_all,8.383424288044159,6.7608757856950765,10.098192269082292
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_high,2.8526628521126765,-0.25171141847893846,5.732654767840716
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_low,11.912224452741407,9.710774918870515,14.371493886654651
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_all,11.185959258562283,9.05361769957518,13.567066478540731
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,slope_high,-0.026772348169438076,-0.39763745219771396,0.15574779025517357
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,spearman_high,-0.13369339560308868,-0.3286762187507144,0.044533594556377135
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,kendall_high,-0.1037633466460703,-0.24980428794790718,0.028979272706810236
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,pearson_high,0.0028890856097586273,-0.27772398868597853,0.2358515809103646
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,AUROC,-0.13082932492207286,-0.1767496838430029,-0.08413669290753407
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,hit_high,-0.025039123630672944,-0.08333333333333336,0.03213880174753167
+VIPL-HR,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_verified,8.383424288044159,6.7608757856950765,10.098192269082292
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_high,-1.4378324468085106,-5.437933346188761,2.774124687433137
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_low,4.382411287446504,1.9712353971307435,6.71605909501132
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_all,3.4077623960807597,1.339731691320751,5.524857753354052
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_high,2.3271276595744674,-2.8381849823279612,7.19874441964286
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_low,7.9657409058487865,3.9565851584894554,11.55300487243302
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_all,7.0215075712589075,3.0408054705109344,10.650351324559198
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,slope_high,-0.4309212044115682,-1.0115723974233481,0.04016980425346743
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,spearman_high,-0.1799797621105166,-0.3933604402309234,0.022333101205207585
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,kendall_high,-0.14351380529615496,-0.3039727796024431,0.010477175560414899
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,pearson_high,-0.21373004415441063,-0.46909311238192325,0.01976098875392421
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,AUROC,-0.07327993949879101,-0.1253129995686182,-0.016624582700681626
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,hit_high,-0.04964539007092198,-0.13146393776068252,0.03558844713339081
+MMPD-B,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_verified,3.4077623960807597,1.339731691320751,5.524857753354052
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_high,-2.6117852393617014,-5.633544921874999,0.7339325458108391
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_low,10.278564104850213,7.491901031793317,13.089184930514248
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_all,8.119966411817101,5.263706253775361,11.103352610977957
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_high,5.504072473404254,1.2546188575634056,8.782819578764505
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_low,12.877251248216831,9.51168157098195,16.181799408164395
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_all,11.642550289489312,8.434982171262922,14.801619250075259
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,slope_high,0.05221100623255343,-0.2788938875886889,0.6340491908707914
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,spearman_high,0.03412758316114965,-0.12691904814470217,0.21891941069126047
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,kendall_high,0.014898038599558891,-0.10972441443135947,0.14797991325647028
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,pearson_high,0.04983738480195565,-0.10713427435670289,0.2588455362365355
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,AUROC,-0.11116696681201794,-0.1685838843694983,-0.060121491219379035
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,hit_high,-0.04018912529550828,-0.1057888436609926,0.012111192978856385
+MMPD-B,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_verified,8.119966411817101,5.263706253775361,11.103352610977957
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_high,-2.1525593547077926,-6.481568822462378,2.4515637371111083
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_low,0.576376748251748,-2.542093676190044,3.5318199926595386
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_all,-0.5640741604477605,-3.4744405218010326,2.0747198485253757
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_high,5.7138418222402585,-0.8781995271381573,11.919661061803083
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_low,4.83500874125874,0.16574392229399532,10.741930360495859
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_all,5.202282267639077,0.5752868739313198,10.617693923926732
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,slope_high,0.015893259543146687,-0.4296211135669254,0.4855940545500804
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,spearman_high,0.02643537457737689,-0.14230098183185608,0.20257436134129148
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,kendall_high,0.024407230121604687,-0.11011555463108151,0.1668183829782994
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,pearson_high,0.06098253135647596,-0.09435565911492962,0.2393831265288038
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,AUROC,0.028605706162524353,-0.057110380344126924,0.1069828939422167
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,hit_high,-0.013257575757575746,-0.10169505937968404,0.0783077670723462
+MCD-rPPG test,T1,PhysNet,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1360,75,MAE_verified,-0.7104492187500004,-3.6881439644141727,2.013241959730321
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_high,-0.4232827719155841,-5.416899631286267,4.200072650205455
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_low,-1.0031960227272732,-4.827319719404451,2.794763679875047
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_all,-0.7608442164179096,-3.874342872647815,2.3756255433372604
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_high,3.3016056209415576,-3.521220402379502,10.447978827171355
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_low,4.77696131993007,-3.247064674148383,12.759458473122733
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_all,4.160394759158752,-2.911255730552887,11.254770849860726
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,slope_high,-0.17144229323748195,-0.5839874809388749,0.15750735448823183
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,spearman_high,-0.05231103984780557,-0.21555491364470236,0.10054210759767299
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,kendall_high,-0.03520217683992353,-0.16742060994805555,0.0940741764744373
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,pearson_high,-0.02473994127246869,-0.17531986013718354,0.11439232280460773
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,AUROC,-0.006439898485353017,-0.08134420433337836,0.06673208813260496
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,hit_high,-0.02299783549783548,-0.11354623903583974,0.07929107534085794
+MCD-rPPG test,T1,PhysNet,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1360,75,MAE_verified,-0.8685661764705888,-4.118505886007699,2.2901987453864305
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_high,6.237548904538342,1.4924930679984176,10.928147267444842
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_low,-1.9020660716721212,-4.388918841977416,0.678838375112706
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_all,-1.249548950884458,-3.4654390530002455,1.0940899455687891
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_high,-7.207306338028171,-12.57352146904078,-1.9129671895577274
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_low,-2.1454806413666105,-5.700361244724811,1.3892837107937075
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_all,-2.551264936958975,-6.042194370485072,0.9394143566776986
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,slope_high,-0.05906349935533934,-0.5650312312590147,0.08993724448629793
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,spearman_high,-0.2550278738763044,-0.5199715759909275,-0.026579097478275585
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,kendall_high,-0.20726465652878176,-0.4068192464638852,-0.03621309768777763
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,pearson_high,-0.10030539506269652,-0.4755773483329238,0.09479127914830379
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,AUROC,-0.0557919941910053,-0.12685546307216755,0.006889729009505036
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,hit_high,-0.09546165884194054,-0.16385787461051834,-0.03174381484437353
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_verified,-1.249548950884458,-3.4654390530002455,1.0940899455687891
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,MAE_high,12.494346635367764,7.5998467097744635,17.661988785571026
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,MAE_low,-7.7533197797326805,-9.445524210100835,-5.997157165217653
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,MAE_all,-6.130153446869905,-7.828620700897256,-4.35328150563146
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,signed_error_high,-16.19718309859155,-21.139433284777148,-11.16767061880507
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,signed_error_low,-11.233985014320787,-13.066939262338769,-9.405336227462184
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,signed_error_all,-11.631862768159577,-13.462383236975885,-9.784049476740512
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,slope_high,-0.16880338219384505,-0.6269978857467371,0.022079473338822427
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,spearman_high,-0.3875834290255602,-0.7243689829363038,-0.0617013179979622
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,kendall_high,-0.3090581386786778,-0.5612286754910831,-0.06839237886414024
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,pearson_high,-0.27037091679358993,-0.5898330311636545,-0.0812306164494976
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,AUROC,-0.07342051947985417,-0.14961372663201652,0.0001791137081841396
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,hit_high,-0.18466353677621283,-0.2744109701667841,-0.10096153846153848
+VIPL-HR,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,2657,107,MAE_verified,-6.130153446869905,-7.828620700897256,-4.35328150563146
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_high,-3.775349069148936,-8.42824211813092,1.1025947436951746
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_low,6.013173145506419,0.18847716567249814,10.688670005518912
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_all,4.374002560866983,-0.02315657633324671,8.589253788443383
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_high,3.5301695478723416,-3.623895359240877,10.812468833111701
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_low,8.72052202211127,1.302865179232379,14.654831189319562
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_all,7.851353733669835,0.6346729915419478,13.819672198525904
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,slope_high,0.08203627158778247,-0.2476197750457373,0.3686807850811663
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,spearman_high,0.056727898516289586,-0.13337068270401195,0.19461255210179576
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,kendall_high,0.04251672804164464,-0.1087428041487037,0.1551162916699521
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,pearson_high,0.058997801449710056,-0.09634646472050415,0.21222284866900443
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,AUROC,-0.07476991666750972,-0.15048607955296434,-0.0024905818841222385
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,hit_high,0.06323877068557919,-0.045460395460395486,0.1690013610315186
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_verified,4.374002560866983,-0.02315657633324671,8.589253788443383
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,MAE_high,4.699966755319149,1.6094383543790531,8.394003205895599
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,MAE_low,-0.5274273359486438,-5.097927616766761,3.3828154070923726
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,MAE_all,0.34794388361045137,-3.462301807348886,3.53481129293189
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,signed_error_high,-11.45694813829787,-18.743433057754512,-4.22795124051919
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,signed_error_low,-5.199881865192581,-10.459067279896075,-0.1980088346478883
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,signed_error_all,-6.247680374109265,-11.65642199862401,-1.0388731192532745
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,slope_high,0.02081431472561229,-0.4274390709268058,0.31169947938507886
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,spearman_high,0.026899395692555575,-0.21968808797782183,0.1924128915180974
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,kendall_high,0.018904715018425302,-0.16300363285943095,0.1391732421421382
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,pearson_high,0.06467282727993401,-0.1681406400874825,0.24047377624801805
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,AUROC,-0.09838106993386682,-0.16502374719569987,-0.04177973715737759
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,hit_high,0.0,-0.09668176473732022,0.07833154149388212
+MMPD-B,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1684,22,MAE_verified,0.34794388361045137,-3.462301807348886,3.53481129293189
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_high,1.5342811485389616,-1.8559317708664222,4.697788950358852
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_low,7.6595279720279725,-0.7402519235624924,14.397758355328168
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_all,5.0997233293758475,0.14936403929396624,9.159950314129137
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_high,0.729568283279221,-8.726682754308257,10.659707489881855
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_low,7.288024475524474,-5.7218537589132765,20.495342939573842
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_all,4.547177111601086,-6.357800634353912,15.869104637500413
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,slope_high,-0.0016107612220698276,-0.4571846429066241,0.4757461584732269
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,spearman_high,-0.016749407211739394,-0.18662384302723184,0.16061339857821919
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,kendall_high,-0.02906518893070927,-0.1635175016604813,0.10967633481867024
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,pearson_high,0.03634131144341006,-0.11313434607140302,0.2030731455849366
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,AUROC,-0.09574674063310427,-0.1930830872459326,0.0191452591201259
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,hit_high,-0.08928571428571429,-0.15813690853660156,-0.026368970372724572
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1360,75,MAE_verified,4.71335018382353,0.017292043399639995,8.56977693333811
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,MAE_high,0.41662439123376593,-3.2809085310298336,4.099119373587952
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,MAE_low,-6.583260489510491,-17.533089571220938,4.903704153431984
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,MAE_all,-3.65793546472185,-11.318451388443348,4.061986319987491
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,signed_error_high,-13.855139001623376,-24.06412790621445,-4.494783849699835
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,signed_error_low,-15.551245629370632,-30.07772595748396,3.2790464271898547
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,signed_error_all,-14.842424949118046,-26.962140276658747,-0.18947382862841697
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,slope_high,0.058357185970494586,-0.5661947714114222,0.6547405277039813
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,spearman_high,0.06665224913675523,-0.1536781534818721,0.3203892838854477
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,kendall_high,0.043359162123566,-0.14075877247302768,0.2593377151540355
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,pearson_high,0.05673450245584174,-0.14912589960162828,0.28291648989366097
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,AUROC,0.044481087094723426,-0.07962018302658187,0.17631337043621176
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1474,75,hit_high,-0.04329004329004326,-0.15525457479314725,0.0745294708369101
+MCD-rPPG test,T1,RhythmFormer,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),3,1360,75,MAE_verified,-3.297621783088235,-10.62604319692938,4.083577767283949
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_high,2.256560543818467,0.18777259130778481,4.537044832744301
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_low,-0.898490563625205,-1.5206434539240754,-0.3121364310244822
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_all,-0.6455639976163609,-1.2284363150431192,-0.07863096699877842
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_high,-2.654599471830987,-5.042333521549172,-0.5486061789772761
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_low,-2.100408525981997,-3.037719765318818,-1.0203816308156195
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,signed_error_all,-2.1448355758374102,-3.0490999312717006,-1.1266591728839792
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,slope_high,-0.03884666249061559,-0.26869783172119704,0.08340253064200717
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,spearman_high,-0.08175040165697636,-0.20423073024738522,0.03991573186227858
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,kendall_high,-0.06332136313144189,-0.15674714784387037,0.03382710436990897
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,pearson_high,-0.04709890148786374,-0.24714894965926337,0.08915546287054366
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,AUROC,-0.008185867340796885,-0.046030526259228176,0.026946329994106066
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,hit_high,-0.016431924882629078,-0.06602515206634199,0.02745953065134095
+VIPL-HR,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,2657,107,MAE_verified,-0.6455639976163609,-1.2284363150431192,-0.07863096699877842
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_high,1.4001662754303608,-1.2651994584891624,4.09062495975402
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_low,3.0830488355837455,2.0451470920922685,4.239618110191394
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_all,2.948139544912809,1.9588184654038125,3.9939420704023845
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_high,-0.37962147887324055,-3.5096176609848473,2.629862629894646
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_low,2.9313657170621936,1.2955693486037698,4.794324591830102
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,signed_error_all,2.6659384409108022,1.0605451231751568,4.491131845708571
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,slope_high,-0.021832097720318494,-0.2044381256078997,0.10190874067991552
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,spearman_high,-0.067157790496207,-0.20577330899309795,0.056374892120182735
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,kendall_high,-0.0563004118734264,-0.15998494865314525,0.04041752059797224
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,pearson_high,-0.040353573451801995,-0.22592538769131795,0.06746743956661806
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,AUROC,-0.06843145616744654,-0.11276440036254923,-0.022142274592604833
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,hit_high,0.003912363067292646,-0.03957557520946934,0.04748120529528516
+VIPL-HR,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,2657,107,MAE_verified,2.948139544912809,1.9588184654038125,3.9939420704023845
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_high,7.139295212765956,3.401383366170041,10.678336075910432
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_low,-0.7037936875891585,-2.1819746008228695,0.6613526403884653
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_all,0.6095976840855108,-1.0178259893960595,2.3234455637448477
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_high,-8.726728723404255,-12.693549888288508,-4.582806424611177
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_low,-3.771398002853067,-5.693457268536382,-2.0101487517934755
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,signed_error_all,-4.601209916864608,-6.772730907914201,-2.633398397351452
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,slope_high,-0.4528177910788916,-0.7045544594665959,-0.056497951582637936
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,spearman_high,-0.18948767337972552,-0.2998617058237002,-0.05529910686764913
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,kendall_high,-0.15071115279541386,-0.2416615856014834,-0.04536229741956233
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,pearson_high,-0.20516944804218526,-0.3213254688735429,-0.023912025137982806
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,AUROC,-0.0781140923301059,-0.12878071766867139,-0.023192214865612747
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,hit_high,-0.08865248226950355,-0.1570329291959683,-0.02310601844121632
+MMPD-B,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1684,22,MAE_verified,0.6095976840855108,-1.0178259893960595,2.3234455637448477
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_high,-0.9620179521276615,-5.033085324554593,2.651528485481634
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_low,4.973363944365192,3.5571609360163157,6.542087901722301
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_all,3.9794341968527327,2.512303035742279,5.586227907968996
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_high,4.423620345744681,-0.430453781547304,9.306375087972459
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_low,5.97305189015692,3.7596136832248566,8.266774208702435
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,signed_error_all,5.713586512767222,3.269457253857007,8.108255403668736
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,slope_high,-0.11572220479762628,-0.5315655441763648,0.22830552134407453
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,spearman_high,-0.05457162021209707,-0.17945932480196414,0.06830069665108449
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,kendall_high,-0.05028451755528496,-0.142772541062934,0.042267679146701424
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,pearson_high,-0.0658711080841557,-0.1954137233609039,0.1114873428853372
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,AUROC,-0.03327756194291842,-0.09245942817413598,0.032605154352688584
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,hit_high,-0.00531914893617023,-0.059637977928125474,0.056451980139843726
+MMPD-B,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1684,22,MAE_verified,3.9794341968527327,2.512303035742279,5.586227907968996
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_high,4.13770799512987,2.2694863809121624,6.0450171680719285
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_low,2.233801354895105,0.41612902439130117,4.422269169593423
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,MAE_all,3.029463831411126,1.4482115023107331,4.776924459459972
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_high,-4.704621550324675,-6.986923767639711,-2.626265625175785
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_low,-1.7639586975524473,-3.6247910551496574,0.1750680971028021
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,signed_error_all,-2.9928924270691994,-4.628156443891307,-1.4939617521050146
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,slope_high,-0.23110995782446156,-0.5440932911715946,0.04191253257060655
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,spearman_high,-0.19835583200168597,-0.3304370970915745,-0.06012286480498817
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,kendall_high,-0.18926386699517414,-0.30069012259977684,-0.07806390399907166
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,pearson_high,-0.1640326326130355,-0.35756445421373595,-0.008491917055878798
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,AUROC,-0.09013729326229325,-0.14098098667517428,-0.038181331683045244
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1474,75,hit_high,-0.14339826839826839,-0.200980594049811,-0.08650016646401484
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),6,1360,75,MAE_verified,3.232134650735295,1.663363001313644,4.987091367350076
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_high,-0.5802303165584418,-1.9236983671666035,0.7893424443767469
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_low,1.0919744318181817,-1.0871637275622388,3.1012378376136405
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,MAE_all,0.3931425966757128,-1.2431334930368039,1.987640564179614
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_high,0.6734476461038962,-0.8675290521859339,2.318745671064411
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_low,0.6467165646853147,-1.286165723520733,2.501996096148005
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,signed_error_all,0.6578877628900951,-0.8096142362705526,2.038558000321243
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,slope_high,0.12123409729761514,-0.04983663942179832,0.31008661903068424
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,spearman_high,0.07338276159089828,-0.02357005556422444,0.16501327838286545
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,kendall_high,0.05610358659820391,-0.029471224387205255,0.13092958757371245
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,pearson_high,0.06643359409946573,-0.05673368830933602,0.17117042096248325
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,AUROC,-0.004604770229770239,-0.0532747083431806,0.03992618761241528
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1474,75,hit_high,0.0027056277056276925,-0.04608924120742176,0.04827664284430062
+MCD-rPPG test,T1,FactorizePhys (matched),[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE,(i-M-b1low) | (i-pc-b1low) | (i-M) | (i-pc),6,1360,75,MAE_verified,0.30158547794117635,-1.2751568300840683,1.8612241650099108

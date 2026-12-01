@@ -1,0 +1,16 @@
+condition,metric,cells,above_0,below_0
+(i-M)-(i-pc),MAE_all,9,5,0
+(i-M)-(i-pc),MAE_high,9,1,4
+(i-M)-(i-pc),hit_high,9,1,2
+(i-M)-(i-pc),signed_error_low,9,5,0
+(i-M)-(i-pc),spearman_high,9,0,2
+(i-R)-(i-pc),MAE_all,9,5,0
+(i-R)-(i-pc),MAE_high,9,7,1
+(i-R)-(i-pc),hit_high,9,0,6
+(i-R)-(i-pc),signed_error_low,9,3,2
+(i-R)-(i-pc),spearman_high,9,0,7
+B1 (i)-(i-pc),MAE_all,9,4,1
+B1 (i)-(i-pc),MAE_high,9,0,1
+B1 (i)-(i-pc),hit_high,9,0,0
+B1 (i)-(i-pc),signed_error_low,9,5,1
+B1 (i)-(i-pc),spearman_high,9,0,0

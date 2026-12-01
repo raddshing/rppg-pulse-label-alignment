@@ -1,0 +1,10 @@
+backbone,test_set,arm,seed,files,identical
+PhysNet,MMPD-B,(i-R-b1low),20261131,435,435
+PhysNet,MCD-rPPG test,(i-R-b1low),20261131,385,385
+PhysNet,VIPL-HR,(i-R-b1low),20261131,2360,2360
+RhythmFormer,MMPD-B,(i-R-b1low),20261131,435,435
+RhythmFormer,MCD-rPPG test,(i-R-b1low),20261131,385,385
+RhythmFormer,VIPL-HR,(i-R-b1low),20261131,2360,2360
+FactorizePhys,MMPD-B,(i-R-b1low),20261131,435,435
+FactorizePhys,MCD-rPPG test,(i-R-b1low),20261131,385,385
+FactorizePhys,VIPL-HR,(i-R-b1low),20261131,2360,2360

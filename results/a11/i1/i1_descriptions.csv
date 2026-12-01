@@ -1,0 +1,172 @@
+backbone,item,contrast,metric,description,population
+FPm,premise,(0),signed_error_high,did not read them low by more than one readout bin,primary
+FPm,range augmentation,C1,MAE_high,not established,primary
+FPm,range augmentation,C1,MAE_low,no harm of 1 bpm or more,primary
+FPm,range augmentation,C1,MAE_all,no harm of 1 bpm or more,primary
+FPm,range augmentation,(i-pc)-(0),MAE_high,not established,primary
+FPm,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,primary
+FPm,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,primary
+FPm,range augmentation,(i-simple)-(0),MAE_high,not established,primary
+FPm,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,primary
+FPm,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,primary
+FPm,alignment,C2,MAE_high,not established,primary
+FPm,alignment,C2,hit_high,not established,primary
+FPm,alignment,C3,MAE_high,not established,primary
+FPm,alignment,C3,hit_high,not established,primary
+FPm,alignment,(ii-lag)-(ii-pc),MAE_high,not established,primary
+FPm,alignment,(ii-lag)-(ii-pc),hit_high,not established,primary
+FPm,alignment,(i)-(i-simple),MAE_high,not established,primary
+FPm,alignment,(i)-(i-simple),hit_high,not established,primary
+FPm,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 7 of 7),primary
+PhysNet,premise,(0),signed_error_high,not established,primary
+PhysNet,range augmentation,C1,MAE_high,lowered the high-HR error,primary
+PhysNet,range augmentation,C1,MAE_low,no harm of 1 bpm or more,primary
+PhysNet,range augmentation,C1,MAE_all,no harm of 1 bpm or more,primary
+PhysNet,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,primary
+PhysNet,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,primary
+PhysNet,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,primary
+PhysNet,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,primary
+PhysNet,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,primary
+PhysNet,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,primary
+PhysNet,alignment,C2,MAE_high,lowered,primary
+PhysNet,alignment,C2,hit_high,not established,primary
+PhysNet,alignment,C3,MAE_high,not established,primary
+PhysNet,alignment,C3,hit_high,not established,primary
+PhysNet,alignment,(ii-lag)-(ii-pc),MAE_high,not established,primary
+PhysNet,alignment,(ii-lag)-(ii-pc),hit_high,not established,primary
+PhysNet,alignment,(i)-(i-simple),MAE_high,not established,primary
+PhysNet,alignment,(i)-(i-simple),hit_high,not established,primary
+PhysNet,all arms below 2 bpm,every arm,MAE_high,no (point estimates; upper bounds below 2: 4 of 7),primary
+RhythmFormer,premise,(0),signed_error_high,did not read them low by more than one readout bin,primary
+RhythmFormer,range augmentation,C1,MAE_high,lowered the high-HR error,primary
+RhythmFormer,range augmentation,C1,MAE_low,no harm of 1 bpm or more,primary
+RhythmFormer,range augmentation,C1,MAE_all,no harm of 1 bpm or more,primary
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,primary
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,primary
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,primary
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,primary
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,primary
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,primary
+RhythmFormer,alignment,C2,MAE_high,lowered,primary
+RhythmFormer,alignment,C2,hit_high,not established,primary
+RhythmFormer,alignment,C3,MAE_high,lowered,primary
+RhythmFormer,alignment,C3,hit_high,not established,primary
+RhythmFormer,alignment,(ii-lag)-(ii-pc),MAE_high,raised,primary
+RhythmFormer,alignment,(ii-lag)-(ii-pc),hit_high,not established,primary
+RhythmFormer,alignment,(i)-(i-simple),MAE_high,raised,primary
+RhythmFormer,alignment,(i)-(i-simple),hit_high,not established,primary
+RhythmFormer,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 6 of 7),primary
+FPm,premise,(0),signed_error_high,did not read them low by more than one readout bin,strict
+FPm,range augmentation,C1,MAE_high,not established,strict
+FPm,range augmentation,C1,MAE_low,no harm of 1 bpm or more,strict
+FPm,range augmentation,C1,MAE_all,no harm of 1 bpm or more,strict
+FPm,range augmentation,(i-pc)-(0),MAE_high,not established,strict
+FPm,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,strict
+FPm,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,strict
+FPm,range augmentation,(i-simple)-(0),MAE_high,not established,strict
+FPm,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,strict
+FPm,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,strict
+FPm,alignment,C2,MAE_high,not established,strict
+FPm,alignment,C2,hit_high,not established,strict
+FPm,alignment,C3,MAE_high,not established,strict
+FPm,alignment,C3,hit_high,not established,strict
+FPm,alignment,(ii-lag)-(ii-pc),MAE_high,not established,strict
+FPm,alignment,(ii-lag)-(ii-pc),hit_high,not established,strict
+FPm,alignment,(i)-(i-simple),MAE_high,not established,strict
+FPm,alignment,(i)-(i-simple),hit_high,not established,strict
+FPm,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 7 of 7),strict
+PhysNet,premise,(0),signed_error_high,not established,strict
+PhysNet,range augmentation,C1,MAE_high,lowered the high-HR error,strict
+PhysNet,range augmentation,C1,MAE_low,no harm of 1 bpm or more,strict
+PhysNet,range augmentation,C1,MAE_all,no harm of 1 bpm or more,strict
+PhysNet,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,strict
+PhysNet,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,strict
+PhysNet,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,strict
+PhysNet,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,strict
+PhysNet,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,strict
+PhysNet,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,strict
+PhysNet,alignment,C2,MAE_high,not established,strict
+PhysNet,alignment,C2,hit_high,not established,strict
+PhysNet,alignment,C3,MAE_high,not established,strict
+PhysNet,alignment,C3,hit_high,not established,strict
+PhysNet,alignment,(ii-lag)-(ii-pc),MAE_high,not established,strict
+PhysNet,alignment,(ii-lag)-(ii-pc),hit_high,not established,strict
+PhysNet,alignment,(i)-(i-simple),MAE_high,not established,strict
+PhysNet,alignment,(i)-(i-simple),hit_high,not established,strict
+PhysNet,all arms below 2 bpm,every arm,MAE_high,no (point estimates; upper bounds below 2: 4 of 7),strict
+RhythmFormer,premise,(0),signed_error_high,did not read them low by more than one readout bin,strict
+RhythmFormer,range augmentation,C1,MAE_high,lowered the high-HR error,strict
+RhythmFormer,range augmentation,C1,MAE_low,no harm of 1 bpm or more,strict
+RhythmFormer,range augmentation,C1,MAE_all,no harm of 1 bpm or more,strict
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,strict
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,strict
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,strict
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,strict
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,strict
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,strict
+RhythmFormer,alignment,C2,MAE_high,lowered,strict
+RhythmFormer,alignment,C2,hit_high,not established,strict
+RhythmFormer,alignment,C3,MAE_high,lowered,strict
+RhythmFormer,alignment,C3,hit_high,not established,strict
+RhythmFormer,alignment,(ii-lag)-(ii-pc),MAE_high,raised,strict
+RhythmFormer,alignment,(ii-lag)-(ii-pc),hit_high,not established,strict
+RhythmFormer,alignment,(i)-(i-simple),MAE_high,raised,strict
+RhythmFormer,alignment,(i)-(i-simple),hit_high,not established,strict
+RhythmFormer,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 6 of 7),strict
+FPm,premise,(0),signed_error_high,did not read them low by more than one readout bin,frame_units
+FPm,range augmentation,C1,MAE_high,not established,frame_units
+FPm,range augmentation,C1,MAE_low,no harm of 1 bpm or more,frame_units
+FPm,range augmentation,C1,MAE_all,no harm of 1 bpm or more,frame_units
+FPm,range augmentation,(i-pc)-(0),MAE_high,not established,frame_units
+FPm,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+FPm,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+FPm,range augmentation,(i-simple)-(0),MAE_high,not established,frame_units
+FPm,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+FPm,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+FPm,alignment,C2,MAE_high,lowered,frame_units
+FPm,alignment,C2,hit_high,raised,frame_units
+FPm,alignment,C3,MAE_high,lowered,frame_units
+FPm,alignment,C3,hit_high,not established,frame_units
+FPm,alignment,(ii-lag)-(ii-pc),MAE_high,raised,frame_units
+FPm,alignment,(ii-lag)-(ii-pc),hit_high,lowered,frame_units
+FPm,alignment,(i)-(i-simple),MAE_high,raised,frame_units
+FPm,alignment,(i)-(i-simple),hit_high,not established,frame_units
+FPm,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 6 of 7),frame_units
+PhysNet,premise,(0),signed_error_high,not established,frame_units
+PhysNet,range augmentation,C1,MAE_high,lowered the high-HR error,frame_units
+PhysNet,range augmentation,C1,MAE_low,no harm of 1 bpm or more,frame_units
+PhysNet,range augmentation,C1,MAE_all,no harm of 1 bpm or more,frame_units
+PhysNet,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,frame_units
+PhysNet,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+PhysNet,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+PhysNet,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,frame_units
+PhysNet,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+PhysNet,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+PhysNet,alignment,C2,MAE_high,not established,frame_units
+PhysNet,alignment,C2,hit_high,raised,frame_units
+PhysNet,alignment,C3,MAE_high,lowered,frame_units
+PhysNet,alignment,C3,hit_high,raised,frame_units
+PhysNet,alignment,(ii-lag)-(ii-pc),MAE_high,raised,frame_units
+PhysNet,alignment,(ii-lag)-(ii-pc),hit_high,not established,frame_units
+PhysNet,alignment,(i)-(i-simple),MAE_high,not established,frame_units
+PhysNet,alignment,(i)-(i-simple),hit_high,lowered,frame_units
+PhysNet,all arms below 2 bpm,every arm,MAE_high,no (point estimates; upper bounds below 2: 4 of 7),frame_units
+RhythmFormer,premise,(0),signed_error_high,did not read them low by more than one readout bin,frame_units
+RhythmFormer,range augmentation,C1,MAE_high,lowered the high-HR error,frame_units
+RhythmFormer,range augmentation,C1,MAE_low,no harm of 1 bpm or more,frame_units
+RhythmFormer,range augmentation,C1,MAE_all,no harm of 1 bpm or more,frame_units
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_high,lowered the high-HR error,frame_units
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+RhythmFormer,range augmentation,(i-pc)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_high,lowered the high-HR error,frame_units
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_low,no harm of 1 bpm or more,frame_units
+RhythmFormer,range augmentation,(i-simple)-(0),MAE_all,no harm of 1 bpm or more,frame_units
+RhythmFormer,alignment,C2,MAE_high,lowered,frame_units
+RhythmFormer,alignment,C2,hit_high,not established,frame_units
+RhythmFormer,alignment,C3,MAE_high,lowered,frame_units
+RhythmFormer,alignment,C3,hit_high,not established,frame_units
+RhythmFormer,alignment,(ii-lag)-(ii-pc),MAE_high,raised,frame_units
+RhythmFormer,alignment,(ii-lag)-(ii-pc),hit_high,not established,frame_units
+RhythmFormer,alignment,(i)-(i-simple),MAE_high,raised,frame_units
+RhythmFormer,alignment,(i)-(i-simple),hit_high,not established,frame_units
+RhythmFormer,all arms below 2 bpm,every arm,MAE_high,yes (point estimates; upper bounds below 2: 7 of 7),frame_units

@@ -1,0 +1,7 @@
+dataset,backbone,contrast,seeds,band,pairs,windows,output_circular_mean_deg,output_resultant_length,imposed_circular_mean_deg,imposed_resultant_length,training_items,description
+VIPL-HR,RhythmFormer,(i)-(i-pc) PURE,3,100-120,85,45,-42.40434599602928,0.7280183357139742,-117.77180151915496,0.5738777300644295,675,the output phase did not follow the imposed phase
+VIPL-HR,RhythmFormer,(i)-(i-pc) PURE,3,120-140,22,11,-96.14729517459988,0.7723925339369264,-166.34863261224257,0.46826267474161426,688,not determined
+MMPD-B,RhythmFormer,(i)-(i-pc) PURE,3,100-120,156,73,-55.04355857534672,0.6084667477642771,-117.77180151915496,0.5738777300644295,675,not determined
+MMPD-B,RhythmFormer,(i)-(i-pc) PURE,3,120-140,10,5,-40.96126570234824,0.893274373215434,-166.34863261224257,0.46826267474161426,688,the output phase did not follow the imposed phase
+MCD-rPPG test,RhythmFormer,(i)-(i-pc) PURE,3,100-120,332,164,-24.978937494017703,0.7185043693220414,-117.77180151915496,0.5738777300644295,675,the output phase did not follow the imposed phase
+MCD-rPPG test,RhythmFormer,(i)-(i-pc) PURE,3,120-140,25,16,-26.23442432426032,0.7992879754887878,-166.34863261224257,0.46826267474161426,688,the output phase did not follow the imposed phase

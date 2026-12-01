@@ -1,0 +1,631 @@
+corpus,dataset,backbone,contrast,metric,windows,subjects,point,ci_lo,ci_hi,source
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1474,75,-1.7235693993506496,-2.643651736521749,-0.6655240786474166,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1474,75,-0.4138439685314685,-0.888063089879519,-0.0438672267019982,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),hit_high,1474,75,-0.042207792207792215,-0.0827535559678416,-0.0025000000000000556,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),spearman_high,1474,75,-0.0886721394326931,-0.1623799280454654,0.0031605008745995,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_high,1474,75,1.7768364448051948,0.5144596530600716,2.886023636780065,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_low,1474,75,0.3783326048951048,-0.2121184498415521,0.941116003531882,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_all,1474,75,0.9627819708276798,0.2015707291468968,1.644090532834961,test run secondary.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1474,75,0.019023944805194908,-2.0937717809427876,2.188052600301484,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1474,75,0.06829108391608389,-0.37372843113259496,0.45053650967598574,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),hit_high,1474,75,-0.016233766233766267,-0.0672529785736818,0.03479796291735564,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),spearman_high,1474,75,-0.00978307555670116,-0.10991724274798348,0.09792399611397197,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_high,1474,75,0.3842836850649351,-0.9425875286254736,1.6391327111269376,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_low,1474,75,0.0956075174825175,-0.5964729952590369,0.8325229942375882,computed now (same code as E1/B1)
+E1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_all,1474,75,0.21624830393487113,-0.6926403703088497,1.090395567233229,computed now (same code as E1/B1)
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1474,75,0.3062855113636362,-0.9375095119724026,1.5266240276764744,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1474,75,1.044853583916084,-0.1824902534268293,2.777897014883931,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),hit_high,1474,75,-0.0313852813852814,-0.0708333333333333,0.0078360694303513,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),spearman_high,1474,75,-0.0080044539035224,-0.0947953993458953,0.0814374404713073,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_high,1474,75,0.7133979301948049,-0.6689221553237128,2.0381816395216013,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_low,1474,75,1.410893793706294,0.0277812890392044,3.417389149180599,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),(i)-(i-simple),MAE_all,1474,75,1.1194029850746263,-0.1117071577105268,2.597478165448226,A10 B1 contrasts.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_high,1474,75,-6.283608969155845,-11.506687952739808,-2.2085274512614674,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_low,1474,75,-2.313701923076923,-5.5163863706805625,0.3196112503192031,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),hit_high,1474,75,-0.14664502164502166,-0.21060400674341398,-0.08247377464279255,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),spearman_high,1474,75,-0.2158082532042859,-0.360855094220735,-0.053729730570471,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_high,1474,75,5.979225852272727,2.3456277977869724,10.43558169537939,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_low,1474,75,2.0842438811188813,0.1971099723874255,4.5756614619104985,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_all,1474,75,3.7119975407055623,1.288598440068465,6.682718231595804,test run secondary.csv
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_high,1474,75,-0.3557477678571426,-8.451508351194732,8.733777120017411,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_low,1474,75,4.548186188811189,-15.791466327366123,20.171843171262946,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),hit_high,1474,75,-0.11363636363636365,-0.1930620267909144,-0.02555350725574804,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),spearman_high,1474,75,-0.06856503010666448,-0.2935544709402193,0.16281297191872787,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_high,1474,75,5.537870332792207,2.1674533362274695,8.29643859529025,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_low,1474,75,11.481097027972027,6.149486812691016,18.776749524134413,computed now (same code as E1/B1)
+E1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_all,1474,75,8.997360498643147,5.097977892163187,13.991172684422825,computed now (same code as E1/B1)
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_high,1474,75,8.652090097402597,3.1842856372488595,15.907706116968503,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),signed_error_low,1474,75,15.579927884615383,6.032922593092747,26.11492527528534,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),hit_high,1474,75,-0.0286796536796537,-0.0962976480129764,0.039218842043255,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),spearman_high,1474,75,-0.0925798944091039,-0.2589501144696828,0.0626316523228803,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_high,1474,75,0.2663352272727278,-2.0056962572306203,2.5566519907144016,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_low,1474,75,8.294635052447552,4.136537797672944,13.005105936559154,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,(i)-(i-simple),MAE_all,1474,75,4.939524677747625,2.431537489110526,7.90765299369732,A10 B1 contrasts.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_high,1474,75,0.7114955357142861,-5.091940385681371,5.846819196428571,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_low,1474,75,1.2169471153846143,-4.340321266372243,6.568324117207555,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),hit_high,1474,75,0.025974025974025965,-0.05287091819319603,0.09727201912513826,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),spearman_high,1474,75,0.0335363309695128,-0.0806433192840529,0.1476734936886312,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_high,1474,75,-0.6392045454545455,-3.2286509381713224,2.0294036956440524,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_low,1474,75,0.3236997377622401,-3.782046941067654,4.165308764466678,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_all,1474,75,-0.0787080223880588,-2.692418277960501,2.084683307468964,test run secondary.csv
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_high,1474,75,-2.8973467938311686,-11.897285393303553,5.170352306855837,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_low,1474,75,-9.370902534965035,-19.50081680279775,1.3244088869161246,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),hit_high,1474,75,-0.07088744588744587,-0.20130220498925527,0.03069659281616295,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),spearman_high,1474,75,0.01462774218341209,-0.19985569232192432,0.20742868155222569,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_high,1474,75,0.45847706980519537,-2.7520952501040536,4.131472840601083,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_low,1474,75,-7.076322115384616,-15.969414212291078,0.7928612169267775,computed now (same code as E1/B1)
+E1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_all,1474,75,-3.927450814111264,-9.796514743273674,0.19564110567979887,computed now (same code as E1/B1)
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_high,1474,75,-0.6544237012987013,-6.046039494298336,4.300615621112378,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),signed_error_low,1474,75,-4.630135489510489,-9.87447019897632,0.4548175024807425,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),hit_high,1474,75,-0.0064935064935065,-0.0824505482496084,0.0823031265874138,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),spearman_high,1474,75,0.0253289861724247,-0.1550243812227723,0.2326668592082043,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_high,1474,75,0.9816355519480524,-2.1824601113215443,3.8993771444849865,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_low,1474,75,-1.199191433566433,-6.588891132696936,4.413261986005308,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,(i)-(i-simple),MAE_all,1474,75,-0.2878010515603814,-3.891548205939399,3.601219576183963,A10 B1 contrasts.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1684,22,-5.564328457446808,-8.08843123231017,-3.033066693474264,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1684,22,-3.4295314728958632,-4.938553484032217,-2.1222918821182395,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),hit_high,1684,22,-0.037825059101654866,-0.08287329748574467,0.005579681421126056,computed now (same code as E1/B1)
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),spearman_high,1684,22,-0.0114559815727545,-0.1205637343840706,0.0771026045113314,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_high,1684,22,4.1929853723404245,1.9111030498375237,6.816624232700893,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_low,1684,22,-0.7547811162624818,-1.686419756545911,0.0674794959669291,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_all,1684,22,0.0737641033254157,-0.9416258313700672,1.0974858006340642,test run secondary.csv
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1684,22,-0.7646276595744675,-2.9630122884867967,1.8247988134398494,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1684,22,0.5926243758915838,-0.5641826023870823,1.7073918744416898,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),hit_high,1684,22,0.00591016548463356,-0.032646145958089706,0.04761904761904758,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),spearman_high,1684,22,-0.037485187839516286,-0.12922394741017368,0.031549256040604344,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_high,1684,22,0.9474734042553189,-1.1796381535755747,2.6865595392059984,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_low,1684,22,0.7180032988587731,-0.05268548955538371,1.4580081175631154,computed now (same code as E1/B1)
+E1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_all,1684,22,0.7564300029691206,-0.05663038549066927,1.5322410712022345,computed now (same code as E1/B1)
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_high,1684,22,3.6278257978723407,1.954924348112825,5.887491581317572,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),signed_error_low,1684,22,2.8962531205420827,1.7282406462147522,4.058549983539193,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),hit_high,1684,22,0.0413711583924349,0.003955991962429,0.0897447724477244,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),spearman_high,1684,22,0.0356154201903459,-0.0721655084163902,0.1361624844152167,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_high,1684,22,-1.7910571808510631,-3.388781131933868,-0.3957938978993536,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_low,1684,22,1.727721558487875,1.1691887158208785,2.35228627633374,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),(i)-(i-simple),MAE_all,1684,22,1.1384723871733964,0.477466129701925,1.8215231495339712,A10 B1 contrasts.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),signed_error_high,1684,22,-3.1540890957446805,-7.810274404410652,1.8205186592778333,test run secondary.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),signed_error_low,1684,22,-1.476963712553495,-3.587890064271707,1.132266802035821,test run secondary.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),hit_high,1684,22,-0.05555555555555556,-0.12275580418111148,0.001567280966061662,computed now (same code as E1/B1)
+PURE,MMPD-B,PhysNet,(i)-(i-simple),spearman_high,1684,22,-0.0419299301556613,-0.1711573673647226,0.1241418884018622,test run secondary.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),MAE_high,1684,22,2.9961768617021263,-1.5266696451163957,6.951956021583683,test run secondary.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),MAE_low,1684,22,0.4187656027104142,-0.3457347447073466,1.1617927635010008,test run secondary.csv
+PURE,MMPD-B,PhysNet,(i)-(i-simple),MAE_all,1684,22,0.8503748515439421,-0.2644947001015714,1.9365095041477596,test run secondary.csv
+E1,MMPD-B,PhysNet,(i)-(i-simple),signed_error_high,1684,22,1.4793882978723392,-1.799012842312665,4.575903885516658,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),signed_error_low,1684,22,1.7879034415121255,0.24654545513658416,3.318366264600535,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),hit_high,1684,22,0.0035460992907801283,-0.05203269184590583,0.04669351612785918,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),spearman_high,1684,22,-0.015818647423466864,-0.1800142890513896,0.15263470798456397,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),MAE_high,1684,22,-1.271609042553192,-4.435814567234205,2.0945674155644793,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),MAE_low,1684,22,0.9570591119828814,0.2657306496867061,1.7398204797548864,computed now (same code as E1/B1)
+E1,MMPD-B,PhysNet,(i)-(i-simple),MAE_all,1684,22,0.5838498366983368,-0.3044814900474952,1.401836293465622,computed now (same code as E1/B1)
+B1,MMPD-B,PhysNet,(i)-(i-simple),signed_error_high,1684,22,4.288563829787235,1.4381635926998588,7.587245982087714,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),signed_error_low,1684,22,6.018188302425107,4.543922558166153,7.33241789752043,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),hit_high,1684,22,0.0153664302600472,-0.0584215288440447,0.0866158379251219,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),spearman_high,1684,22,-0.0290145340796546,-0.1848774557167578,0.081868904994109,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),MAE_high,1684,22,-1.853390957446809,-4.417539432560858,0.5463676948051915,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),MAE_low,1684,22,5.011813480741797,3.620638514608901,6.317093345507245,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,(i)-(i-simple),MAE_all,1684,22,3.8621771080760094,2.183966474240145,5.422087048489833,A10 B1 contrasts.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_high,1684,22,-2.917220744680851,-8.421309920381908,1.9459560288074471,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_low,1684,22,-0.6486269614835948,-4.402033384875107,2.8785975815461664,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),hit_high,1684,22,-0.10520094562647757,-0.16767195363733411,-0.03680700174480784,computed now (same code as E1/B1)
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),spearman_high,1684,22,-0.076438260906482,-0.1996021779963666,0.1032654925527534,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_high,1684,22,3.607047872340426,0.1607073102678573,7.502438357594016,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_low,1684,22,2.0127496433666194,-0.0596864769652595,4.315111786716989,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_all,1684,22,2.279728325415677,0.5513317128626729,3.962897381324421,test run secondary.csv
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_high,1684,22,0.062333776595744794,-3.934934097961537,4.0291219808454715,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_low,1684,22,-0.9888217724679027,-3.244438549535645,0.986857463239148,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),hit_high,1684,22,0.00827423167848699,-0.08602150537634402,0.09834674485297262,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),spearman_high,1684,22,0.0025430282285588877,-0.17271191335793115,0.18301700342906035,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_high,1684,22,0.835272606382978,-2.8830623595846525,4.069617815165837,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_low,1684,22,-0.45387170114122694,-1.9446910696742936,0.8194977756284821,computed now (same code as E1/B1)
+E1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_all,1684,22,-0.23799361638954863,-1.2730794730415533,0.6379894709823968,computed now (same code as E1/B1)
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_high,1684,22,0.930851063829787,-1.0283532801059414,2.8903145926339278,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),signed_error_low,1684,22,0.2841922253922965,-1.321729742061989,2.116472961856692,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),hit_high,1684,22,0.0106382978723404,-0.0542346620296058,0.0585958226045567,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),spearman_high,1684,22,0.088995228702551,-0.0026047731383318,0.1859522778023845,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_high,1684,22,-0.2742686170212766,-1.6617438121588262,1.5956640023112476,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_low,1684,22,0.7138240014265342,-0.3740565282702887,1.9627025774070104,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,(i)-(i-simple),MAE_all,1684,22,0.5483595605700705,-0.3676114716354224,1.5841801912306857,A10 B1 contrasts.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_high,2657,107,-2.3327464788732404,-4.031741011597112,-0.8549868231939521,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_low,2657,107,-0.9067167041734862,-1.2370914541644635,-0.581187365719481,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),hit_high,2657,107,-0.03599374021909235,-0.07195459654466017,-0.0032836697897549844,computed now (same code as E1/B1)
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),spearman_high,2657,107,-0.0782706538620363,-0.169114082581112,0.0103645320004774,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_high,2657,107,2.237177230046949,0.8177144774923424,3.875527411580695,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_low,2657,107,0.0761017628205135,-0.2645315112294602,0.4316769547199885,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_all,2657,107,0.2493456749466815,-0.0961264134927313,0.595481027982841,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_high,2657,107,-0.2860915492957741,-1.5312516412815116,0.9521970495713489,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_low,2657,107,0.09350066489361701,-0.4343837061723503,0.6070844857581331,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),hit_high,2657,107,-0.001564945226917062,-0.03159557661927329,0.027351046698872807,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),spearman_high,2657,107,-0.0036031083232010617,-0.08742791721377755,0.07040687364140813,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_high,2657,107,0.20453834115805947,-0.9014669549187865,1.3398775544805572,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_low,2657,107,0.20204710515548432,-0.1338964064692017,0.5393464288878641,computed now (same code as E1/B1)
+E1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_all,2657,107,0.2022468165851213,-0.13337220766255115,0.5399804923754772,computed now (same code as E1/B1)
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_high,2657,107,1.716549295774647,0.2067583869485296,3.70338075704084,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),signed_error_low,2657,107,2.3360781505728307,1.8225022430693256,2.900071245788875,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),hit_high,2657,107,0.0046948356807511,-0.0256410256410256,0.0333333333333333,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),spearman_high,2657,107,0.0027109456710231,-0.0869042086586564,0.0866915003599615,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_high,2657,107,-1.071038732394366,-2.383797445820039,0.0921583149676031,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_low,2657,107,1.6947797326786695,1.224284876560802,2.201642795872836,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),(i)-(i-simple),MAE_all,2657,107,1.473056235102245,1.0298530753234436,1.950839198738944,A10 B1 contrasts.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_high,2657,107,1.8430897887323947,-3.870194284539474,8.542974779714422,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_low,2657,107,-0.5562090834697214,-3.38951670373839,2.461133550827616,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),hit_high,2657,107,0.017214397496087636,-0.03196476020947811,0.07177033492822965,computed now (same code as E1/B1)
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),spearman_high,2657,107,0.0772998221313025,-0.0912837559042008,0.3002537972581619,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),MAE_high,2657,107,-1.4684614632237896,-7.786315095929804,3.598064886396631,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),MAE_low,2657,107,-0.6861872613202374,-1.4236716471870023,-0.0826569197972203,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(i)-(i-simple),MAE_all,2657,107,-0.7488987423158951,-1.4388292741309707,-0.0941880543492912,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_high,2657,107,0.8197623239436626,-2.374768741956243,4.522465765550755,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_low,2657,107,1.5986216243862519,0.7182314558065346,2.512080163472171,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),hit_high,2657,107,0.0,-0.047895402298850566,0.04659591063568999,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),spearman_high,2657,107,-0.013646095866270322,-0.21737800785942646,0.1858252469285372,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_high,2657,107,-0.3932169405320825,-4.120533181024772,2.809591755539021,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_low,2657,107,1.2997272231314805,0.7190635045967668,1.888872881956534,computed now (same code as E1/B1)
+E1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_all,2657,107,1.164011337975161,0.4443281635193694,1.8311331422700599,computed now (same code as E1/B1)
+B1,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_high,2657,107,3.4330985915492955,0.947643663098654,6.018393191097533,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),signed_error_low,2657,107,7.11564034369886,5.038655856331679,9.08611776381888,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),hit_high,2657,107,0.0375586854460094,-0.0187087713873428,0.0992076719576719,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),spearman_high,2657,107,0.0217030931118759,-0.1329112120998844,0.1859528689661543,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_high,2657,107,-2.2284820031298884,-4.748667893093781,0.1409047186664881,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_low,2657,107,5.248005319148941,3.753115827714995,6.780683788083377,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,(i)-(i-simple),MAE_all,2657,107,4.648648224814953,3.2923647561635705,6.054434358481657,A10 B1 contrasts.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_high,2657,107,-1.804577464788732,-5.246850867277531,1.6538892815158963,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_low,2657,107,-0.6290916530278254,-2.6111138628028603,1.9022433670644976,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),hit_high,2657,107,0.010954616588419416,-0.039215686274509796,0.060320512820512776,computed now (same code as E1/B1)
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),spearman_high,2657,107,-0.0430433482997261,-0.1635050940830557,0.0809253792550614,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_high,2657,107,1.3766040688575896,-1.187481896824418,4.0658874795417335,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_low,2657,107,0.3996112929623573,-0.8972504635047074,1.8604098153133557,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_all,2657,107,0.4779325053318277,-0.6631526770700342,1.715323815877987,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_high,2657,107,-0.5226672535211266,-3.539498047216872,2.110802427052085,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_low,2657,107,2.6990525265957466,0.459228083620366,5.0533960066867145,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),hit_high,2657,107,-0.045383411580594675,-0.10169557836662156,0.013333333333333327,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),spearman_high,2657,107,-0.0959875835075256,-0.2408655818491395,0.04719785808530186,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_high,2657,107,1.1364583333333325,-1.4231144088915506,3.698699135491112,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_low,2657,107,2.12831722244954,0.40029996700141385,4.177109489918054,computed now (same code as E1/B1)
+E1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_all,2657,107,2.048804259189564,0.44939486036656284,4.113329275765529,computed now (same code as E1/B1)
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_high,2657,107,0.7537411971830986,-1.5512235680930757,2.894351487227432,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),signed_error_low,2657,107,0.850136814648117,-2.022109261837931,5.357899228558274,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),hit_high,2657,107,0.0093896713615023,-0.0358974358974359,0.0546141337891088,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),spearman_high,2657,107,-0.027708557667489,-0.1276810094832848,0.0747930159894694,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_high,2657,107,-0.2845999608763693,-1.873203752080519,1.453531296641792,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_low,2657,107,0.7187410495090051,-1.508428552114638,4.117414736528321,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,(i)-(i-simple),MAE_all,2657,107,0.6383076151047522,-1.379587455081996,3.651169274864536,A10 B1 contrasts.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,1474,75,-4.719840706168832,-6.791702087755851,-2.930620031410436,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,1474,75,-0.908271416083916,-1.414965094551717,-0.4582872351460913,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,1474,75,-0.10876623376623377,-0.15593220338983052,-0.06310488378934992,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,1474,75,-0.25832391298581,-0.3888500591505852,-0.1490494747320225,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,1474,75,4.346971387987013,2.7002089795045765,6.129816228693182,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,1474,75,0.760762674825175,0.1983323768508029,1.4891455127738855,test run secondary.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,1474,75,2.259476763907734,1.3320051141922484,3.2532612840119324,test run secondary.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,1474,75,-1.4971844561688314,-2.4412485137073614,-0.653981249141642,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,1474,75,-0.4807692307692308,-0.8042300609127414,-0.1950778261510246,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,1474,75,-0.04004329004329,-0.068463170517965,-0.01604005136378,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,1474,75,-0.0862318146463897,-0.1519761952048325,-0.0273538661436903,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,1474,75,1.3678216314935063,0.6605825096901291,2.138369845360825,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,1474,75,0.245847902097902,-0.0494509115688665,0.5439422334107608,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,1474,75,0.7147324457259159,0.3520723037151181,1.116384806814096,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),signed_error_high,1474,75,-5.340021306818181,-7.205525371030666,-3.5173828125000006,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),signed_error_low,1474,75,-2.268629807692308,-4.377428853690221,-0.8186448662631068,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),hit_high,1474,75,-0.13149350649350652,-0.17789273152496177,-0.067623197890717,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),spearman_high,1474,75,-0.2356334716512145,-0.3439839865153961,-0.1277660854185537,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_high,1474,75,4.487748579545454,2.3383349345261,6.258982604241057,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_low,1474,75,-0.3045782342657343,-2.573280277895724,1.0558053903194256,test run secondary.csv
+PURE,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_all,1474,75,1.698185210312076,-0.3151203416149066,3.180010941936928,test run secondary.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),signed_error_high,1474,75,-8.433314732142856,-12.505961214503449,-4.667536802712517,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),signed_error_low,1474,75,-5.9877622377622375,-10.92277344083497,-1.9260422402418624,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),hit_high,1474,75,-0.1195887445887446,-0.186961247637051,-0.0541387428163276,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),spearman_high,1474,75,-0.2401181982146217,-0.3445064724926136,-0.1242660306907997,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_high,1474,75,5.039442978896103,2.242168430309948,7.820089110581971,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_low,1474,75,-3.0403190559440554,-5.341152272206959,-1.2820692587011016,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,(ii-lag)-(ii-pc),MAE_all,1474,75,0.3362979138398915,-1.4375814621033094,2.0494235990604373,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,1474,75,-3.4775771103896105,-12.415803047481011,5.445852214432284,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,1474,75,-5.485139860139861,-16.546039611890567,4.806257924150627,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),hit_high,1474,75,-0.0032467532467532387,-0.06215733415446807,0.07267794453927662,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,1474,75,0.0166714569152514,-0.0975428500714125,0.1396987386755548,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,1474,75,-0.8827110389610393,-5.802196401761076,2.9778804295174064,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,1474,75,-5.2229020979020975,-15.739698175576626,4.766539368899061,test run secondary.csv
+PURE,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,1474,75,-3.4090909090909083,-11.478042289034986,3.897996765599738,test run secondary.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,1474,75,0.589742288961039,-4.489351453804833,8.400428056872281,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,1474,75,3.2151442307692304,-5.978527827264739,14.80691184676465,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),hit_high,1474,75,0.0432900432900433,-0.0061280862567694,0.1029323989558913,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,1474,75,0.0265150326784503,-0.1904207415930043,0.1797172131004488,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,1474,75,-2.0165381493506493,-5.25119374388141,0.5574406822501856,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,1474,75,-0.3605769230769227,-8.735931129264307,8.485457318435607,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,1474,75,-1.0526204206241516,-6.918612109693084,4.958698685104777,A9 E1 contrasts.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,1684,22,-7.8125,-10.27771224516258,-5.324923221982759,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,1684,22,-5.183164675463623,-6.959630527690852,-3.586797036156506,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,1684,22,-0.0673758865248227,-0.11255482927668359,-0.03477515697365772,computed now (same code as E1/B1)
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,1684,22,-0.025675464481575,-0.1883303764124288,0.0837560825928461,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,1684,22,6.258311170212767,4.423817809198944,7.936811844707433,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,1684,22,-1.816322664051356,-3.38605981235542,-0.5115916282393491,test run secondary.csv
+PURE,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,1684,22,-0.4641571407363418,-2.0495769842055065,0.9654338317954004,test run secondary.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,1684,22,-4.4838763297872335,-7.777625952523405,-1.3876953125000018,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,1684,22,-1.9132823644793155,-3.622959326694057,-0.4289542667642378,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,1684,22,-0.0330969267139479,-0.0967754736303123,0.0168779934998289,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,1684,22,-0.0507988970003074,-0.1401256016324507,0.0396990984783182,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,1684,22,3.3951130319148928,1.3364434534411518,5.937512480031948,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,1684,22,-0.3218059022824532,-1.7923866302459597,1.064204467749155,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,1684,22,0.300623515439429,-1.0690467738249598,1.52934237564318,A9 E1 contrasts.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),signed_error_high,1684,22,-8.859707446808512,-12.011856942806604,-6.692887140551643,test run secondary.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),signed_error_low,1684,22,-5.515000891583452,-7.069163215935469,-4.157925141638496,test run secondary.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),hit_high,1684,22,-0.12529550827423167,-0.20626370253442078,-0.07305733430601716,computed now (same code as E1/B1)
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),spearman_high,1684,22,0.0117883039423886,-0.2230385166509283,0.144066244284658,test run secondary.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_high,1684,22,7.712765957446809,5.634585286507608,10.897798813868611,test run secondary.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_low,1684,22,-1.1334254636233947,-2.7062972575945765,0.2355774206461245,test run secondary.csv
+PURE,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_all,1684,22,0.347943883610452,-1.237427916454229,1.6913568891633295,test run secondary.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),signed_error_high,1684,22,-5.842752659574468,-8.279805954388937,-2.742011586132007,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),signed_error_low,1684,22,-2.491697129101284,-3.928016401788293,-1.2682167730052882,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),hit_high,1684,22,-0.0780141843971631,-0.1255556801195814,-0.0185185185185185,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),spearman_high,1684,22,-0.0849074386742759,-0.1820063048918164,0.0761600742526119,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_high,1684,22,5.227726063829788,2.507455521271007,7.315160085167904,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_low,1684,22,-0.6310739122681893,-1.5596636808132334,0.1967427705694351,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,(ii-lag)-(ii-pc),MAE_all,1684,22,0.3500315469121145,-0.8612540626228685,1.5865612517131291,A9 E1 contrasts.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,1684,22,-4.429853723404256,-7.545568275044975,-1.5936104910714288,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,1684,22,0.4304676355206848,-1.166452189062279,2.1157654250985223,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),hit_high,1684,22,-0.06382978723404253,-0.11499453500960903,0.005013480671375394,computed now (same code as E1/B1)
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,1684,22,-0.0568529263300826,-0.2032462181397979,0.1083216595640713,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,1684,22,2.7094414893617014,0.7418786260702761,4.642822625880289,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,1684,22,0.6979426711840221,-0.8317333450780896,2.279618245865244,test run secondary.csv
+PURE,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,1684,22,1.0347851098574825,-0.172234833570222,2.200104947914933,test run secondary.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,1684,22,-2.476728723404256,-4.445063933078565,-0.2313336837430422,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,1684,22,-2.110545203281027,-3.001935248780156,-1.374404084515565,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),hit_high,1684,22,0.0082742316784869,-0.0396039603960395,0.0542021176025713,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,1684,22,-0.0368219671066176,-0.2173769413677378,0.1484250290341778,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,1684,22,1.122007978723404,-0.3982941839751366,2.356721881231814,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,1684,22,-1.251281651212554,-2.2021566398530137,-0.3702447611776293,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,1684,22,-0.8538542903800478,-1.7831679973086405,-0.0308083952560202,A9 E1 contrasts.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,2657,107,-4.225352112676056,-6.994958466133761,-1.9445232706327304,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,2657,107,-1.3018169496726684,-1.7456011126740678,-0.8743771031224485,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,2657,107,-0.028169014084507022,-0.06451612903225806,0.0067357245928674125,computed now (same code as E1/B1)
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,2657,107,-0.2295849218469111,-0.3979937807649858,-0.0751749285809359,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,2657,107,4.165248435054774,1.9867027387360452,6.896202668017029,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,2657,107,-0.2157362418166943,-0.5836154419881625,0.1222892735291778,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,2657,107,0.1354680247145904,-0.2844319701048896,0.5460694807080974,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_high,2657,107,-0.6161971830985914,-2.1819975898347,0.6214200320331098,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),signed_error_low,2657,107,-0.5993632364975452,-1.1368692338755206,-0.028070471023878,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),hit_high,2657,107,-0.0031298904538341,-0.0346534653465346,0.0257535546407403,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),spearman_high,2657,107,-0.049398907862975,-0.1332535630806904,0.025356349357745,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_high,2657,107,0.7459604851330207,-0.3708161366266841,2.142002297112532,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_low,2657,107,-0.0942776527550458,-0.554076519406273,0.3864325614002669,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),(ii-lag)-(ii-pc),MAE_all,2657,107,-0.0269194580353785,-0.445717911530903,0.3886124399112312,A9 E1 contrasts.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),signed_error_high,2657,107,1.3424295774647903,-2.779455850290692,5.656856440097214,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),signed_error_low,2657,107,-3.133950490998363,-4.427470641189631,-1.912029963366859,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),hit_high,2657,107,0.0187793427230047,-0.03157894736842103,0.0687849318131008,computed now (same code as E1/B1)
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),spearman_high,2657,107,-0.098740334957424,-0.2218658360736825,0.0250703618376536,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_high,2657,107,-1.4193368544600962,-5.570879141161945,2.4310958520179384,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_low,2657,107,-3.6842394639934537,-6.0145454134121525,-1.4458084054094495,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_all,2657,107,-3.5026721866767043,-5.892311266959164,-1.1805229777836646,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),signed_error_high,2657,107,-4.709507042253528,-7.211570202464791,-2.2200789620597505,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),signed_error_low,2657,107,-2.342311528232406,-3.17144774482499,-1.605855121079997,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),hit_high,2657,107,-0.0469483568075117,-0.1009185338743824,0.0046953893170342,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),spearman_high,2657,107,-0.1801877311495159,-0.3029414323038364,-0.0613376162308749,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_high,2657,107,4.286091549295776,1.997474652814373,6.634237330491478,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_low,2657,107,-1.2912647469994567,-1.9132512718392607,-0.7546353540881888,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,(ii-lag)-(ii-pc),MAE_all,2657,107,-0.8441526314138764,-1.3999578960421917,-0.3299349673381931,A9 E1 contrasts.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,2657,107,-2.15669014084507,-3.739594414893621,-0.7429421226336056,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,2657,107,-2.2219593903437,-3.932372367974194,-0.2032749336982454,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),hit_high,2657,107,-0.014084507042253502,-0.054752012882447666,0.02955665024630542,computed now (same code as E1/B1)
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,2657,107,-0.1333646596076056,-0.2451320151708715,-0.0204154463425319,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,2657,107,1.912568466353676,0.3695077281165607,3.585153404428243,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,2657,107,-2.035578627932356,-3.525683683146612,-0.3720257373238069,VIPL-HR stage (c2) secondary_checkpoints.csv
+PURE,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,2657,107,-1.719073046041902,-3.1220201486953654,-0.1432676769498011,VIPL-HR stage (c2) secondary_checkpoints.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),signed_error_high,2657,107,-0.6712147887323946,-2.5156285837155963,1.2305140544458772,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),signed_error_low,2657,107,-0.5849785188216057,-1.5000454767803697,0.2803879873413919,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),hit_high,2657,107,0.0078247261345853,-0.0562775372775372,0.0674966063800055,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),spearman_high,2657,107,-0.0245613281798647,-0.1324924539162169,0.0877227205157755,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_high,2657,107,0.6896811424100177,-1.1626714456130325,2.559506635846528,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_low,2657,107,-0.4288776936715758,-1.1805286308345042,0.2742832272708317,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,(ii-lag)-(ii-pc),MAE_all,2657,107,-0.3392077531050048,-1.069734265264434,0.3322560845293718,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,signed_error_high,1474,75,4.268973214285714,2.630783547742582,6.392779911461976,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,signed_error_low,1474,75,0.8331512237762237,0.4359756066469948,1.295788780928883,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,hit_high,1474,75,0.09902597402597402,0.05824345770177479,0.1466671539961014,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,spearman_high,1474,75,0.2416137394353571,0.123770290061744,0.3899824887901431,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,MAE_high,1474,75,-3.926542207792208,-5.782565607104761,-2.477829736214574,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,MAE_low,1474,75,-0.4206730769230769,-0.8238160349892113,0.0094026991540979,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C2,MAE_all,1474,75,-1.8858124151967437,-2.8694585931024306,-1.1237385994356957,test run confirmatory.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,signed_error_high,1474,75,-0.6030590503246754,-1.6060861057161815,0.0637683088140405,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,signed_error_low,1474,75,-0.2895541958041958,-0.6590177574936223,0.0109272116610025,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,hit_high,1474,75,0.0048701298701298,-0.0203321564619529,0.0267815510350481,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,spearman_high,1474,75,-0.0281654229584586,-0.0939424596680309,0.0213028747169923,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,MAE_high,1474,75,0.1693131087662337,-0.427924941351161,0.988916680425726,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,MAE_low,1474,75,-0.3851617132867133,-0.7734140708040187,-0.0839127163638947,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C2,MAE_all,1474,75,-0.1534408921302576,-0.5284370896766225,0.2866126683196258,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,PhysNet,C2,signed_error_high,1474,75,3.009588068181819,0.9752163503410554,5.00560446077973,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C2,signed_error_low,1474,75,0.8905157342657343,-0.386490243312285,2.6333498485264317,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C2,hit_high,1474,75,0.12283549783549785,0.06477918366479686,0.17567623041760974,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,PhysNet,C2,spearman_high,1474,75,0.1494510231012717,0.0097721452781595,0.2823210942510325,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C2,MAE_high,1474,75,-2.861201298701299,-4.683659526977203,-0.9604148941295656,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C2,MAE_low,1474,75,0.4152097902097901,-1.3579630625570147,3.1326817034013907,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C2,MAE_all,1474,75,-0.954036635006784,-2.656252492820677,1.1969394666932864,test run confirmatory.csv
+E1,MCD-rPPG test,PhysNet,C2,signed_error_high,1474,75,3.8314224837662336,1.21126947365457,6.66405480818903,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,signed_error_low,1474,75,5.726890297202797,2.846974884537889,9.601903426615293,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,hit_high,1474,75,0.0205627705627706,-0.0458140797788309,0.0823286435786434,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,spearman_high,1474,75,0.0252937444175872,-0.113037817577911,0.1620270571566874,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,MAE_high,1474,75,-1.6208400974025967,-3.9625094019233194,0.7758037193750734,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,MAE_low,1474,75,2.451649912587412,0.2001915110023789,4.975298619143235,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C2,MAE_all,1474,75,0.7497137890094979,-1.3340013636474075,3.048993924917953,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,signed_error_high,1474,75,6.665990259740259,2.5527547700399262,11.165626796646777,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,signed_error_low,1474,75,15.803922639860142,10.383608147710206,22.64070765500697,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,hit_high,1474,75,-0.10443722943722945,-0.1795430846883878,-0.045424942303657616,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,RhythmFormer,C2,spearman_high,1474,75,-0.1625330022759744,-0.3129278622965578,-0.0342106359097537,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,MAE_high,1474,75,5.0185166396103895,2.51926174278428,8.084437685323634,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,MAE_low,1474,75,15.260325611888112,10.088059645432692,21.736096660371693,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C2,MAE_all,1474,75,10.980166638398911,7.254411258823674,15.582212975903548,test run confirmatory.csv
+E1,MCD-rPPG test,RhythmFormer,C2,signed_error_high,1474,75,-6.344485592532467,-14.67539991237563,-0.9157829867882238,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,signed_error_low,1474,75,-15.025404283216783,-26.585328993377797,-6.386231122825292,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,hit_high,1474,75,0.0102813852813852,-0.0489739654201532,0.0629596961786919,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,spearman_high,1474,75,0.0951084472508014,-0.1055465496380581,0.3200464334870593,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,MAE_high,1474,75,-1.991807021103896,-3.846376195231937,-0.2820735790718309,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,MAE_low,1474,75,-10.152152534965037,-18.526329453792936,-3.5460784896370594,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C2,MAE_all,1474,75,-6.741858887381277,-11.991559807922991,-2.724422077850582,A9 E1 contrasts.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,signed_error_high,1684,22,9.005152925531917,5.671459520553585,11.39484377762336,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,signed_error_low,1684,22,6.406862963623396,4.767865925058548,8.320881486844927,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,hit_high,1684,22,0.08510638297872342,0.04999750499001995,0.12253012865225141,computed now (same code as E1/B1)
+PURE,MMPD-B,FactorizePhys (matched),C2,spearman_high,1684,22,0.0338689892068639,-0.1079516539355702,0.2282601620657768,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,MAE_high,1684,22,-7.625498670212767,-9.968536667693884,-5.060929995576344,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,MAE_low,1684,22,2.0102420649072754,0.6441826640715452,3.6469786556255217,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C2,MAE_all,1684,22,0.3966560273159138,-1.3528897869053176,2.2158412015374327,test run confirmatory.csv
+E1,MMPD-B,FactorizePhys (matched),C2,signed_error_high,1684,22,-3.515625,-5.024491937059557,-1.99243903882576,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,signed_error_low,1684,22,-3.598375089158345,-4.625503909152598,-2.6359986580869377,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,hit_high,1684,22,-0.0212765957446808,-0.0737469171623385,0.0135748002904865,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,spearman_high,1684,22,-0.0258462350255832,-0.0875449520801035,0.0587327983666616,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,MAE_high,1684,22,2.086103723404255,0.5674815009909521,3.633799754613576,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,MAE_low,1684,22,-2.200818027817404,-3.175677763555828,-1.332266977976501,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C2,MAE_all,1684,22,-1.4829368319477432,-2.598353220270715,-0.4966488764756787,A9 E1 contrasts.csv
+PURE,MMPD-B,PhysNet,C2,signed_error_high,1684,22,5.726396276595746,2.224247030542985,9.067042869857591,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C2,signed_error_low,1684,22,3.853312232524964,2.2560035756942085,5.572377663148418,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C2,hit_high,1684,22,0.1016548463356974,0.02892288432326667,0.1769094142462513,computed now (same code as E1/B1)
+PURE,MMPD-B,PhysNet,C2,spearman_high,1684,22,0.0378192732101905,-0.1135246501462924,0.2784476034752489,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C2,MAE_high,1684,22,-4.81216755319149,-8.21349906308286,-1.554733958980944,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C2,MAE_low,1684,22,1.3808398716119832,0.3730673960571662,2.531516188564253,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C2,MAE_all,1684,22,0.3437685570071256,-0.7733970928474019,1.4735074656065286,test run confirmatory.csv
+E1,MMPD-B,PhysNet,C2,signed_error_high,1684,22,2.3479055851063837,-0.3243610136024588,5.004245173181358,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,signed_error_low,1684,22,0.292550820256776,-1.255083650273129,1.6565214673571549,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,hit_high,1684,22,0.0307328605200945,-0.0091012514220705,0.0707081014223871,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,spearman_high,1684,22,-0.0094796842524536,-0.111844247743634,0.0913341327807112,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,MAE_high,1684,22,-2.7883976063829805,-4.56734490938927,-0.7447380758762663,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,MAE_low,1684,22,0.0351060984308132,-0.6973364660834686,0.7869913300756041,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C2,MAE_all,1684,22,-0.4377134055819483,-1.1462312876568173,0.2634817250623643,A9 E1 contrasts.csv
+PURE,MMPD-B,RhythmFormer,C2,signed_error_high,1684,22,3.893783244680851,-0.1128251388816784,7.957263072575738,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C2,signed_error_low,1684,22,-0.9595666904422258,-3.860011724885763,1.7543713409419797,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C2,hit_high,1684,22,0.06264775413711586,0.006535947712418314,0.11418144470630658,computed now (same code as E1/B1)
+PURE,MMPD-B,RhythmFormer,C2,spearman_high,1684,22,0.0999888540458647,-0.1007282705695128,0.2759870588011073,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C2,MAE_high,1684,22,-2.3811502659574466,-5.13520594684309,0.2242954560711847,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C2,MAE_low,1684,22,-1.0832738944365186,-3.327198582704697,0.9067374468803396,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C2,MAE_all,1684,22,-1.3006142369358666,-2.943355639834541,0.1811407130275693,test run confirmatory.csv
+E1,MMPD-B,RhythmFormer,C2,signed_error_high,1684,22,1.3256316489361704,-1.240212383339636,3.31284186734808,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,signed_error_low,1684,22,1.5914764621968611,0.435571210415355,2.827329416037965,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,hit_high,1684,22,0.0153664302600472,-0.0440938356601007,0.0666666666666666,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,spearman_high,1684,22,0.0031000098510278,-0.124527671860437,0.1216672666778951,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,MAE_high,1684,22,-0.7854055851063825,-2.1323026532630185,0.6642773458443536,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,MAE_low,1684,22,1.230385164051355,0.1868091682269723,2.3319113393621227,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C2,MAE_all,1684,22,0.8928240053444186,0.0590479122328165,1.845282258522716,A9 E1 contrasts.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,signed_error_high,2657,107,3.994278169014084,1.983078387605042,6.0401783095219495,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,signed_error_low,2657,107,1.3464095744680855,0.6975005539022843,1.9603919710198032,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,hit_high,2657,107,0.026604068857589962,-0.007577203331020117,0.05851128697457186,computed now (same code as E1/B1)
+PURE,VIPL-HR,FactorizePhys (matched),C2,spearman_high,2657,107,0.1961585844981016,0.0779297610752864,0.3192815929580566,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,MAE_high,2657,107,-3.9135269953051632,-5.927944106501798,-2.012315609612963,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,MAE_low,2657,107,0.2156130660120023,-0.1045304333589295,0.5768674451978898,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C2,MAE_all,2657,107,-0.1154019257307747,-0.4838248299531825,0.2713289796214326,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,signed_error_high,2657,107,-1.77156690140845,-3.7203131590973015,-0.2014947808693961,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,signed_error_low,2657,107,-2.2794982610474626,-2.9641285400456816,-1.6604859611574765,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,hit_high,2657,107,-0.0266040688575899,-0.0632191276156793,0.0056264750053636,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,spearman_high,2657,107,-0.0313898513585228,-0.1119332486361237,0.0546897492176862,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,MAE_high,2657,107,1.3252053990610324,0.1569585264653104,2.738618279059578,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,MAE_low,2657,107,-1.478203423349702,-2.127204632026692,-0.890566414118663,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C2,MAE_all,2657,107,-1.2534664722117672,-1.8463233583958143,-0.725312960774287,A9 E1 contrasts.csv
+PURE,VIPL-HR,PhysNet,C2,signed_error_high,2657,107,-2.4812940140845128,-6.7082095276252405,1.743427662609521,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C2,signed_error_low,2657,107,1.1354337152209488,0.0075808055016562,2.3838878923881124,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C2,hit_high,2657,107,-0.014084507042253521,-0.060610246107483674,0.033982322441451766,computed now (same code as E1/B1)
+PURE,VIPL-HR,PhysNet,C2,spearman_high,2657,107,0.0085828895553834,-0.1604507620623803,0.1705339021401347,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C2,MAE_high,2657,107,2.0355291471048544,-1.9871227126261983,5.920769997589704,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C2,MAE_low,2657,107,2.4753870021822166,0.0832261567277388,4.846128126379584,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C2,MAE_all,2657,107,2.440125533182788,-0.0674768962178268,4.798136257061138,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,PhysNet,C2,signed_error_high,2657,107,3.2790492957746538,1.1824300758626898,5.719973385989007,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,signed_error_low,2657,107,1.046248465630114,0.3205660900812612,1.7431315487668708,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,hit_high,2657,107,0.0485133020344287,0.0062885699943898,0.0909090909090909,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,spearman_high,2657,107,0.0849682080085076,-0.0631089665095852,0.2136819913053339,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,MAE_high,2657,107,-3.264064945226921,-5.467250465731937,-1.3254004983365997,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,MAE_low,2657,107,0.2497587629569041,-0.2653802488238018,0.7873001429207376,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C2,MAE_all,2657,107,-0.0319290239618605,-0.491900035151154,0.4460928013354446,A9 E1 contrasts.csv
+PURE,VIPL-HR,RhythmFormer,C2,signed_error_high,2657,107,1.656029929577464,0.1814769252196361,3.199241286057692,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C2,signed_error_low,2657,107,1.718014781096562,0.1203402558027588,3.543902043956112,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C2,hit_high,2657,107,0.010954616588419397,-0.040258152173913056,0.06467897479427508,computed now (same code as E1/B1)
+PURE,VIPL-HR,RhythmFormer,C2,spearman_high,2657,107,0.0900583726502471,-0.0134380815663548,0.1896557265876651,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C2,MAE_high,2657,107,-1.6107932316118927,-3.0035365002722987,-0.290923348139511,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C2,MAE_low,2657,107,1.377436664620845,-0.2271043772593556,3.1853696107769527,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C2,MAE_all,2657,107,1.137883421151675,-0.3411525935426378,2.7949968032089805,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,RhythmFormer,C2,signed_error_high,2657,107,1.364436619718309,-0.1696779966098255,3.140195148682998,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,signed_error_low,2657,107,-0.3677692819148947,-1.4018913893149785,0.5386647006385137,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,hit_high,2657,107,0.0046948356807511,-0.0399999999999999,0.0511783168422172,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,spearman_high,2657,107,0.1125263534738817,0.0041488710835924,0.2462212078689822,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,MAE_high,2657,107,-1.2013302034428797,-2.8518892239278717,0.1612041723248843,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,MAE_low,2657,107,-0.2092288086470256,-1.157522610834016,0.6083950058976463,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C2,MAE_all,2657,107,-0.2887612125203868,-1.093888903765952,0.4280423140149227,A9 E1 contrasts.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_high,1474,75,1.365919237012987,0.1406881139021898,2.472133646787194,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_low,1474,75,0.3018465909090909,-0.0625773110875227,0.6865416740145335,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,hit_high,1474,75,0.03625541125541124,-0.01399688958009334,0.08545461360228976,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,spearman_high,1474,75,0.0782138888175606,-0.034894871381611,0.1656382395771159,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,MAE_high,1474,75,-1.5561586850649352,-2.981166733596841,-0.0460410821633272,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,MAE_low,1474,75,-0.4411604020979021,-1.146733057205254,0.1168803712436461,test run confirmatory.csv
+PURE,MCD-rPPG test,FactorizePhys (matched),C3,MAE_all,1474,75,-0.9071298337856172,-1.7855100548171423,-0.0769743260822433,test run confirmatory.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_high,1474,75,0.2092633928571429,-1.6809061092945967,2.242873901383628,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_low,1474,75,-0.2540428321678321,-0.9782545727800088,0.2881043576774615,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,hit_high,1474,75,0.0286796536796537,-0.0134912948361515,0.0758497855773601,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,spearman_high,1474,75,0.0298855069324854,-0.0583221559659494,0.1233506401283847,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_high,1474,75,-0.7533482142857144,-1.8909047891061777,0.3079093705476867,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_low,1474,75,-0.4179414335664336,-1.468276077060671,0.5331781233332215,A9 E1 contrasts.csv
+E1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_all,1474,75,-0.5581114314789689,-1.59547030463586,0.3678026894555564,A9 E1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_high,1474,75,-0.1160460633116883,-1.182547897034368,1.1068833762944672,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,signed_error_low,1474,75,-1.0093422202797202,-2.5848944813647545,0.0664170181796576,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,hit_high,1474,75,0.038961038961039,-0.0034390502138068,0.0799520295202951,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,spearman_high,1474,75,0.0135696173765419,-0.09828923463018,0.1085951777910285,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_high,1474,75,-0.7095931412337659,-1.783932168231862,0.3899818542099273,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_low,1474,75,-1.2524584790209792,-3.118269167416669,-0.0071056375323136,A10 B1 contrasts.csv
+B1,MCD-rPPG test,FactorizePhys (matched),C3,MAE_all,1474,75,-1.025589382632293,-2.3430573480538404,0.0338083724910178,A10 B1 contrasts.csv
+PURE,MCD-rPPG test,PhysNet,C3,signed_error_high,1474,75,8.93174208603896,4.207033200467841,14.268109721522176,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C3,signed_error_low,1474,75,3.324409965034965,-0.6327622032622434,7.700173135593124,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C3,hit_high,1474,75,0.18831168831168832,0.11487358504298387,0.2583467407732436,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,PhysNet,C3,spearman_high,1474,75,0.2893968926117405,0.1329283504105899,0.4340378574587262,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C3,MAE_high,1474,75,-7.698990462662337,-11.618962384712663,-4.019110719390603,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C3,MAE_low,1474,75,-0.7757867132867137,-2.8950048984737777,1.3562199290407324,test run confirmatory.csv
+PURE,MCD-rPPG test,PhysNet,C3,MAE_all,1474,75,-3.669065892130258,-6.279393920953264,-1.05333263376768,test run confirmatory.csv
+E1,MCD-rPPG test,PhysNet,C3,signed_error_high,1474,75,1.8491274350649356,-5.405762324558003,7.558040200724043,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,signed_error_low,1474,75,-5.587576486013987,-16.93075615972812,8.104484507229952,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,hit_high,1474,75,0.1553030303030303,0.1102105315383852,0.2022061821303863,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,spearman_high,1474,75,0.158984159529404,0.0334176714071219,0.2874364428573117,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,MAE_high,1474,75,-8.454241071428571,-11.848676293126186,-5.993906617772551,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,MAE_low,1474,75,-13.334517045454543,-18.87075940740941,-8.82278024198619,A9 E1 contrasts.csv
+E1,MCD-rPPG test,PhysNet,C3,MAE_all,1474,75,-11.294998727951151,-15.19106047326208,-8.001306538402448,A9 E1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,signed_error_high,1474,75,-7.738940746753247,-16.964401780112187,-0.3222907857850457,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,signed_error_low,1474,75,-13.760653409090908,-22.51793241039209,-5.27117639527928,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,hit_high,1474,75,0.0362554112554112,-0.0539140971352458,0.1293205966035387,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,spearman_high,1474,75,0.043813486724329,-0.1164560993544342,0.1971645034488826,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,MAE_high,1474,75,0.7609577922077927,-3.18287170964226,5.512414449896693,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,MAE_low,1474,75,-5.450994318181819,-10.69730952465686,-1.217688329653551,A10 B1 contrasts.csv
+B1,MCD-rPPG test,PhysNet,C3,MAE_all,1474,75,-2.8549546302578026,-7.131257456511701,1.2660463127615782,A10 B1 contrasts.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,signed_error_high,1474,75,-3.806691355519481,-7.34714152131802,-0.1336309106803486,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,signed_error_low,1474,75,0.5982298951048944,-2.5261033971885336,3.505500570169044,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,hit_high,1474,75,-0.12554112554112554,-0.22004819384712615,-0.030303030303030276,computed now (same code as E1/B1)
+PURE,MCD-rPPG test,RhythmFormer,C3,spearman_high,1474,75,-0.1366689161599653,-0.2457601912657026,-0.0342999400712566,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,MAE_high,1474,75,4.267070819805196,0.2460030626167078,8.193155146125337,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,MAE_low,1474,75,3.2233391608391577,0.3320049428252172,6.438500424682914,test run confirmatory.csv
+PURE,MCD-rPPG test,RhythmFormer,C3,MAE_all,1474,75,3.6595255257801895,0.6418122127296947,6.685005751146304,test run confirmatory.csv
+E1,MCD-rPPG test,RhythmFormer,C3,signed_error_high,1474,75,-1.442015016233766,-9.928832787070526,7.727631242306463,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,signed_error_low,1474,75,4.212194055944056,-7.789855940865852,17.662694155522804,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,hit_high,1474,75,0.0438311688311688,-0.0623256981792263,0.1506399241843956,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,spearman_high,1474,75,-0.0328449048163997,-0.2103172921590966,0.1658009084177357,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,MAE_high,1474,75,-0.2358969155844157,-3.345752181402657,2.673971162577669,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,MAE_low,1474,75,3.313483391608392,-5.536182346885225,14.601303496027365,A9 E1 contrasts.csv
+E1,MCD-rPPG test,RhythmFormer,C3,MAE_all,1474,75,1.8301602781546824,-3.085518633149266,9.117481946559437,A9 E1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,signed_error_high,1474,75,5.400897930194805,1.0737523675114151,9.813932464623717,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,signed_error_low,1474,75,9.353146853146852,4.114026488003875,15.378854376125842,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,hit_high,1474,75,-0.0606060606060605,-0.1579843362192482,0.0356665196942974,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,spearman_high,1474,75,-0.1462834157671808,-0.3562737926404252,0.0672025948565863,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,MAE_high,1474,75,2.859298904220779,0.0577467769724328,5.689598981054958,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,MAE_low,1474,75,6.230878496503497,2.6969540819503584,10.154022779812856,A10 B1 contrasts.csv
+B1,MCD-rPPG test,RhythmFormer,C3,MAE_all,1474,75,4.821860159430123,2.2144806203548755,7.755499880005417,A10 B1 contrasts.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,signed_error_high,1684,22,3.860538563829787,0.7745427402269016,6.044014111423678,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,signed_error_low,1684,22,2.9932128209700424,1.878507912714321,4.336801638870215,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,hit_high,1684,22,0.027186761229314422,-0.012579608356645452,0.06641280756538877,computed now (same code as E1/B1)
+PURE,MMPD-B,FactorizePhys (matched),C3,spearman_high,1684,22,-0.0413169634116434,-0.1211708398549635,0.0643390605645249,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,MAE_high,1684,22,-2.7385305851063837,-4.546254630509122,-0.4267082630860637,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,MAE_low,1684,22,0.4154221647646222,-0.4112858500410395,1.3239065019818632,test run confirmatory.csv
+PURE,MMPD-B,FactorizePhys (matched),C3,MAE_all,1684,22,-0.1127338182897859,-1.0374008118801283,0.8181185859440642,test run confirmatory.csv
+E1,MMPD-B,FactorizePhys (matched),C3,signed_error_high,1684,22,-0.0374002659574467,-2.136125900122708,1.549789781596902,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,signed_error_low,1684,22,-0.9729404422253928,-2.299312328482005,0.3553256031392947,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,hit_high,1684,22,-0.0200945626477541,-0.0547446724731713,0.0103902867965367,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,spearman_high,1684,22,0.0274915504700858,-0.042897831630685,0.0938314101389623,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,MAE_high,1684,22,-0.3532247340425544,-1.4740831378824293,1.0717627245508967,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,MAE_low,1684,22,-0.8392029243937232,-1.6243176287867822,-0.0681349472951645,A9 E1 contrasts.csv
+E1,MMPD-B,FactorizePhys (matched),C3,MAE_all,1684,22,-0.7578217785035625,-1.4376631007025886,-0.1131754103627975,A9 E1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,signed_error_high,1684,22,-3.6070478723404262,-6.390932033879545,-1.8800622752051253,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,signed_error_low,1684,22,-3.4128142831669046,-4.543116966143255,-2.3257043965663597,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,hit_high,1684,22,-0.0319148936170212,-0.0869606389986824,0.014563327851168,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,spearman_high,1684,22,-0.0085361697591389,-0.1156312580362612,0.0986312222114658,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,MAE_high,1684,22,1.7287234042553197,-0.0112811557364259,4.134862589942717,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,MAE_low,1684,22,-2.0620653530670467,-2.817497974853961,-1.3788416396668888,A10 B1 contrasts.csv
+B1,MMPD-B,FactorizePhys (matched),C3,MAE_all,1684,22,-1.427265810570071,-2.225799016240252,-0.66410959406127,A10 B1 contrasts.csv
+PURE,MMPD-B,PhysNet,C3,signed_error_high,1684,22,7.014627659574468,3.18454883975607,11.783854166666666,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C3,signed_error_low,1684,22,4.555434201141226,1.205595777939681,8.271354483125274,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C3,hit_high,1684,22,0.0756501182033097,0.025423056228140988,0.1322751322751323,computed now (same code as E1/B1)
+PURE,MMPD-B,PhysNet,C3,spearman_high,1684,22,-0.037142971633993,-0.1618712461001581,0.1077106975841778,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C3,MAE_high,1684,22,-5.709773936170212,-9.628044498124313,-2.431129354990583,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C3,MAE_low,1684,22,0.6670158701854488,-0.3174309265937099,1.857951130470212,test run confirmatory.csv
+PURE,MMPD-B,PhysNet,C3,MAE_all,1684,22,-0.4008313539192401,-1.7819122360148256,0.7919276319416987,test run confirmatory.csv
+E1,MMPD-B,PhysNet,C3,signed_error_high,1684,22,-1.770279255319149,-5.197865938067924,1.8356004563053103,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,signed_error_low,1684,22,-1.3733171362339516,-2.375076106183347,-0.5423512000315125,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,hit_high,1684,22,-0.0035460992907801,-0.0789835089677511,0.0825410872313526,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,spearman_high,1684,22,-0.017324657844947,-0.2174989121633765,0.1471553169964521,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,MAE_high,1684,22,1.770279255319149,-2.1163656257907406,5.580691102454494,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,MAE_low,1684,22,-0.5708920292439371,-1.2188521029996229,0.0822575966354169,A9 E1 contrasts.csv
+E1,MMPD-B,PhysNet,C3,MAE_all,1684,22,-0.1788431561757715,-1.0604137078925142,0.8392567942254759,A9 E1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,signed_error_high,1684,22,-4.5794547872340425,-8.23465326780914,-0.3322816321394274,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,signed_error_low,1684,22,-5.88779422253923,-7.96820840437409,-4.152242611823179,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,hit_high,1684,22,-0.0319148936170212,-0.1113785071189279,0.0497286295793758,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,spearman_high,1684,22,0.0322224478362743,-0.0859852547351777,0.1789670913597163,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,MAE_high,1684,22,2.5598404255319163,-0.900361001870262,5.710304690269408,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,MAE_low,1684,22,-4.78445970042796,-6.272841614150207,-3.5264641334565003,A10 B1 contrasts.csv
+B1,MMPD-B,PhysNet,C3,MAE_all,1684,22,-3.55459471496437,-5.114795763748171,-2.0161265295321917,A10 B1 contrasts.csv
+PURE,MMPD-B,RhythmFormer,C3,signed_error_high,1684,22,-0.5236037234042558,-8.268499768893854,8.961655791549436,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C3,signed_error_low,1684,22,-1.3005973609129815,-5.855187180984964,4.233318650893531,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C3,hit_high,1684,22,0.0508274231678487,-0.033494428566841095,0.14103290183387263,computed now (same code as E1/B1)
+PURE,MMPD-B,RhythmFormer,C3,spearman_high,1684,22,0.0178842383634242,-0.1699913741744309,0.2083897526619265,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C3,MAE_high,1684,22,-0.8643617021276592,-7.466145196306264,4.343938908811473,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C3,MAE_low,1684,22,-2.196638730385164,-4.838215809332208,0.1351246155204324,test run confirmatory.csv
+PURE,MMPD-B,RhythmFormer,C3,MAE_all,1684,22,-1.97353770783848,-3.7474115639086434,-0.2902766406130618,test run confirmatory.csv
+E1,MMPD-B,RhythmFormer,C3,signed_error_high,1684,22,-2.992021276595745,-5.280717558947029,-0.7250236503213165,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,signed_error_low,1684,22,-1.502875356633381,-3.3030567844226306,0.3153292843458902,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,hit_high,1684,22,-0.0437352245862884,-0.0914461943223005,0.0187074829931972,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,spearman_high,1684,22,-0.0323630106254036,-0.1865023257259473,0.1159536936258375,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,MAE_high,1684,22,1.4045877659574473,-0.3690868982605172,3.462936242971454,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,MAE_low,1684,22,-1.3407186162624825,-2.048192637696298,-0.551397254380476,A9 E1 contrasts.csv
+E1,MMPD-B,RhythmFormer,C3,MAE_all,1684,22,-0.8809939133016632,-1.5607410281490406,-0.2001551097024707,A9 E1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,signed_error_high,1684,22,-1.1469414893617025,-4.268345424107142,2.2495591338424434,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,signed_error_low,1684,22,-0.9595666904422254,-3.3889314016860683,0.8667705307011833,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,hit_high,1684,22,-0.0366430260047281,-0.0823772621667889,0.0140191014920478,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,spearman_high,1684,22,-0.0937911428895481,-0.2137827545376286,0.0280451000357413,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,MAE_high,1684,22,1.113696808510639,-0.9382604542154552,2.5503836950814125,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,MAE_low,1684,22,-1.148470934379458,-3.1318413179800566,0.5948265169751139,A10 B1 contrasts.csv
+B1,MMPD-B,RhythmFormer,C3,MAE_all,1684,22,-0.7696518705463179,-2.3841950645760965,0.5923714117986362,A10 B1 contrasts.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,signed_error_high,2657,107,1.5349911971830992,-0.0555839728500141,3.192802452119801,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,signed_error_low,2657,107,0.6453943330605568,0.2697111774485113,1.0590755168252215,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,hit_high,2657,107,0.025039123630672955,-0.003509705113848443,0.058826518412242915,computed now (same code as E1/B1)
+PURE,VIPL-HR,FactorizePhys (matched),C3,spearman_high,2657,107,0.0281900323649622,-0.0558668000689848,0.1247063161367808,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,MAE_high,2657,107,-1.510441118935838,-3.2020923974210587,-0.1042791889483087,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,MAE_low,2657,107,-0.2659642662302239,-0.5814668819271991,0.0583676717747207,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,FactorizePhys (matched),C3,MAE_all,2657,107,-0.3657285001881828,-0.6731653492572559,-0.0431427525053091,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,signed_error_high,2657,107,0.2200704225352107,-1.2435180131004369,1.671745768244144,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,signed_error_low,2657,107,-0.2876943535188216,-0.8179569637667142,0.2872334404545192,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,hit_high,2657,107,-0.0031298904538341,-0.0372439478584729,0.0318181818181818,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,spearman_high,2657,107,0.0185478461636134,-0.0776956179287713,0.107060029108084,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,MAE_high,2657,107,-0.1720559467918629,-1.6075015056829565,1.2431769965277777,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,MAE_low,2657,107,-0.4474367498636124,-0.806543236164393,-0.0785188019536172,A9 E1 contrasts.csv
+E1,VIPL-HR,FactorizePhys (matched),C3,MAE_all,2657,107,-0.4253606824739678,-0.7924404653315985,-0.0565747985665703,A9 E1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,signed_error_high,2657,107,-1.6670334507042248,-3.847511741984628,-0.0807847201928719,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,signed_error_low,2657,107,-2.547533500409165,-3.209911268363727,-1.941526349300147,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,hit_high,2657,107,-0.0109546165884193,-0.0426580141165557,0.0238095238095238,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,spearman_high,2657,107,-0.0065946430597922,-0.0992814484869159,0.0850373466181228,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,MAE_high,2657,107,1.0039074726134576,-0.2813305793766781,2.474126124570416,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,MAE_low,2657,107,-1.759000358019641,-2.365622627056528,-1.1905862542711962,A10 B1 contrasts.csv
+B1,VIPL-HR,FactorizePhys (matched),C3,MAE_all,2657,107,-1.537510193200351,-2.094424191748182,-1.0271410356242725,A10 B1 contrasts.csv
+PURE,VIPL-HR,PhysNet,C3,signed_error_high,2657,107,2.701364436619723,-1.290670647174544,6.320467631609329,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C3,signed_error_low,2657,107,2.792073700900163,0.5243890302159386,4.566714074920337,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C3,hit_high,2657,107,0.015649452269170583,-0.030158909717733252,0.0625911461002795,computed now (same code as E1/B1)
+PURE,VIPL-HR,PhysNet,C3,spearman_high,2657,107,0.0350050901139592,-0.1819861450074337,0.2426066793765077,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C3,MAE_high,2657,107,-2.760558489827857,-6.091867090928916,0.8991321420743981,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C3,MAE_low,2657,107,1.3100701548008715,0.6178007394204538,2.048989363187292,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,PhysNet,C3,MAE_all,2657,107,0.9837457659013916,0.3857568739306674,1.60470491161163,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,PhysNet,C3,signed_error_high,2657,107,-3.422095070422537,-8.916683708011545,1.2021484374999976,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,signed_error_low,2657,107,-1.3890842369067105,-2.11546479562267,-0.6824172974809201,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,hit_high,2657,107,-0.0266040688575899,-0.0848214285714285,0.032887433046836,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,spearman_high,2657,107,-0.0562318966954138,-0.2895743695230595,0.1435337470736679,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,MAE_high,2657,107,3.1235524256651046,-1.3227088087946943,8.47365220637279,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,MAE_low,2657,107,-0.5968345096835795,-1.4729987021602509,0.3988185495145226,A9 E1 contrasts.csv
+E1,VIPL-HR,PhysNet,C3,MAE_all,2657,107,-0.2985874576590142,-1.359806605471785,1.0306450755128742,A9 E1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,signed_error_high,2657,107,-3.994278169014085,-7.483299431163593,-0.5043302142486727,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,signed_error_low,2657,107,-7.46662745499182,-10.297145677705712,-4.659446105950535,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,hit_high,2657,107,-0.0359937402190923,-0.09366436197987,0.0208358494363928,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,spearman_high,2657,107,0.0037640700911007,-0.1733128750543169,0.19504612435017,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,MAE_high,2657,107,3.0906885758998435,-0.415733357007576,6.348204936594198,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,MAE_low,2657,107,-5.257477495908352,-7.476367155108533,-2.7417005029995027,A10 B1 contrasts.csv
+B1,VIPL-HR,PhysNet,C3,MAE_all,2657,107,-4.588241751348638,-6.607311205599814,-2.2622932103576177,A10 B1 contrasts.csv
+PURE,VIPL-HR,RhythmFormer,C3,signed_error_high,2657,107,-2.5638204225352106,-7.3876977876584125,2.4403922234654702,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C3,signed_error_low,2657,107,-0.8280802475450061,-8.141310437056825,3.75989100357289,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C3,hit_high,2657,107,-0.03286384976525821,-0.08588416208855705,0.022399257271976336,computed now (same code as E1/B1)
+PURE,VIPL-HR,RhythmFormer,C3,spearman_high,2657,107,-0.0832380216621117,-0.3037299765074965,0.1237974761680088,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C3,MAE_high,2657,107,2.6950802034428816,-1.7753501066094122,6.91129566947422,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C3,MAE_low,2657,107,-0.661072609792687,-5.396778579472913,3.0906307425393327,VIPL-HR stage (c1) confirmatory.csv
+PURE,VIPL-HR,RhythmFormer,C3,MAE_all,2657,107,-0.3920246048174653,-4.549682182833823,3.1714871940167035,VIPL-HR stage (c1) confirmatory.csv
+E1,VIPL-HR,RhythmFormer,C3,signed_error_high,2657,107,-2.3492517605633814,-5.056158362456575,0.3962769968629314,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,signed_error_low,2657,107,-3.849350450081836,-6.036252652690327,-0.948172556930712,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,hit_high,2657,107,-0.0219092331768388,-0.0708961839737482,0.0269851994851994,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,spearman_high,2657,107,0.0005546627570191,-0.1210986858115783,0.11752072782488,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,MAE_high,2657,107,1.5954078638497642,-0.1042222015464797,3.2886461972481698,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,MAE_low,2657,107,-3.121969619476271,-4.897116464771549,-0.9466417307364222,A9 E1 contrasts.csv
+E1,VIPL-HR,RhythmFormer,C3,MAE_all,2657,107,-2.743798221678585,-4.387196947381067,-0.8334877974282551,A9 E1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,signed_error_high,2657,107,-0.0110035211267606,-2.8383552281290965,2.9427649456521734,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,signed_error_low,2657,107,0.3337254500818325,-1.1765993408379505,1.6636104357985753,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,hit_high,2657,107,0.001564945226917,-0.0578043480173498,0.0632232968881412,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,spearman_high,2657,107,-0.0338754261885179,-0.1637127302959239,0.1244797149913231,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,MAE_high,2657,107,0.0884291862284823,-2.4490949879412955,2.053544085282993,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,MAE_low,2657,107,0.4233548145117278,-0.8490194732189952,1.5575688719646272,A10 B1 contrasts.csv
+B1,VIPL-HR,RhythmFormer,C3,MAE_all,2657,107,0.3965053004641839,-0.6956382791752762,1.4110672624517675,A10 B1 contrasts.csv

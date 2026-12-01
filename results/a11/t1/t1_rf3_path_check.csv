@@ -1,0 +1,4 @@
+part,rows_old,rows_new,matched,max_abs_difference
+contrast,39,39,39,0.0
+interaction,39,39,39,0.0
+phase,6,6,6,0.0

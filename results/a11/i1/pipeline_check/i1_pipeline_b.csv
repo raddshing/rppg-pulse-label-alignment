@@ -1,0 +1,7 @@
+part,group,recordings_error_gt_3bpm,ratio_about_half,ratio_about_2,ratio_other,below_reference,above_reference,recordings,reference_HR_< 80,reference_HR_80-100,reference_HR_100-120,reference_HR_>= 120,verified_window_share_median,verified_window_share_min,recordings_all_windows_verified
+per seed,seed 20261131,12,3,0,9,8,4,,,,,,,,
+per seed,seed 20261132,11,1,0,10,8,3,,,,,,,,
+per seed,seed 20261133,9,0,0,9,6,3,,,,,,,,
+per recording,recordings with an error > 3 bpm in at least one seed,,,,,,,17,2,4,10,1,0.8333333333333334,0.5,8
+per recording,in all three seeds,,,,,,,5,1,2,1,1,0.8333333333333334,0.8333333333333334,2
+per recording,other recordings,,,,,,,25,3,9,11,2,1.0,0.25,18

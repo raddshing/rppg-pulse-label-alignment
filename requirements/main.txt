@@ -1,0 +1,92 @@
+# Environment "main" (Python 3.11.17, Linux x86_64): pip list --format=freeze of the environment used for the reported runs (OPS2 7.25b).
+absl-py==2.5.0
+antlr4-python3-runtime==4.9.3
+asyncio-atexit==1.0.1
+certifi==2026.7.22
+cffi==2.1.1
+cloudpickle==3.1.2
+contourpy==1.3.3
+cuda-bindings==12.9.7
+cuda-pathfinder==1.6.0
+cuda-toolkit==12.6.3
+cycler==0.12.1
+Deprecated==1.3.1
+filelock==3.32.3
+flatbuffers==25.12.19
+fonttools==4.66.1
+formulaic==1.2.2
+fsspec==2026.7.0
+h11==0.16.0
+h5py==3.16.0
+httpcore==1.0.9
+imageio-ffmpeg==0.6.0
+interface_meta==2.0.1
+Jinja2==3.1.6
+joblib==1.6.0
+kiwisolver==1.5.1
+markdown-it-py==4.0.0
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+mdurl==0.1.2
+mediapipe==1.1.0
+mpmath==1.3.0
+narwhals==2.26.0
+networkx==3.6.1
+neurokit2==0.2.10
+numpy==2.4.6
+nvidia-cublas-cu12==12.6.4.*  # used: build 1
+nvidia-cuda-cupti-cu12==12.6.80
+nvidia-cuda-nvrtc-cu12==12.6.85
+nvidia-cuda-runtime-cu12==12.6.77
+nvidia-cudnn-cu12==9.10.2.*  # used: build 21
+nvidia-cufft-cu12==11.3.0.*  # used: build 4
+nvidia-cufile-cu12==1.11.1.*  # used: build 6
+nvidia-curand-cu12==10.3.7.*  # used: build 77
+nvidia-cusolver-cu12==11.7.1.*  # used: build 2
+nvidia-cusparse-cu12==12.5.4.*  # used: build 2
+nvidia-cusparselt-cu12==0.7.1
+nvidia-nccl-cu12==2.29.3
+nvidia-nvjitlink-cu12==12.9.86
+nvidia-nvshmem-cu12==3.4.5
+nvidia-nvtx-cu12==12.6.77
+omegaconf==2.3.0
+opencv-contrib-python==5.0.0.*  # used: build 93
+opentelemetry-api==1.41.0
+opentelemetry-exporter-otlp-proto-common==1.41.0
+opentelemetry-exporter-otlp-proto-http==1.41.0
+opentelemetry-instrumentation==0.62b0
+opentelemetry-instrumentation-httpx==0.62b0
+opentelemetry-instrumentation-requests==0.62b0
+opentelemetry-instrumentation-threading==0.62b0
+opentelemetry-instrumentation-urllib==0.62b0
+opentelemetry-proto==1.41.0
+opentelemetry-sdk==1.41.0
+opentelemetry-semantic-conventions==0.62b0
+opentelemetry-util-http==0.62b0
+packaging==26.3
+pandas==3.0.6
+patsy==1.0.3
+pillow==12.3.0
+pip==26.2.1
+pyarrow==25.0.1
+pycparser==3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+PyYAML==6.0
+scikit-learn==1.9.1
+scipy==1.17.1
+setuptools==82.0.1
+six==1.17.0
+sounddevice==0.5.6
+statsmodels==0.15.0
+sympy==1.14.0
+synapseclient==4.12.0
+threadpoolctl==3.7.0
+torch==2.14.1+cu126
+tqdm==4.70.1
+triton==3.8.0
+typing_extensions==4.16.0
+urllib3==2.6.3
+wheel==0.48.0
+wrapt==2.5.0
+yacs==0.1.8

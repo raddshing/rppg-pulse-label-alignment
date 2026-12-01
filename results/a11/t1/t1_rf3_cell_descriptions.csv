@@ -1,0 +1,4 @@
+dataset,backbone,name,high_HR_cost,high_HR_benefit,form,all_MAE_above_0,MAE_high_ci_hi
+MCD-rPPG test,RhythmFormer,(i)-(i-pc) PURE,False,True,"MAE below 0, hit rate above 0, signed error above 0",False,-0.24600306261670815
+MMPD-B,RhythmFormer,(i)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,7.46614519630626
+VIPL-HR,RhythmFormer,(i)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,1.775350106609406

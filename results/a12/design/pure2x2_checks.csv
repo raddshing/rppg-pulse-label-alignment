@@ -1,0 +1,40 @@
+check,value,passed
+"cache/pools/FPm_polarity_explicit_all_manifest.csv: same items, targets, contexts, reference HR, tau, rounding keys as (ii-lag)",2384,True
+"cache/pools_e7/FPm_lag_frac_0.25_all_manifest.csv: same items, targets, contexts, reference HR, tau, rounding keys as (ii-lag)",2384,True
+"cache/pools_e7/FPm_lag_frac_0.5_all_manifest.csv: same items, targets, contexts, reference HR, tau, rounding keys as (ii-lag)",2384,True
+"cache/pools_e7/FPm_lag_frac_0.75_all_manifest.csv: same items, targets, contexts, reference HR, tau, rounding keys as (ii-lag)",2384,True
+tau of the manifest = int tau_rec of the tau table,2384,True
+"(ii-lag) mean |phi|, all = 7.15 PURE FactorizePhys table (outputs/715/ubfc_phase_error.csv)",78.2672847885 vs 78.2672847885 (items 2384 vs 2384),True
+"(ii-lag) mean |phi|, target 70-100 bpm = 7.15 PURE FactorizePhys table (outputs/715/ubfc_phase_error.csv)",40.8271817601 vs 40.8271817601 (items 1021 vs 1021),True
+"(ii-lag) mean |phi|, target 100-140 bpm = 7.15 PURE FactorizePhys table (outputs/715/ubfc_phase_error.csv)",106.3130259418 vs 106.3130259418 (items 1363 vs 1363),True
+delay d = (ii-pc) wave of editor_pc.injection_wave (array equal),2384/2384,True
+delay tau + T*/2 = editor_pc.lag_shift_wave (array equal; otherwise max |difference| <= 1e-12),"2379/2384 equal, max |difference| 5.806e-14",True
+delay d + 0.25 (tau + T*/2 - d) = editor_frac.lag_frac_wave 0.25 (array equal),2384/2384,True
+delay d + 0.5 (tau + T*/2 - d) = editor_frac.lag_frac_wave 0.5 (array equal),2384/2384,True
+delay d + 0.75 (tau + T*/2 - d) = editor_frac.lag_frac_wave 0.75 (array equal),2384/2384,True
+(ii-pc): positions inside the 330-sample target context,2384/2384,True
+"(ii-pc): achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg)","median 0.000 deg, within 10 deg 1.0000, q05 0.00, q95 0.00, max |.| 0.00",True
+(ii-lag): positions inside the 330-sample target context,2384/2384,True
+"(ii-lag): achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg)","median -0.013 deg, within 10 deg 0.9803, q05 -4.20, q95 4.39, max |.| 66.93",True
+(ii-M): positions inside the 330-sample target context,2384/2384,True
+"(ii-M): achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg)","median -0.019 deg, within 10 deg 0.9895, q05 -3.82, q95 3.54, max |.| 34.08",True
+(ii-D): positions inside the 330-sample target context,2384/2384,True
+"(ii-D): achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg)","median 0.001 deg, within 10 deg 0.9983, q05 -1.49, q95 1.52, max |.| 27.07",True
+(ii-pc): delay range (frames),2.000 to 2.000,True
+(ii-lag): delay range (frames),-8.559 to 7.801,True
+(ii-M): delay range (frames),-3.645 to 2.242,True
+(ii-D): delay range (frames),-3.115 to 7.787,True
+70-75: (ii-D) circular mean 0 and R_b equal to (ii-lag),"-6.8e-16 deg, dR 1.1e-16",True
+75-80: (ii-D) circular mean 0 and R_b equal to (ii-lag),"5.7e-16 deg, dR 0.0e+00",True
+80-85: (ii-D) circular mean 0 and R_b equal to (ii-lag),"2.2e-15 deg, dR 1.1e-16",True
+85-90: (ii-D) circular mean 0 and R_b equal to (ii-lag),"3.8e-15 deg, dR -1.1e-16",True
+90-95: (ii-D) circular mean 0 and R_b equal to (ii-lag),"8.2e-16 deg, dR 0.0e+00",True
+95-100: (ii-D) circular mean 0 and R_b equal to (ii-lag),"8.3e-16 deg, dR -1.1e-16",True
+100-105: (ii-D) circular mean 0 and R_b equal to (ii-lag),"2.2e-15 deg, dR -1.1e-16",True
+105-110: (ii-D) circular mean 0 and R_b equal to (ii-lag),"3.4e-15 deg, dR 2.2e-16",True
+110-115: (ii-D) circular mean 0 and R_b equal to (ii-lag),"6.4e-15 deg, dR -2.2e-16",True
+115-120: (ii-D) circular mean 0 and R_b equal to (ii-lag),"9.1e-16 deg, dR 0.0e+00",True
+120-125: (ii-D) circular mean 0 and R_b equal to (ii-lag),"-3.8e-15 deg, dR 1.1e-16",True
+125-130: (ii-D) circular mean 0 and R_b equal to (ii-lag),"9.8e-16 deg, dR 0.0e+00",True
+130-135: (ii-D) circular mean 0 and R_b equal to (ii-lag),"1.8e-14 deg, dR 0.0e+00",True
+135-140: (ii-D) circular mean 0 and R_b equal to (ii-lag),"4.7e-15 deg, dR 0.0e+00",True

@@ -1,0 +1,3 @@
+list,items,items_outside_start_chunk,share_items_outside,source_frames,source_frames_outside,share_frames_outside,items_touching_ge100_or_undeterminable,share_items_touching,outside_frames_in_chunks_ge100,outside_frames_undeterminable,items_by_touched_chunk_class
+PhysNet,1080,1080,1.0,198219,60254,0.30397691442293623,199,0.18425925925925926,2328,5799,agreement: 993; undeterminable: 119
+RhythmFormer/FactorizePhys,840,840,1.0,193791,59689,0.3080070797921472,178,0.2119047619047619,2976,6230,agreement: 762; undeterminable: 98

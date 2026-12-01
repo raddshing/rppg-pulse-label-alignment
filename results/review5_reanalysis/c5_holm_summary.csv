@@ -1,0 +1,6 @@
+quantity,value
+contrasts,24
+"recomputed point, interval and windows equal to the stored values",24
+uncorrected 95% interval excludes 0,19
+Holm-adjusted p < 0.05,13
+Holm-adjusted p < 0.05: contrasts,C1 PhysNet MMPD-B; C3 PhysNet MMPD-B; C1 PhysNet MCD-rPPG test; C3 PhysNet MCD-rPPG test; C1 RhythmFormer MMPD-B; C4 RhythmFormer MMPD-B; C1 RhythmFormer MCD-rPPG test; C2 RhythmFormer MCD-rPPG test; C4 RhythmFormer MCD-rPPG test; C1 FactorizePhys (matched) MMPD-B; C2 FactorizePhys (matched) MMPD-B; C1 FactorizePhys (matched) MCD-rPPG test; C2 FactorizePhys (matched) MCD-rPPG test

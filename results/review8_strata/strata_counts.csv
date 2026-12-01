@@ -1,0 +1,5 @@
+dataset,metadata_field,stratum,values,recordings,windows,subjects,recordings_high,windows_high,subjects_high,reference_HR_high_median,reference_HR_high_q1,reference_HR_high_q3,rule1_met
+MCD-rPPG test,state,before,before,28,465,28,28,213,28,108.984375,101.953125,116.015625,True
+MCD-rPPG test,state,after,after,61,1009,61,61,403,61,108.984375,105.46875,112.5,True
+VIPL-HR,scene,v7,v7,189,382,102,102,183,55,113.8,106.95,121.65,True
+VIPL-HR,scene,other,"v1, v1-2, v2, v3, v3-2, v4, v5, v6",1155,2275,107,24,30,11,102.85,101.6,105.07499999999999,False

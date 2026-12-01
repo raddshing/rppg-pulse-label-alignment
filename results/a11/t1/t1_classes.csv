@@ -1,0 +1,4 @@
+backbone,cls,sets_with_high_HR_cost,sets_with_high_HR_benefit,sets_with_all_MAE_above_0,sets_excluding_half_PURE_cost
+PhysNet,cost reproduced,3,0,3,
+FactorizePhys (matched),cost reproduced,3,0,1,
+RhythmFormer,no class (item 8c),1,1,1,

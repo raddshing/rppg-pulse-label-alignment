@@ -1,0 +1,4 @@
+population,entry_windows,windows,entry_passing,verified,entry_high,verified_high,entry_high_subjects,verified_high_subjects,in_support,in_support_high,in_support_high_subjects,out_of_support,out_of_support_high,out_last_window_of_recording,out_no_checkpoint_output,out_PhysNet_output_only
+primary,248,248,218,218,101,101,26,26,213,100,26,5,1,5,3,2
+strict,,198,178,178,80,80,19,19,175,80,19,3,0,3,3,0
+frame_units,,242,219,219,112,112,29,29,216,111,29,3,1,3,1,2

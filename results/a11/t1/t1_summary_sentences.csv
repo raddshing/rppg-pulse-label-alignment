@@ -1,0 +1,33 @@
+item,backbone,corpus,sentence
+8d,PhysNet,UBFC-rPPG,Imposing the recording-level phase errors of PURE on UBFC-rPPG resampling raised the high-HR error of PhysNet on 3 of three test sets.
+8e,PhysNet,UBFC-rPPG,(intervals only)
+8e,PhysNet,PURE,(intervals only)
+8f,PhysNet,UBFC-rPPG,The transplanted recording-level phase profile caused a larger cost than its target-bin representation for PhysNet
+8f,PhysNet,PURE,The original recording-level phase profile caused a larger cost than its target-bin representation for PhysNet
+8g,PhysNet,VIPL-HR,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,PhysNet,VIPL-HR,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8g,PhysNet,MMPD-B,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,PhysNet,MMPD-B,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8g,PhysNet,MCD-rPPG test,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,PhysNet,MCD-rPPG test,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8d,FactorizePhys (matched),UBFC-rPPG,Imposing the recording-level phase errors of PURE on UBFC-rPPG resampling raised the high-HR error of FactorizePhys on 3 of three test sets.
+8e,FactorizePhys (matched),UBFC-rPPG,(intervals only)
+8e,FactorizePhys (matched),PURE,(intervals only)
+8f,FactorizePhys (matched),UBFC-rPPG,The transplanted recording-level phase profile caused a larger cost than its target-bin representation for FactorizePhys
+8f,FactorizePhys (matched),PURE,no difference between the two phase conditions was established
+8g,FactorizePhys (matched),VIPL-HR,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,FactorizePhys (matched),VIPL-HR,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8g,FactorizePhys (matched),MMPD-B,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,FactorizePhys (matched),MMPD-B,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8g,FactorizePhys (matched),MCD-rPPG test,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,FactorizePhys (matched),MCD-rPPG test,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established
+8e,RhythmFormer,UBFC-rPPG,(intervals only)
+8e,RhythmFormer,PURE,(intervals only)
+8f,RhythmFormer,UBFC-rPPG,no difference between the two phase conditions was established
+8f,RhythmFormer,PURE,The original recording-level phase profile caused a larger cost than its target-bin representation for RhythmFormer
+8g,RhythmFormer,VIPL-HR,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,RhythmFormer,VIPL-HR,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,RhythmFormer,MMPD-B,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,RhythmFormer,MMPD-B,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,RhythmFormer,MCD-rPPG test,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,RhythmFormer,MCD-rPPG test,[(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE: no difference between the training regimes was established

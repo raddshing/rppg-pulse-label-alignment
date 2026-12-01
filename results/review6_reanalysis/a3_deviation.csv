@@ -1,0 +1,31 @@
+corpus,pool,arm,list,reference,band,items,resultant_length,circular_mean_deg,mean_abs_deviation_deg
+UBFC,B1,(i-R),PhysNet,(i-M) mu_b of the same pool and list,100-120,515,0.5727694135136746,-2.0702226130584976e-15,49.37848211122397
+UBFC,B1,(i-R),PhysNet,(i-M) mu_b of the same pool and list,120-140,565,0.475533917728099,-6.0609804200954215e-15,57.674749258515234
+UBFC,B1,(i-R),PhysNet,(i-M) mu_b of the same pool and list,100-140,1080,0.5219008439591838,-2.8890900122297944e-15,53.71865890587171
+UBFC,B1,(i-R),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-120,407,0.5635470858350612,-5.3248756874968645e-15,50.47012607091009
+UBFC,B1,(i-R),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,120-140,433,0.5145626517265005,7.308809970748514e-15,54.54705281233883
+UBFC,B1,(i-R),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-140,840,0.5382967763481483,-9.003508338821107e-16,52.57168473643228
+UBFC,B1,(i),PhysNet,(i-M) mu_b of the same pool and list,100-120,515,0.9013318627982432,76.46797703848627,75.67327085475989
+UBFC,B1,(i),PhysNet,(i-M) mu_b of the same pool and list,120-140,565,0.8841322927703625,92.84411594648766,91.78855949073176
+UBFC,B1,(i),PhysNet,(i-M) mu_b of the same pool and list,100-140,1080,0.8832497072426686,84.95843976649971,84.10395426154147
+UBFC,B1,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-120,407,0.8967773343814581,76.19806984254649,75.35708777631108
+UBFC,B1,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,120-140,433,0.8937970858629978,93.02104859052562,92.13788992591714
+UBFC,B1,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-140,840,0.8856193025207528,84.85771117529437,84.0071917415247
+UBFC,B1,(i),PhysNet,own 5 bpm bin circular means,100-120,515,0.906484383241828,8.720578194509138e-16,20.190635743901325
+UBFC,B1,(i),PhysNet,own 5 bpm bin circular means,120-140,565,0.8934153488809989,-8.065122700352159e-16,20.75320083032179
+UBFC,B1,(i),PhysNet,own 5 bpm bin circular means,100-140,1080,0.8996473421178759,8.380053188992901e-16,20.484940627075
+UBFC,B1,(i),RhythmFormer/FactorizePhys,own 5 bpm bin circular means,100-120,407,0.9044040915696632,5.530009951846993e-15,20.65225818568819
+UBFC,B1,(i),RhythmFormer/FactorizePhys,own 5 bpm bin circular means,120-140,433,0.8968162227333769,3.145159964923665e-15,20.56529198753348
+UBFC,B1,(i),RhythmFormer/FactorizePhys,own 5 bpm bin circular means,100-140,840,0.9004927258481014,4.305695649053902e-15,20.6074291811632
+PURE,first,(i),PhysNet,(i-M) mu_b of the same pool and list,100-120,811,0.5950621715574,6.7486922817709825e-15,47.11930509128554
+PURE,first,(i),PhysNet,(i-M) mu_b of the same pool and list,120-140,878,0.4885635030194472,3.796271728823123e-15,55.39505687088989
+PURE,first,(i),PhysNet,(i-M) mu_b of the same pool and list,100-140,1689,0.5397005191143434,3.572895694810618e-15,51.42132407440728
+PURE,first,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-120,675,0.5892780550612857,-4.094008939124572e-15,47.537815108541935
+PURE,first,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,120-140,688,0.481143275323909,2.4596877224553895e-15,55.99561644653849
+PURE,first,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-140,1363,0.5346949820904016,-4.468902287590636e-15,51.80705011994444
+PURE,second,(i),PhysNet,(i-M) mu_b of the same pool and list,100-120,829,0.5778239640337516,1.0198680870239551e-14,48.20045679789688
+PURE,second,(i),PhysNet,(i-M) mu_b of the same pool and list,120-140,894,0.5071577715920293,-3.5916352378752404e-15,54.34786934533348
+PURE,second,(i),PhysNet,(i-M) mu_b of the same pool and list,100-140,1723,0.5411579303466364,0.0,51.39011832860397
+PURE,second,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-120,674,0.56396893718733,-4.284081723074402e-15,49.23407662386418
+PURE,second,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,120-140,667,0.4880331190349319,-1.1255899752254208e-14,55.81796931255204
+PURE,second,(i),RhythmFormer/FactorizePhys,(i-M) mu_b of the same pool and list,100-140,1341,0.5261992200302462,-8.077219666316109e-15,52.508839057387526

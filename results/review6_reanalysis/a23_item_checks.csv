@@ -1,0 +1,18 @@
+check,value,passed
+"UBFC B1 (i-R) PhysNet: manifest items = (i-pc) pool items, same order",1080,True
+"UBFC B1 (i-R): RhythmFormer and FactorizePhys manifests give the same items, targets and design phases",840,True
+"UBFC B1 (i-R) RhythmFormer/FactorizePhys: manifest items = (i-pc) pool items, same order",840,True
+"UBFC B1 (i-M) PhysNet: manifest items = (i-pc) pool items, same order",1080,True
+"UBFC B1 (i-M): RhythmFormer and FactorizePhys manifests give the same items, targets and design phases",840,True
+"UBFC B1 (i-M) RhythmFormer/FactorizePhys: manifest items = (i-pc) pool items, same order",840,True
+"PURE first (i-M) PhysNet: manifest items = (i-pc) pool items, same order",2972,True
+"PURE first (i-M): RhythmFormer and FactorizePhys manifests give the same items, targets and design phases",2384,True
+"PURE first (i-M) RhythmFormer/FactorizePhys: manifest items = (i-pc) pool items, same order",2384,True
+"PURE second (i-M) PhysNet: manifest items = (i-pc) pool items, same order",2972,True
+"PURE second (i-M) RhythmFormer/FactorizePhys: manifest items = (i-pc) pool items, same order",2384,True
+UBFC B1 (i-M) PhysNet: printed bin values = item values rounded to 0.1 deg,8,True
+UBFC B1 (i-M) RhythmFormer/FactorizePhys: printed bin values = item values rounded to 0.1 deg,8,True
+PURE first (i-M) PhysNet: printed bin values = item values rounded to 0.1 deg,14,True
+PURE first (i-M) RhythmFormer/FactorizePhys: printed bin values = item values rounded to 0.1 deg,14,True
+PURE second (i-M) PhysNet: printed bin values = item values rounded to 0.1 deg,14,True
+PURE second (i-M) RhythmFormer/FactorizePhys: printed bin values = item values rounded to 0.1 deg,14,True

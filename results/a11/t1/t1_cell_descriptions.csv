@@ -1,0 +1,55 @@
+dataset,backbone,name,high_HR_cost,high_HR_benefit,form,all_MAE_above_0,MAE_high_ci_hi
+MCD-rPPG test,PhysNet,(i)-(i-M) PURE,True,False,reading damage,True,7.491336457917206
+MCD-rPPG test,PhysNet,(i)-(i-pc) PURE,True,False,reading damage,True,9.153479449116041
+MCD-rPPG test,PhysNet,(i-M)-(i-pc) PURE,False,False,"MAE includes 0, hit rate below 0, signed error includes 0",False,3.4607887012714054
+MCD-rPPG test,PhysNet,(i-M)-(i-pc) UBFC,False,False,"MAE includes 0, hit rate below 0, signed error includes 0",False,5.587378207694419
+MCD-rPPG test,PhysNet,(i-R)-(i-M) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,9.049943911544036
+MCD-rPPG test,PhysNet,(i-R)-(i-pc) UBFC,True,False,reading damage,True,7.457371502224292
+MMPD-B,PhysNet,(i)-(i-M) PURE,True,False,reading damage,False,7.3277343343691514
+MMPD-B,PhysNet,(i)-(i-pc) PURE,True,False,reading damage,False,7.218885030864196
+MMPD-B,PhysNet,(i-M)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,2.016232754321808
+MMPD-B,PhysNet,(i-M)-(i-pc) UBFC,False,True,raised level (not a high-HR cost; judged by the all-window MAE),True,-0.42743864314943575
+MMPD-B,PhysNet,(i-R)-(i-M) UBFC,True,False,reading damage,False,8.520397004241783
+MMPD-B,PhysNet,(i-R)-(i-pc) UBFC,True,False,reading damage,True,5.406835419429707
+VIPL-HR,PhysNet,(i)-(i-M) PURE,True,False,reading damage,False,7.973890935884167
+VIPL-HR,PhysNet,(i)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,5.396043315262531
+VIPL-HR,PhysNet,(i-M)-(i-pc) PURE,False,False,"MAE includes 0, hit rate above 0, signed error above 0",True,0.24550850804392763
+VIPL-HR,PhysNet,(i-M)-(i-pc) UBFC,False,True,raised level (not a high-HR cost; judged by the all-window MAE),True,-0.48600566477015206
+VIPL-HR,PhysNet,(i-R)-(i-M) UBFC,True,False,reading damage,False,9.298729626094154
+VIPL-HR,PhysNet,(i-R)-(i-pc) UBFC,True,False,"MAE above 0, hit rate includes 0, signed error includes 0",True,7.38813183440241
+MCD-rPPG test,RhythmFormer,(i)-(i-M) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,3.699128588101515
+MCD-rPPG test,RhythmFormer,(i)-(i-pc) PURE,False,True,"MAE below 0, hit rate above 0, signed error includes 0",False,-0.29783267236621813
+MCD-rPPG test,RhythmFormer,(i-M)-(i-pc) PURE,False,True,"MAE below 0, hit rate above 0, signed error includes 0",False,-0.9919585945763163
+MCD-rPPG test,RhythmFormer,(i-M)-(i-pc) UBFC,False,True,"MAE below 0, hit rate above 0, signed error includes 0",False,-1.5300316949885733
+MCD-rPPG test,RhythmFormer,(i-R)-(i-M) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error above 0",False,3.0471675376574123
+MCD-rPPG test,RhythmFormer,(i-R)-(i-pc) UBFC,False,True,"MAE below 0, hit rate includes 0, signed error includes 0",False,-0.008451308854052837
+MMPD-B,RhythmFormer,(i)-(i-M) PURE,True,False,reading damage,False,11.381637687969922
+MMPD-B,RhythmFormer,(i)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,5.888169453519301
+MMPD-B,RhythmFormer,(i-M)-(i-pc) PURE,False,True,raised level (not a high-HR cost; judged by the all-window MAE),True,-2.6518453843271206
+MMPD-B,RhythmFormer,(i-M)-(i-pc) UBFC,False,True,"MAE below 0, hit rate includes 0, signed error includes 0",True,-0.11492296829349705
+MMPD-B,RhythmFormer,(i-R)-(i-M) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,3.3539138790320515
+MMPD-B,RhythmFormer,(i-R)-(i-pc) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,0.5202400944314638
+VIPL-HR,RhythmFormer,(i)-(i-M) PURE,True,False,cost of a lowered level,False,5.909647144035756
+VIPL-HR,RhythmFormer,(i)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,1.6735043511521195
+VIPL-HR,RhythmFormer,(i-M)-(i-pc) PURE,False,True,"MAE below 0, hit rate above 0, signed error above 0",True,-2.159295858604238
+VIPL-HR,RhythmFormer,(i-M)-(i-pc) UBFC,True,False,reading damage,False,9.469407040550596
+VIPL-HR,RhythmFormer,(i-R)-(i-M) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,0.45403481655357397
+VIPL-HR,RhythmFormer,(i-R)-(i-pc) UBFC,True,False,reading damage,False,7.346335316075657
+MCD-rPPG test,FactorizePhys (matched),(i)-(i-M) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,1.4344686086615765
+MCD-rPPG test,FactorizePhys (matched),(i)-(i-pc) PURE,True,False,cost of a lowered level,True,2.7144504897509076
+MCD-rPPG test,FactorizePhys (matched),(i-M)-(i-pc) PURE,True,False,"MAE above 0, hit rate includes 0, signed error includes 0",True,2.4612962667969334
+MCD-rPPG test,FactorizePhys (matched),(i-M)-(i-pc) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,2.1430115249212065
+MCD-rPPG test,FactorizePhys (matched),(i-R)-(i-M) UBFC,True,False,reading damage,True,6.8780342216444454
+MCD-rPPG test,FactorizePhys (matched),(i-R)-(i-pc) UBFC,True,False,reading damage,True,7.644409072325746
+MMPD-B,FactorizePhys (matched),(i)-(i-M) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,2.7699020920946684
+MMPD-B,FactorizePhys (matched),(i)-(i-pc) PURE,True,False,cost of a lowered level,False,4.0193628896805835
+MMPD-B,FactorizePhys (matched),(i-M)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",False,2.5572287034786054
+MMPD-B,FactorizePhys (matched),(i-M)-(i-pc) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,3.2519120078334733
+MMPD-B,FactorizePhys (matched),(i-R)-(i-M) UBFC,True,False,reading damage,False,13.5262834767439
+MMPD-B,FactorizePhys (matched),(i-R)-(i-pc) UBFC,True,False,reading damage,False,12.482005774305678
+VIPL-HR,FactorizePhys (matched),(i)-(i-M) PURE,True,False,cost of a lowered level,False,2.5733846535510194
+VIPL-HR,FactorizePhys (matched),(i)-(i-pc) PURE,True,False,cost of a lowered level,False,3.2888327546296297
+VIPL-HR,FactorizePhys (matched),(i-M)-(i-pc) PURE,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,1.840681900945427
+VIPL-HR,FactorizePhys (matched),(i-M)-(i-pc) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error includes 0",True,4.328526038528739
+VIPL-HR,FactorizePhys (matched),(i-R)-(i-M) UBFC,False,False,"MAE includes 0, hit rate includes 0, signed error below 0",False,4.365648446943344
+VIPL-HR,FactorizePhys (matched),(i-R)-(i-pc) UBFC,True,False,reading damage,False,5.784305145395721

@@ -1,0 +1,10 @@
+corpus,measure,backbones,minimum,minimum_backbone,maximum,maximum_backbone
+PURE,manifest_time_ratio_median,3,2.229947285000315,RhythmFormer,3.662145465149417,PhysNet
+PURE,manifest_time_ratio_mean,3,2.153088463087287,RhythmFormer,3.7134219340923336,PhysNet
+PURE,run_time_ratio,3,2.190740263090018,RhythmFormer,3.7221693625118935,PhysNet
+PURE,october_CPU_seconds_ratio_median,3,2.494638404726414,FPm,5.141303463997702,RhythmFormer
+PURE,bytes_ratio_median,3,1.0604998689608465,FPm,1.0720897200654318,RhythmFormer
+UBFC-rPPG,manifest_time_ratio_median,3,3.128262261724583,RhythmFormer,5.411879736030058,PhysNet
+UBFC-rPPG,manifest_time_ratio_mean,3,2.8747230621471127,RhythmFormer,6.191461065761993,PhysNet
+UBFC-rPPG,run_time_ratio,1,4.904845944554747,FPm,4.904845944554747,FPm
+UBFC-rPPG,bytes_ratio_median,3,1.1387595340101158,RhythmFormer,1.1497194145377445,PhysNet

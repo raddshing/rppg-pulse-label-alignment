@@ -1,0 +1,32 @@
+check,value,passed
+"RhythmFormer and FactorizePhys plans: same items, (i-R) cycles, (i-R) phases and (i-M) means",840,True
+PhysNet: plan (i-R) phase = wrap(360 c),0.0,True
+PhysNet: 5-bpm circular mean of (i-R) = (i-M) plan mean (no bin merged),0.0,True
+PhysNet 100-105: (i-D) circular mean 0 and R_b equal to (i-R),"1.12e-15 deg, dR 1.1e-16",True
+PhysNet 105-110: (i-D) circular mean 0 and R_b equal to (i-R),"-1.70e-14 deg, dR 0.0e+00",True
+PhysNet 110-115: (i-D) circular mean 0 and R_b equal to (i-R),"3.74e-15 deg, dR 5.6e-17",True
+PhysNet 115-120: (i-D) circular mean 0 and R_b equal to (i-R),"8.66e-15 deg, dR 0.0e+00",True
+PhysNet 120-125: (i-D) circular mean 0 and R_b equal to (i-R),"-3.97e-15 deg, dR 0.0e+00",True
+PhysNet 125-130: (i-D) circular mean 0 and R_b equal to (i-R),"1.91e-14 deg, dR 5.6e-17",True
+PhysNet 130-135: (i-D) circular mean 0 and R_b equal to (i-R),"-2.19e-14 deg, dR -1.1e-16",True
+PhysNet 135-140: (i-D) circular mean 0 and R_b equal to (i-R),"-2.51e-14 deg, dR -1.1e-16",True
+RhythmFormer: plan (i-R) phase = wrap(360 c),0.0,True
+RhythmFormer: 5-bpm circular mean of (i-R) = (i-M) plan mean (no bin merged),0.0,True
+RhythmFormer 100-105: (i-D) circular mean 0 and R_b equal to (i-R),"1.40e-14 deg, dR 1.1e-16",True
+RhythmFormer 105-110: (i-D) circular mean 0 and R_b equal to (i-R),"7.29e-15 deg, dR -1.1e-16",True
+RhythmFormer 110-115: (i-D) circular mean 0 and R_b equal to (i-R),"-1.37e-14 deg, dR 1.1e-16",True
+RhythmFormer 115-120: (i-D) circular mean 0 and R_b equal to (i-R),"-7.32e-15 deg, dR 5.6e-17",True
+RhythmFormer 120-125: (i-D) circular mean 0 and R_b equal to (i-R),"1.81e-14 deg, dR 2.2e-16",True
+RhythmFormer 125-130: (i-D) circular mean 0 and R_b equal to (i-R),"2.41e-15 deg, dR 0.0e+00",True
+RhythmFormer 130-135: (i-D) circular mean 0 and R_b equal to (i-R),"-4.49e-15 deg, dR -5.6e-17",True
+RhythmFormer 135-140: (i-D) circular mean 0 and R_b equal to (i-R),"-9.11e-16 deg, dR 0.0e+00",True
+FPm: plan (i-R) phase = wrap(360 c),0.0,True
+FPm: 5-bpm circular mean of (i-R) = (i-M) plan mean (no bin merged),0.0,True
+FPm 100-105: (i-D) circular mean 0 and R_b equal to (i-R),"1.40e-14 deg, dR 1.1e-16",True
+FPm 105-110: (i-D) circular mean 0 and R_b equal to (i-R),"7.29e-15 deg, dR -1.1e-16",True
+FPm 110-115: (i-D) circular mean 0 and R_b equal to (i-R),"-1.37e-14 deg, dR 1.1e-16",True
+FPm 115-120: (i-D) circular mean 0 and R_b equal to (i-R),"-7.32e-15 deg, dR 5.6e-17",True
+FPm 120-125: (i-D) circular mean 0 and R_b equal to (i-R),"1.81e-14 deg, dR 2.2e-16",True
+FPm 125-130: (i-D) circular mean 0 and R_b equal to (i-R),"2.41e-15 deg, dR 0.0e+00",True
+FPm 130-135: (i-D) circular mean 0 and R_b equal to (i-R),"-4.49e-15 deg, dR -5.6e-17",True
+FPm 135-140: (i-D) circular mean 0 and R_b equal to (i-R),"-9.11e-16 deg, dR 0.0e+00",True

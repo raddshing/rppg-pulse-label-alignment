@@ -1,0 +1,40 @@
+dataset,experiment,backbone,name,arms,seeds,windows,subjects,metric,point,ci_lo,ci_hi
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,MAE_high,7.574990219092334,3.4116212628318783,12.822353538706054
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,MAE_low,-4.662716942853245,-6.215119325692364,-3.0587623095512786
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,MAE_all,-3.6816738019069146,-5.083081096519779,-2.342836015899959
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,signed_error_high,-8.901848591549296,-14.494628906250005,-4.440619545515576
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,signed_error_low,-5.824372186988541,-8.515341956476634,-2.629616419999288
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,signed_error_all,-6.071079930372599,-8.689369225280565,-2.8851816255064118
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,slope_high,-0.11403810567404248,-0.6805064561482238,0.07673197852129719
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,spearman_high,-0.28551100570840066,-0.6214046719372076,-0.009431744045801854
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,kendall_high,-0.22549581248829556,-0.47815185577644004,-0.01772646066176112
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,pearson_high,-0.1738722761865054,-0.5713750826207158,0.04783085066532018
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,AUROC,-0.028474127178052866,-0.08938513389025217,0.026480217739030004
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,hit_high,-0.09546165884194052,-0.16851903870162296,-0.02638706140350879
+VIPL-HR,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,2657,107,MAE_verified,-3.6816738019069146,-5.083081096519779,-2.342836015899959
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,MAE_high,-2.2190824468085104,-10.61354372813881,4.184552836850467
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,MAE_low,3.7655469864479314,-6.595320932901621,11.223298937768416
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,MAE_all,2.7633703236342035,-4.667678596795909,9.007649032364467
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,signed_error_high,0.42386968085106486,-9.85524322261288,13.605150718619981
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,signed_error_low,5.306871879457916,-7.622605346480351,15.32424860787462
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,signed_error_all,4.489171986342042,-8.05268502895735,14.843972268544878
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,slope_high,0.023213068565130095,-0.41450672753300555,0.4492163902309103
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,spearman_high,0.02047336550808583,-0.18025357028250913,0.23355727394881132
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,kendall_high,0.01991848543339389,-0.14083525210013723,0.198995690807817
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,pearson_high,0.016836687208333395,-0.18932151198679434,0.27772298482395263
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,AUROC,-0.07610075778270146,-0.1852600497601941,0.0403869440050026
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,hit_high,0.07683215130023639,-0.0919136738523302,0.23809523809523805
+MMPD-B,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1684,22,MAE_verified,2.7633703236342035,-4.667678596795909,9.007649032364467
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,MAE_high,1.8928825081168845,-1.0100188693344587,5.040597027055679
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,MAE_low,4.387019230769229,-7.712761011120761,14.245081999201732
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,MAE_all,3.3446934362279492,-4.152589567746271,9.914781336047657
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,signed_error_high,-2.524477475649351,-11.830365544849917,5.088077119300536
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,signed_error_low,2.147071678321678,-14.652177175238362,14.63694797064006
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,signed_error_all,0.19478247964721854,-13.058340919504197,10.11394958177992
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,slope_high,-0.1363921365994817,-0.6704624391166689,0.3421464649146418
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,spearman_high,-0.056701297434475474,-0.24270726369982354,0.15324477020848157
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,kendall_high,-0.059777071599446924,-0.20566038214520133,0.10320862499831476
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,pearson_high,-0.0088716132580386,-0.1801998180409435,0.17675521890527063
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,AUROC,-0.05511123977033069,-0.19161770645813983,0.113037815062565
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1474,75,hit_high,-0.09740259740259742,-0.169660734252098,-0.026040837314225084
+MCD-rPPG test,T1,RhythmFormer,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE,(i-R-b1low) | (i-pc-b1low) | (i) | (i-pc),3,1360,75,MAE_verified,3.3131318933823546,-3.86689452926846,9.487074310285502

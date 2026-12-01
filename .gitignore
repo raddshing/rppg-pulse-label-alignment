@@ -1,0 +1,10 @@
+data/
+cache/
+outputs/
+checkpoints/
+third_party/
+config/paths.json
+config/mmpd_split.csv
+config/mcd_split_recordings.csv
+__pycache__/
+*.pyc

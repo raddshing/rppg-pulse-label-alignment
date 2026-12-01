@@ -1,0 +1,15 @@
+check,value,passed
+a12_M: same 2384 items and seven columns as (ii-lag),2384,True
+a12_M: model label SHA-256 equal to (ii-pc),2384/2384,True
+a12_M: stored view files present,2384/2384,True
+a12_D: same 2384 items and seven columns as (ii-lag),2384,True
+a12_D: model label SHA-256 equal to (ii-pc),2384/2384,True
+a12_D: stored view files present,2384/2384,True
+a12_M: generator delay equal to the design plan (max |difference| <= 1e-9 frames),0.00e+00,True
+a12_M: delay range (frames),-3.645 to 2.242,True
+a12_D: generator delay equal to the design plan (max |difference| <= 1e-9 frames),0.00e+00,True
+a12_D: delay range (frames),-3.115 to 7.787,True
+"a12_M: achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg); context inside","median -0.019 deg, within 10 deg 0.9895, max |.| 34.08",True
+"a12_D: achieved minus design phase at f* (median within 1 deg, >= 90% within 10 deg); context inside","median 0.001 deg, within 10 deg 0.9983, max |.| 27.07",True
+(ii-D) realized phases: circular mean 0 and R_b of (ii-lag) in all 14 bins,"max |mean| 1.9e-14 deg, max |dR| 2.2e-16",True
+(ii-M) realized phases equal mu_b of the bin,max |difference| 5.7e-14 deg,True

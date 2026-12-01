@@ -1,0 +1,7 @@
+list,set,chunks,subjects,chunks_ge100,subjects_ge100,ref_HR_median,ref_HR_q25,ref_HR_q75,source_chunks,source_chunks_ge100
+PhysNet,all chunks (UBFC-rPPG pools),555,42,,,102.0,87.9,112.5,,
+RhythmFormer/FactorizePhys,all chunks (UBFC-rPPG pools),436,42,,,102.0,87.9,112.5,,
+PhysNet,U-low,270,31,0,0,87.9,77.3,94.9,,
+PhysNet,U-full-m,270,31,93,17,94.9,85.3,105.5,415,145
+RhythmFormer/FactorizePhys,U-low,210,31,0,0,87.9,77.3,94.9,,
+RhythmFormer/FactorizePhys,U-full-m,210,31,77,18,94.9,84.4,105.5,325,115

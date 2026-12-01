@@ -1,0 +1,19 @@
+population,band,windows,subjects,recordings
+primary,all,213,42,42
+primary,low (< 100),113,31,31
+primary,high (>= 100),100,26,26
+primary,100-120,87,26,26
+primary,>= 120,13,5,5
+primary,verified windows before support,218,42,42
+strict,all,175,33,33
+strict,low (< 100),95,24,24
+strict,high (>= 100),80,19,19
+strict,100-120,69,19,19
+strict,>= 120,11,4,4
+strict,verified windows before support,178,33,33
+frame_units,all,216,42,42
+frame_units,low (< 100),105,30,30
+frame_units,high (>= 100),111,29,29
+frame_units,100-120,94,29,29
+frame_units,>= 120,17,7,7
+frame_units,verified windows before support,219,42,42

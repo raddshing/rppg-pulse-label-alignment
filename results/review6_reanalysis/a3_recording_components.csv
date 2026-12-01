@@ -1,0 +1,9 @@
+corpus,pool,arm,list,recordings,component,mean,sd,minimum,maximum,circular_mean_deg,resultant_length
+UBFC,B1,(i-R),PhysNet,31,delay tau_k - 2 (frames),-12.612903225806452,2.304740323114352,-17.0,-7.0,,
+UBFC,B1,(i-R),PhysNet,31,"intercept theta_k = -360 (tau_k - 2) h0_k / 1800 (deg, wrapped)",79.48714717741936,135.18792933990284,-177.1875,177.1875,168.14519668364375,0.833127954773479
+UBFC,B1,(i),PhysNet,31,delay tau_rec - 1 (frames),-8.774193548387096,1.1462890100771514,-11.0,-5.0,,
+UBFC,B1,(i),PhysNet,31,"intercept theta = -360 (tau_rec - 1) h0 / 1800 (deg, wrapped; h0 = median chunk reference HR)",143.70967741935485,60.507893603909714,-163.12500000000003,177.1875,155.7309545691852,0.932415311804018
+UBFC,B1,(i-R),RhythmFormer/FactorizePhys,31,delay tau_k - 2 (frames),-12.612903225806452,2.304740323114352,-17.0,-7.0,,
+UBFC,B1,(i-R),RhythmFormer/FactorizePhys,31,"intercept theta_k = -360 (tau_k - 2) h0_k / 1800 (deg, wrapped)",101.6469254032258,119.30506202498611,-172.96875000000003,178.2421875,167.53235311645204,0.8397285094667446
+UBFC,B1,(i),RhythmFormer/FactorizePhys,31,delay tau_rec - 1 (frames),-8.774193548387096,1.1462890100771514,-11.0,-5.0,,
+UBFC,B1,(i),RhythmFormer/FactorizePhys,31,"intercept theta = -360 (tau_rec - 1) h0 / 1800 (deg, wrapped; h0 = median chunk reference HR)",144.01587701612902,61.103312087501656,-166.64062500000003,177.1875,156.0963327516646,0.9351752908229556

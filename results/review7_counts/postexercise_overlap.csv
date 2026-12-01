@@ -1,0 +1,10 @@
+dataset,band,windows,subjects,recordings,metadata_field,postexercise_value,windows_postexercise,share_postexercise,subjects_postexercise,recordings_postexercise,windows_other,windows_undetermined,recordings_undetermined
+VIPL-HR,high (>= 100 bpm),213,57,126,scene,v7,183,0.8591549295774648,55,102,30,0,0
+VIPL-HR,low (< 100 bpm),2444,107,1258,scene,v7,199,0.08142389525368249,59,109,2245,0,0
+VIPL-HR,all,2657,107,1344,scene,v7,382,0.14377117049303725,102,189,2275,0,0
+MMPD-B,high (>= 100 bpm),282,17,98,motion,Stationary (after exercise),126,0.44680851063829785,15,47,156,0,0
+MMPD-B,low (< 100 bpm),1402,22,368,motion,Stationary (after exercise),207,0.14764621968616262,21,72,1195,0,0
+MMPD-B,all,1684,22,412,motion,Stationary (after exercise),333,0.19774346793349168,22,85,1351,0,0
+MCD-rPPG test,high (>= 100 bpm),616,75,89,state,after,403,0.6542207792207793,61,61,213,0,0
+MCD-rPPG test,low (< 100 bpm),858,65,73,state,after,606,0.7062937062937062,49,49,252,0,0
+MCD-rPPG test,all,1474,75,89,state,after,1009,0.6845318860244234,61,61,465,0,0

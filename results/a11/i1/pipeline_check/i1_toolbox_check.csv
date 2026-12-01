@@ -1,0 +1,6 @@
+model,recordings,recording_MAE_bpm,recording_error_median_bpm,recordings_within 3 bpm,recordings_ratio ~0.5,recordings_ratio ~2,recordings_other
+"rPPG-Toolbox PURE PhysNet (published weights), our UBFC path",42,2.6785714285714284,0.0,33,0,0,9
+our PhysNet (0) seed 20261131,42,7.198660714285714,0.0,30,3,0,9
+our PhysNet (0) seed 20261132,42,5.106026785714286,0.0,31,1,0,10
+our PhysNet (0) seed 20261133,42,2.0298549107142856,0.0,33,0,0,9
+rPPG-Toolbox PURE -> UBFC-rPPG PhysNet (published table),,0.98,,,,,

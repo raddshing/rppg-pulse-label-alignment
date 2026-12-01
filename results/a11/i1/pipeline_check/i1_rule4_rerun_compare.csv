@@ -1,0 +1,4 @@
+check,compared,equal,available
+untouched stored waveforms (10 UBFC files x 21 models) equal to the re-inferred arrays,210,210,
+"window readouts (42 UBFC recordings, 21 models, HAR and L0) equal to preds_distributed.csv.gz",10164,10164,10050
+stored cells of preds_distributed.csv.gz for UBFC,10164,,

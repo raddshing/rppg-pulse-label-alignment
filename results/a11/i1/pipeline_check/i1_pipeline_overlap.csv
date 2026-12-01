@@ -1,0 +1,6 @@
+quantity,value
+"recordings with an error > 3 bpm, released weights",9
+"of these, also > 3 bpm for our PhysNet (0) seed 20261131 / 20261132 / 20261133",7 / 8 / 6
+"of these, > 3 bpm for at least one of our seeds",9
+"errors of these recordings, released weights (bpm, ascending)",3.5; 3.5; 5.3; 6.2; 7.0; 7.9; 8.8; 17.6; 42.2
+recording MAE of the released weights without the largest error (bpm),1.67

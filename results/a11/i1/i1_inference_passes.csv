@@ -1,0 +1,5 @@
+experiment,dataset,pass,gpu,start,end,exit,note
+I1,UBFC,main,0,2026-11-29T05:04:10+09:00,2026-11-29T05:04:25+09:00,1,first runner; failed before any output (Python 3.8)
+I1,UBFC,main,0,2026-11-29T05:08:55+09:00,2026-11-29T05:19:42+09:00,0,
+I1,UBFC,repeat,0,2026-11-29T05:19:42+09:00,2026-11-29T05:22:42+09:00,0,
+I1,UBFC,rule4,0,2026-11-29T05:22:42+09:00,2026-11-29T05:29:12+09:00,0,

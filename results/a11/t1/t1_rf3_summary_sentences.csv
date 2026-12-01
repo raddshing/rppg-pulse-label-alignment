@@ -1,0 +1,4 @@
+item,backbone,corpus,sentence
+8g,RhythmFormer,VIPL-HR,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: larger with UBFC-rPPG training
+8g,RhythmFormer,MMPD-B,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established
+8g,RhythmFormer,MCD-rPPG test,[(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE: no difference between the training regimes was established

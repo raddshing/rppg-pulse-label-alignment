@@ -1,0 +1,3 @@
+run,recordings,chunks,FFT_MAE_bpm,FFT_MAE_standard_error_bpm,FFT_RMSE_bpm,FFT_MAPE_percent,FFT_Pearson,note
+"rPPG-Toolbox b7500b8 own preprocessing and evaluation (PURE_UBFC-rPPG_PHYSNET_BASIC, paths only changed), released PURE PhysNet weights, our UBFC-rPPG copy",42,610,2.6785714285714284,1.088150479374037,7.543589759521718,2.7087373881405497,0.9165540119705557,"equal to the value of the same weights through our evaluation path (outputs/723/B/i1_toolbox_check.csv: 2.6785714285714284)"
+"rPPG-Toolbox published value (PURE -> UBFC-rPPG, PhysNet)",,,0.98,,,,,
