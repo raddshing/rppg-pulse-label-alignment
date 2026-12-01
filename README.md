@@ -75,7 +75,8 @@ batch, so its batching matters. Seeds and random keys: `docs/SEEDS.csv`.
 2. **Audits.** Polarity and delay on PURE (`audit/a3_i_lag.py`) and across corpora (`tools/audit_cross.py`,
    `tools/audit_cross_summary.py`), harmonic phase (`tools/posthoc703/`), waveform of the contact signal
    (`tools/a12/polarity.py`); editor validity in the model input view (`audit/a2_validity_ubfc.py`,
-   `tools/t709b_validity_report.py`; decision rule `vendor/st8_6ebbc9cd/src/st9e/brange.py`).
+   `tools/t709b_validity_report.py`; decision rule `vendor/st8_6ebbc9cd/src/st9e/brange.py`). A self-contained audit of any
+   corpus (videos and contact signals in, one row of Table S2 out) with a checklist: `tools/pulse_audit/`.
 3. **Augmentation pools and labels** (four items per chunk, targets 70-140 bpm, shared by the seeds). PURE:
    `src/st9g/target_plan.py`, `src/st9g/pool.py`, `src/st30g/pool_A.py`, `src/st12c/rhythm_pool.py` (first experiments);
    corrected and misaligned editing and the resampling variants `python -B -s train/gen_pool.py <PhysNet|FPm|RhythmFormer>
