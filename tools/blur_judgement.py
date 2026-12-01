@@ -1,4 +1,4 @@
-"""Brief 02 6.48 다 1 / docs/STAGE5_DEV_DIAGNOSTICS.md rule 2: judgement numbers of the RhythmFormer blur re-inference (CPU,
+"""The development diagnostics rule 2: judgement numbers of the RhythmFormer blur re-inference (CPU,
 saved predictions only).
 
 Windows: MCD-rPPG development half, draft-rule windows of b1/analyze.py load_mcd (wide band HAR; high = agreement and
@@ -14,7 +14,7 @@ Seed mean = mean over seeds 20261131-33 of the per-seed values; the relative fal
 Judgement (rule 2; sigma 1.5, arm (0), seed mean): 'consistent' if the line fraction falls by >= 50% and the outside-line
 high-HR MAE changes by < 1 bpm (absolute); 'rejected' if it falls by < 20%; otherwise 'open'.
 Writes outputs/blur/judgement_per_seed.csv, judgement_seed_mean.csv, judgement.json.
-Guarded judgement (brief 02 6.54 나 5): OPS2_BLUR_BASE (folder of the unfiltered readouts mcd_dev_preds_<group>.csv.gz, e.g.
+Guarded judgement: OPS2_BLUR_BASE (folder of the unfiltered readouts mcd_dev_preds_<group>.csv.gz, e.g.
 the guarded readouts of the rehearsal part-1 pass A predictions), OPS2_BLUR_WINDOWS (folder of the filtered readouts),
 OPS2_BLUR_PREFIX (tag prefix of the filtered folders, e.g. 'g' -> gblur15_<group>), OPS2_BLUR_LOG (infer_log.csv of the
 filtered run) and OPS2_BLUR_OUT (output folder). Defaults = the original paths.

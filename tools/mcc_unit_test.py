@@ -1,4 +1,4 @@
-"""Brief 02 7.04 나 3: unit tests of the MCC loss (train/mcc_loss.py) before any MCC training.
+"""Unit tests of the MCC loss (train/mcc_loss.py) before any MCC training.
 
 a. Correctness: 100 random pairs per clip length (128 = PhysNet, 160 = FactorizePhys), Gaussian white noise,
    numpy default_rng(704). Direct time-domain value: both signals mean-removed and zero-padded to 2N, each passed through

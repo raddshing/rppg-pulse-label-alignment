@@ -1,4 +1,4 @@
-"""OPS2 7.19 (B1, after A10): training on a B1 chunk set of UBFC-rPPG, train/train_ubfc.py unchanged except the originals.
+"""(B1, after A10): training on a B1 chunk set of UBFC-rPPG, train/train_ubfc.py unchanged except the originals.
 
 Originals: the chunks of cache/b1_719/plan/<list>_<set>_chunks.csv (set U_low or U_full_m; list PhysNet for PhysNet,
 RhythmFormer for RhythmFormer and FactorizePhys), taken from the regenerated originals
@@ -8,7 +8,7 @@ ORIGINAL for arm (0). Everything else (configuration, initial weights, optimizer
 originals, augmented arms 2 originals + 2 pool items; steps PhysNet 5,580, RhythmFormer 4,470, FactorizePhys 1,490) is
 that of train/train_ubfc.py and train/train_704.py, unchanged.
 The arguments are read only in the main process: the data-loader workers (spawn) run this file again as __mp_main__ with
-the argument list already rewritten for train_ubfc.py, and only need the module imports (7.20: the first trial version
+the argument list already rewritten for train_ubfc.py, and only need the module imports (the first trial version
 read them at import and its workers stopped there).
 Usage: train_b1.py BACKBONE SEED U_low|U_full_m POOL_MANIFEST|ORIGINAL OUT_DIR [MAX_STEPS]
 """
@@ -17,7 +17,7 @@ import json
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parents[2] / 'train'  # 7.21: published in tools/a10/; train_ubfc.py is in train/, the cache folder at the root
+HERE = Path(__file__).resolve().parents[2] / 'train'  # published in tools/a10/; train_ubfc.py is in train/, the cache folder at the root
 B1 = HERE.parent / 'cache' / 'b1_719'
 LIST = {'PhysNet': 'PhysNet', 'RhythmFormer': 'RhythmFormer', 'FPm': 'RhythmFormer'}
 sys.path.insert(0, str(HERE))

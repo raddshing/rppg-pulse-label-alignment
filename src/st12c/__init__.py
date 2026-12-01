@@ -1,1 +1,1 @@
-"""Instruction05B conditional arms, opened only by the fixed numerical rules."""
+"""Conditional arms, opened only by the fixed numerical rules."""

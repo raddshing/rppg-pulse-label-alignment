@@ -1,4 +1,4 @@
-"""Instruction03 bulk-free write stop, independent of model and sampling state."""
+"""Bulk-free write stop, independent of model and sampling state."""
 import shutil
 from src.st9.ops import PATHS, ROOT, check
 

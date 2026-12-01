@@ -1,8 +1,8 @@
-"""OPS2 7.23 (A11 item 9d, I-1): inference of the 117 PURE checkpoints of item 9b on the 42 UBFC-rPPG recordings of our copy
-of DATASET_2. Outputs only to new folders under cache/a11/i1_infer (7.23b: external code writes only to new directories).
+"""(I-1): inference of the 117 PURE checkpoints on the 42 UBFC-rPPG recordings of our copy
+of DATASET_2. Outputs only to new folders under cache/a11/i1_infer (external code writes only to new directories).
 
 Commands (repro environment):
-  main OUT [--arms A --seeds S]   Main analysis (item 9c primary): the VIPL-HR stage (b) path of eval5/vipl.py, imported
+  main OUT [--arms A --seeds S] Main analysis (primary): the VIPL-HR stage (b) path of eval5/vipl.py, imported
         unchanged (decode: HC box of the first frame, larger box 1.5, every frame cropped and resized INTER_AREA 72/128,
         linear interpolation onto the 30-Hz grid of the frame times, DiffNormalized 128 / Raw 160 / Standardized 160;
         b_job: one decode per recording, every model predicted with the RNG reset per recording; inference server and
@@ -10,14 +10,14 @@ Commands (repro environment):
           - vipl.video_file: the original vid.avi of the recording (read only; no copy);
           - frame times: ground_truth.txt line 3 (s) relative to the first frame; at a repeated frame time (a run of equal
             times) only the first frame is kept, the later frame is skipped by the reader before it is decoded into the
-            model input and its PPG sample is dropped (the dedup rule of tools/a11/i1_windows.py and of item 9c);
+            model input and its PPG sample is dropped (the dedup rule of tools/a11/i1_windows.py and of);
           - checkpoints: the 117 of cache/a11/i1_v2/checkpoint_index_i1.csv (columns backbone, arm, seed, path, group); the
             manifest rows (kind checkpoint) carry the SHA-256 of each file (public version; the study took them from its
             registered checkpoint manifests); stage2_predict.models_from checks every file's SHA-256 before loading;
             run_id = the run name stored in the checkpoint (checked by the server);
           - FactorizePhys: the default variant (FSAM on), as in the VIPL-HR evaluation.
         Writes OUT/UBFC/pred/<key>/<recording>.npy, recordings.csv, checkpoints.csv, stage2_hashes.txt, run.json.
-  rule4 OUT   Sensitivity 2 (item 9c (2)): the rule-4 path (tools/rule4_infer.py -> b1/mcd_infer.job, unchanged; frame units,
+  rule4 OUT Sensitivity 2 ((2)): the rule-4 path (tools/rule4_infer.py -> b1/mcd_infer.job, unchanged; frame units,
         span (frames - 1) / 30) for the 96 checkpoints of the 117 that rule 4 did not evaluate (the other 21 reuse the
         stored rule-4 outputs). mcd_infer.CACHE is set to OUT in every worker after the import and checked; the rule-4 folder
         is checked unchanged at the end. Writes OUT/rule4/<recording>.npz.
@@ -33,7 +33,7 @@ import time
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[2]
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 INDEX = W / 'cache' / 'a11' / 'i1_v2' / 'checkpoint_index_i1.csv'
 R4 = W / 'cache' / 'rule4' / 'waveforms' / 'distributed' / 'rule4'
 ROOT = W / 'cache' / 'a11' / 'i1_infer'

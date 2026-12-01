@@ -1,4 +1,4 @@
-"""OPS2 7.07 (P second pools), 11-24: verdict on the batch preparation of a P batch (tools/batch_prep_704.py P_<backbone>).
+"""(P second pools): verdict on the batch preparation of a P batch (tools/batch_prep_704.py P_<backbone>).
 
 Replaces the first criterion of run_707_P*.sh ("every pool item's label differs from the first pool"), which did not hold
 for the (ii) stream by the generator's own label rule: the (ii) label is the contact PPG resampled with the rational
@@ -7,11 +7,11 @@ src/st9e/generator.raw_target_label), so two targets of the same chunk with the 
 PhysNet run of this check, 11-23 23:32: 7 of 2,972 second-pool items equal to their first-pool item, target gaps
 0.014-0.582 bpm; the confirmatory first pool itself has 15 such groups).
 
-Conditions of the instruction (7.07 / A6 item 3: settings equal but the pool, originals' labels equal); exit 1 if broken,
+Conditions of the instruction (/: settings equal but the pool, originals' labels equal); exit 1 if broken,
 which stops the backbone's P pool arms:
   1. every configuration difference is allowed;
   2. every original's label equals the reference.
-Checks added by OPS2 (PI 7.07i item 2, 11-24: when one fails, an alert is written to STATUS_ALERT.md and the work goes on,
+Checks added by (when one fails, an alert is written to STATUS_ALERT.md and the work goes on,
 exit 0):
   3. (ii) stream arms: every pool item's target_HR differs from the first-pool target_HR of the same item, with the same
      reference HR and context start;

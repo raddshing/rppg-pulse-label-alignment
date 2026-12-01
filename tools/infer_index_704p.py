@@ -1,13 +1,13 @@
-"""Brief 02 7.04 / A6 items 3, 5 and 9: manifest and checkpoint index of the P and R checkpoints for guarded inference
-(eval5/stage2_predict.py, as tools/infer_index_704.py for the 84 checkpoints of items 1-2 and rule 5).
+"""Manifest and checkpoint index of the P and R checkpoints for guarded inference
+(eval5/stage2_predict.py, as tools/infer_index_704.py for the 84 checkpoints of and rule 5).
 
 Groups:
-  P_PhysNet_FPm   A6 item 3: PhysNet and FactorizePhys, arms (0), (i), (i-pc), (i-simple), (ii), (ii-pc), seeds 20261148-50
-                  (36 checkpoints, cache/train704/P_<backbone>_<arm>_s<seed>); test sets only (A6 item 5).
+  P_PhysNet_FPm: PhysNet and FactorizePhys, arms (0), (i), (i-pc), (i-simple), (ii), (ii-pc), seeds 20261148-50
+                  (36 checkpoints, cache/train704/P_<backbone>_<arm>_s<seed>); test sets only.
   P_RhythmFormer  the same for RhythmFormer (18): (0) from run_707_P_RF0.sh, the pool arms from run_707_RF.sh.
-  R               A6 item 9: RhythmFormer with the MCC time term, arms (0), (i), (i-pc), (i-simple), (ii), (ii-lag), (ii-pc),
+  R: RhythmFormer with the MCC time term, arms (0), (i), (i-pc), (i-simple), (ii), (ii-lag), (ii-pc),
                   seeds 20261131-33 (21, cache/train704/R_RhythmFormer_<arm>_s<seed>); named '(x-mcc)' as the M runs;
-                  test sets and MMPD-A, MCD-dev (as items 1-2).
+                  test sets and MMPD-A, MCD-dev (as).
 P arms keep the confirmatory arm names; their keys differ from the confirmatory keys by the seed.
 A checkpoint must have result.json status complete and final_epoch.pth; otherwise the tool exits 1 and writes nothing.
 Writes <OUT>/manifest.csv (kind,backbone,arm,seed,n,sha256) and <OUT>/checkpoint_index.csv (set,backbone,arm,seed,path,

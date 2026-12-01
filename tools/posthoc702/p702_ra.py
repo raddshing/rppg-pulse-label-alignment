@@ -1,4 +1,4 @@
-"""Brief 02 7.02 라: multiple-comparison sensitivity of the 24 confirmatory contrasts (post hoc; saved test step (c) outputs only).
+"""Multiple-comparison sensitivity of the 24 confirmatory contrasts (post hoc; saved test step (c) outputs only).
 
 C1-C4 x three backbones x two test sets, high-HR MAE difference, windows and pairing of the test step (c) confirmatory analysis
 (eval5/stage3_analyze.py contrast_rows: confirmatory support, windows valid for every key of both arms, same-seed pairs).

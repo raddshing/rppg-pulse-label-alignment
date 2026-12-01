@@ -1,4 +1,4 @@
-"""7.09b E7: pools of the partial-misalignment arms (FactorizePhys first pool items; train/gen_pool.py unchanged).
+"""E7: pools of the partial-misalignment arms (FactorizePhys first pool items; train/gen_pool.py unchanged).
 
 Runs gen_pool.job with its injection function replaced, in each worker process, by audit/editor_frac.injection_wave, which
 adds modes lag_frac_<alpha> and leaves every other mode unchanged. Items, contexts, targets, notch, masks, calibration,

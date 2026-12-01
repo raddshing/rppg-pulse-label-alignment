@@ -31,7 +31,7 @@ Sec. III-B (delay rule and correction),14,results/audit/pure_polarity_lag/summar
 "Sec. III-C (variants, validity check, training)",0.92,results/audit/editor_validity/validity360_summary.csv,18,unedited_hit_rate,ii / PhysNet / CHROM / HAR,text: first of 114 rows in the files of this place
 "Sec. III-C (variants, validity check, training)",0.95,results/audit/editor_validity/validity360_summary.csv,26,unedited_hit_rate,ii / PhysNet / POS / HAR,text: first of 21 rows in the files of this place
 "Sec. III-C (variants, validity check, training)",280,results/figures/fig4_signed_error_by_bin_MMPD-B_MCD-test.csv,6,windows,derived: the 282 high-HR windows of MMPD-B minus the 2 windows of the 140-150 bpm bin (this row),derived
-"Sec. III-C (variants, validity check, training)",282,results/review7_counts/postexercise_overlap.csv,5,windows,MMPD-B / high (>= 100 bpm),text: unique in the files of this place
+"Sec. III-C (variants, validity check, training)",282,results/postexercise_counts/postexercise_overlap.csv,5,windows,MMPD-B / high (>= 100 bpm),text: unique in the files of this place
 "Sec. III-C (variants, validity check, training)",12.8,results/test_run/MMPD-B/arms.csv,88,point,primary / MMPD / Qstar / HAR,text: first of 9 rows in the files of this place
 "Sec. III-C (variants, validity check, training)",12.9,results/test_run/MMPD-B/arms.csv,76,point,primary / MMPD / Qstar / HAR,text: first of 12 rows in the files of this place
 Sec. IV-A (data),59,results/audit/cross_corpus/audit_cross_summary.csv,2,recordings,PURE,text: first of 2 rows in the files of this place
@@ -130,7 +130,7 @@ Sec. V-D (when the alignment matters),2.63,results/test_run/MCD-test/confirmator
 Sec. V-D (when the alignment matters),-10.73,results/test_run/MMPD-B/ge120.csv,386,point,ge120 / MMPD / Qstar / HAR,text: first of 3 rows in the files of this place
 Sec. V-D (when the alignment matters),-9.82,results/test_run/MMPD-B/secondary.csv,362,ci_hi,primary / MMPD / Qstar / HAR,text: first of 7 rows in the files of this place
 Sec. V-D (when the alignment matters),-8.60,results/vipl/secondary_checkpoints_c2/secondary_checkpoints.csv,486,point,exploratory_arms / VIPL-HR / primary / HAR,text: first of 4 rows in the files of this place
-Sec. V-D (when the alignment matters),78,results/review5_reanalysis/c6_e7_figure.csv,6,mean_abs_phase_error_deg,MMPD-B / FactorizePhys (matched) / (ii-lag),text: first of 4 rows in the files of this place
+Sec. V-D (when the alignment matters),78,results/stored_contrasts/c6_e7_figure.csv,6,mean_abs_phase_error_deg,MMPD-B / FactorizePhys (matched) / (ii-lag),text: first of 4 rows in the files of this place
 Sec. V-D (when the alignment matters),6.82,results/test_run/MMPD-B/secondary.csv,86,point,primary / MMPD / Qstar / HAR,text: first of 8 rows in the files of this place
 Sec. V-D (when the alignment matters),4.72,results/test_run/MCD-test/secondary.csv,101,point,primary / MCD / draft_rule / HAR,text: first of 9 rows in the files of this place
 Sec. V-D (when the alignment matters),8.56,results/vipl/secondary_checkpoints_c2/secondary_checkpoints.csv,494,ci_hi,exploratory_arms / VIPL-HR / primary / HAR,text: first of 3 rows in the files of this place
@@ -147,7 +147,7 @@ Sec. V-D (when the alignment matters),0.45,results/test_run/saved_output_analyse
 Sec. V-D (when the alignment matters),-1.38,results/test_run/saved_output_analyses/hit_rate_half_HR_balanced_702/ga_contrasts.csv,88,point,MMPD-B / PhysNet / C2 / (ii-pc)-(ii),text: first of 14 rows in the files of this place
 Sec. V-D (when the alignment matters),-4.07,results/test_run/saved_output_analyses/hit_rate_half_HR_balanced_702/ga_contrasts.csv,391,ci_hi,MCD-rPPG test / RhythmFormer / C4 / (ii-pc)-(i-pc),text: first of 13 rows in the files of this place
 Sec. V-D (when the alignment matters),-0.005,results/test_run/saved_output_analyses/hit_rate_half_HR_balanced_702/ga_arms.csv,6,point,MMPD-B / FactorizePhys (matched) / (0),text: first of 117 rows in the files of this place
-Sec. V-D (when the alignment matters),-17.74,results/review5_reanalysis/c6_e7_figure.csv,4,MAE_high_ci_lo,MMPD-B / FactorizePhys (matched) / (ii-a0.5),text: first of 6 rows in the files of this place
+Sec. V-D (when the alignment matters),-17.74,results/stored_contrasts/c6_e7_figure.csv,4,MAE_high_ci_lo,MMPD-B / FactorizePhys (matched) / (ii-a0.5),text: first of 6 rows in the files of this place
 Sec. V-D (when the alignment matters),-17.70,results/posthoc_704/test/statements.csv,13,point,MCD / the MCD-rPPG test half / 8(a) / PhysNet-Std,text: first of 3 rows in the files of this place
 Sec. V-D (when the alignment matters),-9.17,results/test_run/MMPD-B/secondary.csv,403,point,primary / MMPD / Qstar / HAR,text: first of 4 rows in the files of this place
 Sec. V-D (when the alignment matters),+4.53,results/test_run/MMPD-B/secondary.csv,271,point,primary / MMPD / Qstar / HAR,text: first of 5 rows in the files of this place
@@ -178,10 +178,10 @@ Sec. V-F (second training corpus),1.61,results/a9/e1_physnet/E1_PhysNet_contrast
 Sec. V-F (second training corpus),35,results/a9/e1_physnet/E1_UBFC_phase_error.csv,2,mean_abs_phase_error_deg,"UBFC-rPPG / PhysNet / E1 (ii) and (ii-lag), key 20261159",text: first of 17 rows in the files of this place
 Sec. V-F (second training corpus),106,results/a10/B1_training_sets.csv,5,ref_HR_q75,PhysNet / U-full-m,text: first of 4 rows in the files of this place
 Sec. V-F (second training corpus),107,results/a9/e1_physnet/E1_PhysNet_arms.csv,2,subjects,VIPL-HR / PhysNet / (0-ubfc),text: first of 1495 rows in the files of this place
-Sec. V-F (second training corpus),40,results/review6_reanalysis/a1_band_metrics.csv,284,point,MMPD-B / PhysNet / PURE / (i-M)-(i-pc) PURE,text: first of 12 rows in the files of this place
+Sec. V-F (second training corpus),40,results/label_phase_and_bands/a1_band_metrics.csv,284,point,MMPD-B / PhysNet / PURE / (i-M)-(i-pc) PURE,text: first of 12 rows in the files of this place
 Sec. V-F (second training corpus),42,results/a10/B1_training_sets.csv,2,subjects,PhysNet / all chunks (UBFC-rPPG pools),text: first of 13 rows in the files of this place
-Sec. V-F (second training corpus),116,results/review6_reanalysis/a2_label_phase_bands.csv,10,mean_abs_phase_deg,UBFC / B1 / (i-R) / PhysNet,text: first of 3 rows in the files of this place
-Sec. V-F (second training corpus),117,results/review6_reanalysis/a2_label_phase_bands.csv,22,mean_abs_phase_deg,PURE / first / (i) / PhysNet,text: first of 2 rows in the files of this place
+Sec. V-F (second training corpus),116,results/label_phase_and_bands/a2_label_phase_bands.csv,10,mean_abs_phase_deg,UBFC / B1 / (i-R) / PhysNet,text: first of 3 rows in the files of this place
+Sec. V-F (second training corpus),117,results/label_phase_and_bands/a2_label_phase_bands.csv,22,mean_abs_phase_deg,PURE / first / (i) / PhysNet,text: first of 2 rows in the files of this place
 Sec. V-F (second training corpus),7.8,results/a9/e1_physnet/E1_PhysNet_arms.csv,81,point,VIPL-HR / PhysNet / (ii-lag-ubfc),text: first of 35 rows in the files of this place
 Sec. V-F (second training corpus),12.0%,results/a9/e1_physnet/E1_PhysNet_arms.csv,121,point,MMPD-B / PhysNet / (i-ubfc),text: first of 44 rows in the files of this place
 Sec. V-F (second training corpus),0.24,results/a9/e1_physnet/E1_PhysNet_arms.csv,48,point,VIPL-HR / PhysNet / (i-pc-ubfc),text: first of 105 rows in the files of this place
@@ -189,7 +189,7 @@ Sec. V-F (second training corpus),0.18,results/a9/e1_physnet/E1_PhysNet_arms.csv
 Sec. V-F (second training corpus),270,results/a10/B1_training_sets.csv,4,chunks,PhysNet / U-low,text: first of 2 rows in the files of this place
 Sec. V-F (second training corpus),210,results/a10/B1_training_sets.csv,6,chunks,RhythmFormer/FactorizePhys / U-low,text: first of 2 rows in the files of this place
 Sec. V-F (second training corpus),31,results/a10/B1_training_sets.csv,4,subjects,PhysNet / U-low,text: first of 30 rows in the files of this place
-Sec. V-F (second training corpus),65,results/review6_reanalysis/a6_subject_equal.csv,35,subjects,MCD-rPPG test / PhysNet / (i-R)-(i-pc) UBFC / (i-R-b1low)-(i-pc-b1low),text: first of 7 rows in the files of this place
+Sec. V-F (second training corpus),65,results/label_phase_and_bands/a6_subject_equal.csv,35,subjects,MCD-rPPG test / PhysNet / (i-R)-(i-pc) UBFC / (i-R-b1low)-(i-pc-b1low),text: first of 7 rows in the files of this place
 Sec. V-F (second training corpus),0.88,results/a9/e1_physnet/E1_PhysNet_arms.csv,150,point,MMPD-B / PhysNet / (ii-ubfc),text: first of 37 rows in the files of this place
 Sec. V-F (second training corpus),0.89,results/a9/e1_physnet/E1_PhysNet_arms.csv,253,ci_lo,MCD-rPPG test / PhysNet / (ii-pc-ubfc),text: first of 37 rows in the files of this place
 Sec. V-F (second training corpus),0.47,results/a9/e1_physnet/E1_PhysNet_arms.csv,74,ci_hi,VIPL-HR / PhysNet / (ii-pc-ubfc),text: first of 58 rows in the files of this place
@@ -247,7 +247,7 @@ Sec. VI (discussion),1.28,results/a12/eval/A12_FPm/arms.csv,6,point,VIPL-HR / Fa
 Sec. VI (discussion),4.18,results/a10/B1_arms.csv,524,point,arm / MCD-rPPG test / B1 / FactorizePhys (matched),text: first of 4 rows in the files of this place
 Sec. VI (discussion),2.2,results/a12/eval/A12_FPm/arm_seeds.csv,120,MAE_low,MCD-rPPG test / FactorizePhys (matched) / UBFC-rPPG,text: first of 83 rows in the files of this place
 Sec. VI (discussion),5.4,results/a12/eval/A12_FPm/arm_seeds.csv,121,MAE_all,MCD-rPPG test / FactorizePhys (matched) / UBFC-rPPG,text: first of 55 rows in the files of this place
-Sec. VII (limitations),45,results/review6_reanalysis/a1_band_metrics.csv,258,point,MMPD-B / PhysNet / PURE / (i)-(i-pc) PURE,text: first of 12 rows in the files of this place
+Sec. VII (limitations),45,results/label_phase_and_bands/a1_band_metrics.csv,258,point,MMPD-B / PhysNet / PURE / (i)-(i-pc) PURE,text: first of 12 rows in the files of this place
 Suppl. Table S2 (note),13,results/audit/cross_corpus/audit_cross_summary.csv,2,half_period_median_frames,PURE,text: first of 26 rows in the files of this place
 Suppl. Table S2 (note),44,results/audit/harmonic_phase_703/da_by_decision.csv,7,Delta_deviation_deg_q25,UBFC-rPPG / all recordings / negative,text: first of 5 rows in the files of this place
 Suppl. Table S2 (note),14,results/audit/pure_polarity_lag/summary.json,0,face_Labs_minus_tau/p75,,text: first of 13 rows in the files of this place
@@ -275,15 +275,15 @@ Suppl. Table S3 (note),0.83,results/audit/editor_validity/validity360_summary.cs
 Suppl. Table S3 (note),0.93,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv,26,unedited_hit_rate,"f0,2f0 / ii / PhysNet / POS",text: first of 100 rows in the files of this place
 Suppl. Table S3 (note),0.22,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv,64,target_hit_rate,"f0,2f0 / ii-pc / FactorizePhys / POS",text: first of 8 rows in the files of this place
 Suppl. Table S3 (note),1.00,results/audit/editor_validity/pc_items_by_r_bin.csv,2,negative_sign,ii / FactorizePhys_view / <1.0,text: first of 65 rows in the files of this place
-Table I,"1,684",results/review7_counts/postexercise_overlap.csv,7,MMPD-B,Windows,table cell (tools/make_tables.py)
-Table I,282,results/review7_counts/postexercise_overlap.csv,5,MMPD-B,Windows high,table cell (tools/make_tables.py)
-Table I,17,results/review7_counts/postexercise_overlap.csv,5,MMPD-B,Windows high subjects,table cell (tools/make_tables.py)
-Table I,"1,474",results/review7_counts/postexercise_overlap.csv,10,MCD-test,Windows,table cell (tools/make_tables.py)
-Table I,616,results/review7_counts/postexercise_overlap.csv,8,MCD-test,Windows high,table cell (tools/make_tables.py)
-Table I,75,results/review7_counts/postexercise_overlap.csv,8,MCD-test,Windows high subjects,table cell (tools/make_tables.py)
-Table I,"2,657",results/review7_counts/postexercise_overlap.csv,4,VIPL-HR,Windows,table cell (tools/make_tables.py)
-Table I,213,results/review7_counts/postexercise_overlap.csv,2,VIPL-HR,Windows high,table cell (tools/make_tables.py)
-Table I,57,results/review7_counts/postexercise_overlap.csv,2,VIPL-HR,Windows high subjects,table cell (tools/make_tables.py)
+Table I,"1,684",results/postexercise_counts/postexercise_overlap.csv,7,MMPD-B,Windows,table cell (tools/make_tables.py)
+Table I,282,results/postexercise_counts/postexercise_overlap.csv,5,MMPD-B,Windows high,table cell (tools/make_tables.py)
+Table I,17,results/postexercise_counts/postexercise_overlap.csv,5,MMPD-B,Windows high subjects,table cell (tools/make_tables.py)
+Table I,"1,474",results/postexercise_counts/postexercise_overlap.csv,10,MCD-test,Windows,table cell (tools/make_tables.py)
+Table I,616,results/postexercise_counts/postexercise_overlap.csv,8,MCD-test,Windows high,table cell (tools/make_tables.py)
+Table I,75,results/postexercise_counts/postexercise_overlap.csv,8,MCD-test,Windows high subjects,table cell (tools/make_tables.py)
+Table I,"2,657",results/postexercise_counts/postexercise_overlap.csv,4,VIPL-HR,Windows,table cell (tools/make_tables.py)
+Table I,213,results/postexercise_counts/postexercise_overlap.csv,2,VIPL-HR,Windows high,table cell (tools/make_tables.py)
+Table I,57,results/postexercise_counts/postexercise_overlap.csv,2,VIPL-HR,Windows high subjects,table cell (tools/make_tables.py)
 Table I,38.69,results/supplement/std_window_summary.csv,2,MMPD-B High,PhysNet No augmentation,table cell (tools/make_tables.py)
 Table I,13.27,results/supplement/std_window_summary.csv,2,MMPD-B Low,PhysNet No augmentation,table cell (tools/make_tables.py)
 Table I,17.52,results/supplement/std_window_summary.csv,2,MMPD-B All,PhysNet No augmentation,table cell (tools/make_tables.py)
@@ -524,15 +524,15 @@ Table III,-2.0,results/a9/e1_rhythmformer/E1_RhythmFormer_contrasts.csv,236,MCD-
 Table III,+4.3,results/a9/e1_physnet/E1_PhysNet_contrasts.csv,54,VIPL-HR P,Misalignment cost,table cell (tools/make_tables.py)
 Table III,+0.7,results/a9/e1_factorizephys/E1_FactorizePhys_contrasts.csv,54,VIPL-HR F,Misalignment cost,table cell (tools/make_tables.py)
 Table III,+0.7,results/a9/e1_rhythmformer/E1_RhythmFormer_contrasts.csv,54,VIPL-HR R,Misalignment cost,table cell (tools/make_tables.py)
-Table III,+2.4,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,6,MMPD-B P,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+5.5,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,18,MMPD-B F,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+0.3,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,30,MMPD-B R,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+3.4,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,10,MCD-test P,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+1.5,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,22,MCD-test F,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,-4.0 ‡,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,34,MCD-test R,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+1.0,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,2,VIPL-HR P,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,+2.1,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,14,VIPL-HR F,Misal. - delay rule,table cell (tools/make_tables.py)
-Table III,-0.5,results/review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,26,VIPL-HR R,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+2.4,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,6,MMPD-B P,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+5.5,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,18,MMPD-B F,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+0.3,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,30,MMPD-B R,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+3.4,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,10,MCD-test P,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+1.5,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,22,MCD-test F,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,-4.0 ‡,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,34,MCD-test R,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+1.0,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,2,VIPL-HR P,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,+2.1,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,14,VIPL-HR F,Misal. - delay rule,table cell (tools/make_tables.py)
+Table III,-0.5,results/reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv,26,VIPL-HR R,Misal. - delay rule,table cell (tools/make_tables.py)
 Table III,-0.1,results/a9/e1_physnet/E1_PhysNet_contrasts.csv,158,MMPD-B P,Resampling gain,table cell (tools/make_tables.py)
 Table III,+0.6,results/a9/e1_factorizephys/E1_FactorizePhys_contrasts.csv,158,MMPD-B F,Resampling gain,table cell (tools/make_tables.py)
 Table III,-0.4,results/a9/e1_rhythmformer/E1_RhythmFormer_contrasts.csv,158,MMPD-B R,Resampling gain,table cell (tools/make_tables.py)
@@ -587,15 +587,15 @@ Table III,-4.3,results/a10/B1_contrasts.csv,379,MCD-test R,Recorded high HRs (lo
 Table III,-3.7,results/a10/B1_contrasts.csv,54,VIPL-HR P,Recorded high HRs (low-HR training),table cell (tools/make_tables.py)
 Table III,-1.0,results/a10/B1_contrasts.csv,444,VIPL-HR F,Recorded high HRs (low-HR training),table cell (tools/make_tables.py)
 Table III,-6.1,results/a10/B1_contrasts.csv,249,VIPL-HR R,Recorded high HRs (low-HR training),table cell (tools/make_tables.py)
-Table III,-8.5,results/review5_reanalysis/c1_b1_direct.csv,65,MMPD-B P,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-0.3,results/review5_reanalysis/c1_b1_direct.csv,51,MMPD-B F,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-4.8,results/review5_reanalysis/c1_b1_direct.csv,79,MMPD-B R,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-1.8,results/review5_reanalysis/c1_b1_direct.csv,23,MCD-test P,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-0.1,results/review5_reanalysis/c1_b1_direct.csv,9,MCD-test F,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-1.5,results/review5_reanalysis/c1_b1_direct.csv,37,MCD-test R,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-6.8,results/review5_reanalysis/c1_b1_direct.csv,107,VIPL-HR P,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-0.3,results/review5_reanalysis/c1_b1_direct.csv,93,VIPL-HR F,Resampl. - recorded,table cell (tools/make_tables.py)
-Table III,-5.3,results/review5_reanalysis/c1_b1_direct.csv,121,VIPL-HR R,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-8.5,results/stored_contrasts/c1_b1_direct.csv,65,MMPD-B P,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-0.3,results/stored_contrasts/c1_b1_direct.csv,51,MMPD-B F,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-4.8,results/stored_contrasts/c1_b1_direct.csv,79,MMPD-B R,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-1.8,results/stored_contrasts/c1_b1_direct.csv,23,MCD-test P,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-0.1,results/stored_contrasts/c1_b1_direct.csv,9,MCD-test F,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-1.5,results/stored_contrasts/c1_b1_direct.csv,37,MCD-test R,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-6.8,results/stored_contrasts/c1_b1_direct.csv,107,VIPL-HR P,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-0.3,results/stored_contrasts/c1_b1_direct.csv,93,VIPL-HR F,Resampl. - recorded,table cell (tools/make_tables.py)
+Table III,-5.3,results/stored_contrasts/c1_b1_direct.csv,121,VIPL-HR R,Resampl. - recorded,table cell (tools/make_tables.py)
 Table IV,-3.0,results/a12/eval/A12_PhysNet/contrasts.csv,80,MMPD-B High,"Low-HR resampling (UBFC-rPPG), PhysNet: Shared (bin mean)",table cell (tools/make_tables.py)
 Table IV,+11.0,results/a12/eval/A12_PhysNet/contrasts.csv,81,MMPD-B Low,"Low-HR resampling (UBFC-rPPG), PhysNet: Shared (bin mean)",table cell (tools/make_tables.py)
 Table IV,+1.1,results/a12/eval/A12_PhysNet/contrasts.csv,145,MCD-test High,"Low-HR resampling (UBFC-rPPG), PhysNet: Shared (bin mean)",table cell (tools/make_tables.py)
@@ -786,10 +786,10 @@ Suppl. Table S3,0.756,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv
 Suppl. Table S3,0.644,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv,76,POS 100-140,"UBFC-rPPG, f0, corrected",table cell (tools/make_tables.py)
 Suppl. Table S3,0.800,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv,67,CHROM 70-100,"UBFC-rPPG, f0, corrected",table cell (tools/make_tables.py)
 Suppl. Table S3,0.744,results/audit/editor_validity/ubfc/ubfc_validity_cells.csv,68,CHROM 100-140,"UBFC-rPPG, f0, corrected",table cell (tools/make_tables.py)
-Suppl. Table S3,0.756,results/review4_reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,75,POS 70-100,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
-Suppl. Table S3,0.578,results/review4_reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,76,POS 100-140,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
-Suppl. Table S3,0.833,results/review4_reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,67,CHROM 70-100,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
-Suppl. Table S3,0.744,results/review4_reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,68,CHROM 100-140,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
+Suppl. Table S3,0.756,results/reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,75,POS 70-100,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
+Suppl. Table S3,0.578,results/reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,76,POS 100-140,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
+Suppl. Table S3,0.833,results/reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,67,CHROM 70-100,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
+Suppl. Table S3,0.744,results/reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv,68,CHROM 100-140,"UBFC-rPPG, f0, corrected, d=1",table cell (tools/make_tables.py)
 Suppl. Table S5,14.00,results/supplement/std_recording_summary.csv,2,MMPD-B MAE,PhysNet No augmentation,table cell (tools/make_tables.py)
 Suppl. Table S5,20.39,results/supplement/std_recording_summary.csv,2,MMPD-B RMSE,PhysNet No augmentation,table cell (tools/make_tables.py)
 Suppl. Table S5,15.65,results/supplement/std_recording_summary.csv,2,MMPD-B MAPE (%),PhysNet No augmentation,table cell (tools/make_tables.py)

@@ -1,19 +1,19 @@
-"""OPS2 7.23 1-2 (A11): labels of the T-1 arms with the one-cycle swap, and the pre-training checks with the A11 criteria
-(contact PPG only, no pixels, no model). tools/a11/t1_labels.py (7.22) is kept unchanged; this is its second version.
+"""(A11): labels of the T-1 arms with the one-cycle swap, and the pre-training checks with the A11 criteria
+(contact PPG only, no pixels, no model). tools/a11/t1_labels.py is kept unchanged; this is its second version.
 
 Per item (item plans of tools/a11/t1_design.py; the (i-pc) rows of t1_design.MANIFEST), the generator rule of the pool:
 source positions s_j = shifted_start(start_frame, length, n, r, tau)[0] (the (i) positions; the clip is the (i-pc) clip);
 label positions s_j + d (r - 1) + e with
   (i-R): e = c T0, c = (tau_k - 2)(h* - h0_k) / 1800 cycles (unwrapped), T0 = 1800 / h0 of the item;
   (i-M): e = mu_b / 360 T0.
-One-cycle swap (7.23 1, A11 2d): when the design positions leave the contact signal [0, n - 1], the item takes c - sgn(c)
+One-cycle swap (A11 2d): when the design positions leave the contact signal [0, n - 1], the item takes c - sgn(c)
 ((i-M): mu_b - sgn(mu_b) 360 deg), i.e. one source period T0 the other way, if that reduces the part outside the signal:
 the largest distance outside (frames), and for equal distance the number of samples outside. Edge hold then as the
 generator: positions clipped to [0, n - 1] before np.interp; positions more than 3 frames outside are not allowed.
 Stored label: UBFC and FactorizePhys / second-pool PURE items: raw float64 label (.npy as u8_store.save_array);
 PURE first-pool PhysNet / RhythmFormer: preprocessed float32 label (diff_normalize_label / standardized_label), as
 train/gen_i_pc.py stored the (i-pc) labels.
-Checks (A11 item 4, 7.23 2) per corpus, pool, backbone and arm:
+Checks per corpus, pool, backbone and arm:
   zero-shift reproduction (e = 0 gives the (i-pc) label byte for byte: loader-label SHA-256 of the manifest, and the
   stored-file SHA-256 of the upload record where one exists); same items (clip, target, pool index, order);
   distribution ((i-R), key [20261162, 2]: after the swap, targets 100-120 and 120-140 bpm, mean |phi| within 5 deg and R

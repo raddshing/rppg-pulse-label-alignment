@@ -1,7 +1,7 @@
-"""OPS2 7.20 1: U-full-m drawn from the subjects of U-low (design correction before any training).
+"""U-full-m drawn from the subjects of U-low (design correction before any training).
 
 Per list (PhysNet: 555 chunks, v = 0; RhythmFormer, also used by FactorizePhys: 436 chunks, v = 2):
-  S       = the subjects of U-low (chunks of the A9 item 1 list with reference HR < 100 bpm)
+  S = the subjects of U-low (chunks of the list with reference HR < 100 bpm)
   C       = the chunk orders of all chunks of the list whose subject is in S, ascending (high-HR chunks included)
   n       = number of U-low chunks of the list
   U-full-m = sorted(C[i] for i in numpy.random.default_rng([20261160, 10, v]).choice(len(C), n, replace=False))

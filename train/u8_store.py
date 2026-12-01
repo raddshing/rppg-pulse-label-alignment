@@ -1,10 +1,10 @@
-"""uint8 pool storage with load-time model preprocessing (brief 02, section 6.1).
+"""uint8 pool storage with load-time model preprocessing.
 
 Stored per pool item (instead of the preprocessed float32 tensor):
   view : the editor's uint8 output after stochastic rounding, cropped with the item's fixed
          face box and INTER_AREA-resized exactly as before (cv2 on uint8 frames returns
          integers, so this step adds no rounding). Only the frames the chunk needs are kept
-         (brief 02 section 6.6): FactorizePhys and RhythmFormer the chunk frames, PhysNet the
+         FactorizePhys and RhythmFormer the chunk frames, PhysNet the
          chunk frames plus the next frame (frame differences).
   stats: the 300-frame context statistics the archived normalization uses (scalars):
          PhysNet the float32 std of the frame-difference array (diff_normalize_data);
@@ -13,10 +13,10 @@ Stored per pool item (instead of the preprocessed float32 tensor):
   label: the raw float64 target label p(rt) for the 300-frame context.
 Load-time preprocessing repeats the archived per-backbone arithmetic (src/st9g/preprocess.py)
 on the kept frames with the stored statistics, then the float32 cast and the archived dataset
-transpose. Equality with the stored (ii) tensors is checked by SHA (brief 02 section 6.5).
+transpose. Equality with the stored (ii) tensors is checked by SHA.
 An older full-context form (all 300 frames, no stats) is still read for the first PhysNet check items.
 Optional lossless compression, OPS2_POOL_COMPRESS: '0' .npy; '1' .npz (zlib); 'delta-zlib' / 'delta-lzma'
-(brief 02 6.9): the uint8 view is stored as the first frame plus neighbour-frame differences modulo 256
+the uint8 view is stored as the first frame plus neighbour-frame differences modulo 256
 (uint8), as .npy bytes compressed with the standard-library zlib or lzma; every write is decoded again
 and must equal the original uint8 frames. Labels and statistics stay plain .npy in the delta modes.
 """
@@ -156,7 +156,7 @@ def model_input(backbone, view_u8, raw_label, off, length, stats=None):
     else:
         x, y = v, standardized_label(label)
     assert len(x) == length
-    lo = 0 if len(label) == length else off  # (i)/(i-pc) items store the chunk-length label itself (brief 02 6.12)
+    lo = 0 if len(label) == length else off  # (i)/(i-pc) items store the chunk-length label itself
     return (np.ascontiguousarray(x, dtype=np.float32),
             np.ascontiguousarray(y[lo:lo + length], dtype=np.float32))
 
@@ -211,7 +211,7 @@ class U8Tensors:
             x = np.ascontiguousarray(x.transpose(3, 0, 1, 2), dtype=np.float32)
         y = np.ascontiguousarray(y, dtype=np.float32)
         if self.backbone == 'PhysNet' and os.environ.get('OPS2_LABEL_REPR') == 'std_cumsum':
-            # brief 02 6.45 다 3 (PhysNet-Std): Standardized label = cumulative sum of the DiffNormalized label,
+            # (PhysNet-Std): Standardized label = cumulative sum of the DiffNormalized label,
             # standardized over the chunk (equals the raw label one sample later, standardized; audit/std_label_check.py)
             c = np.cumsum(y.astype(np.float64))
             y = np.ascontiguousarray((c - c.mean()) / c.std(), dtype=np.float32)

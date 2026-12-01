@@ -1,6 +1,6 @@
 from pathlib import Path
 import pandas as pd
-W = Path(__file__).resolve().parents[2]  # 7.24: run inline with the work folder as current directory
+W = Path(__file__).resolve().parents[2]  # run inline with the work folder as current directory
 d=pd.read_csv(W / 'outputs/722/C/c3_level_free.csv')
 print(d.groupby(['contrast','corpus']).size())
 d['sign']=d.apply(lambda r: '+' if r.ci_lo>0 else ('-' if r.ci_hi<0 else '0'),axis=1)

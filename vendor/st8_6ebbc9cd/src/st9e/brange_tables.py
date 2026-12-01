@@ -1,4 +1,4 @@
-"""Fixed S5-2 tables with instruction03 two-interval and zero-cell gate."""
+"""Fixed S5-2 tables with two-interval and zero-cell gate."""
 from src.st9e.editor import *
 GROUPS={'01':'stationary','02':'talking','03':'translation','04':'translation','05':'rotation','06':'rotation'}
 RANGES=[(40,70),(70,100),(100,140),(140,180)]

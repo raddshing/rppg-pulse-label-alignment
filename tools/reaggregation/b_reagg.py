@@ -1,7 +1,7 @@
-"""OPS2 7.19 B: stored-output re-aggregations (no training, no network inference).
+"""Stored-output re-aggregations (no training, no network inference).
 
-b1  E1 (A9 item 1): (ii-lag-ubfc) - (ii-ubfc) per backbone on MMPD-B (Q*), the MCD-rPPG test half (draft rule) and the
-    VIPL-HR primary set (HAR): high-HR, low-HR and all-window MAE and high-HR hit rate, with the A9 item 9 intervals
+b1 E1: (ii-lag-ubfc) - (ii-ubfc) per backbone on MMPD-B (Q*), the MCD-rPPG test half (draft rule) and the
+    VIPL-HR primary set (HAR): high-HR, low-HR and all-window MAE and high-HR hit rate, with the intervals
     (crossed subject x seed bootstrap, B = 10,000, default_rng(20261110), seeds 20261131-33 paired). Frames, readouts and
     jobs are those of tools/a9_eval/a9_groups.py (frames, AB.sel, analysis_704.job_contrast); beside each value the stored
     contrast (ii-lag) - (ii) with PURE training (test run secondary.csv; VIPL-HR stage (c2) exploratory_arms).
@@ -15,7 +15,7 @@ b2  Per-seed signs: high-HR MAE difference of C1-C4 and (ii-lag) - (ii-pc) per s
 b3  PURE tau slope: pool tau (tau_rec, search -15..-4 frames) of the 59 recordings against the half period (outputs/facts_697/
     audit_PURE.csv), OLS slope (summary.json of 1a: -0.387) with the subject-cluster bootstrap of tools/posthoc701/p701_da.py
     (boot_ci, B = 10,000, default_rng(20261110)) and its t and recording-bootstrap intervals, as da_slopes.csv.
-b5  Generation time and storage per pool item, (ii-pc) and (i-simple), PURE (second pool, 7.04/7.07) and UBFC-rPPG (E1), from
+b5 Generation time and storage per pool item, (ii-pc) and (i-simple), PURE (second pool) and UBFC-rPPG (E1), from
     the generation manifests and run records.
 Writes outputs/719/B/<n>/ (refuses to overwrite).
 """

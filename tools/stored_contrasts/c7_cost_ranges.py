@@ -1,5 +1,5 @@
-"""OPS2 7.22 C.7 (stored outputs only): range of the pool-generation time ratio (ii-pc)/(i-simple) per training corpus, from the
-7.19 B5 table (outputs/719/B/5/ratios_iipc_over_isimple.csv, published as results/review4_reaggregation/generation_cost/):
+"""(stored outputs only): range of the pool-generation time ratio (ii-pc)/(i-simple) per training corpus, from the
+table (outputs/719/B/5/ratios_iipc_over_isimple.csv, published as results/reaggregation/generation_cost/):
 per measure, the minimum and maximum over the backbones with a value, and which backbones they are.
 Writes outputs/722/C/c7_cost_ranges.csv (refuses to overwrite)."""
 import sys

@@ -1,4 +1,4 @@
-"""Brief 02 6.94 나 2: before the (ii-pc) one-step check, open the files of every row of the restored RhythmFormer
+"""Before the (ii-pc) one-step check, open the files of every row of the restored RhythmFormer
 polarity_explicit manifest (the copy of the manifest of the standard (ii-pc) runs) through its three path columns.
 
 Per row and path column (ops2_view_path, ops2_rawlabel_path, ops2_stats_path): the file exists; its size equals the

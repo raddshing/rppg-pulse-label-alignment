@@ -1,4 +1,4 @@
-"""Diagnostic rule 4 (docs/STAGE5_DEV_DIAGNOSTICS.md; brief 02 6.89 다 2, 6.90 다): judgement numbers of the re-encoding transplant.
+"""Diagnostic rule 4 (the development diagnostics): judgement numbers of the re-encoding transplant.
 
 Inputs (read only): outputs/rule4/preds_<condition>.csv.gz (tools/rule4_windows.py) for gop10, gop12, gop15, nokey and
 distributed; windows and references of the existing UBFC/PURE evaluation (main study outputs/st15u_windows.csv: probe_dataset
@@ -9,7 +9,7 @@ Bins: readout grid g = 3.515625 bpm. 'Within one bin of fs/GOP' = read on the gr
 two neighbours (GOP 10: 180 -> bins 50-52; 12: 150 -> bins 42-44, the MCD line 147.66-154.69; 15: 120 -> bins 33-35).
 Fractions (UBFC and PURE together) exclude the windows whose reference HR lies in the same three bins.
 One-bin hit: |predicted - reference| <= g. High-HR MAE and contrasts: UBFC only, high = 'high' of the window list.
-Judgement (fixed before results, 6.90 다):
+Judgement (fixed before results):
 1. Usability: FactorizePhys (FPm) (0) hit rate in each of gop10, gop12, gop15 >= 0.5 x its hit rate on distributed.
 2. Concentration (only interpreted if 1 holds): for every GOP, RhythmFormer (0) fraction at 1800/GOP >= 0.2 in that GOP's
    condition, and <= 0.05 in nokey and distributed, and PhysNet (0) and FPm (0) <= 0.05 in that GOP's condition.
@@ -58,7 +58,7 @@ def mae_high(W, r, p, s):
 
 def load():
     meta = analyze.runs()
-    w = pd.read_csv(Path(json.loads((WORK / 'config' / 'paths.json').read_text())['october_project']) / 'outputs' / 'st15u_windows.csv', dtype={'subject_id': str})  # 7.08: machine path, see config/paths.example.json
+    w = pd.read_csv(Path(json.loads((WORK / 'config' / 'paths.json').read_text())['october_project']) / 'outputs' / 'st15u_windows.csv', dtype={'subject_id': str})  # machine path, see config/paths.example.json
     w = w[['probe_dataset', 'recording_id', 'subject_id', 'window_id', 'layer', 'reference_HR', 'in_P', 'in_Qstar', 'high']]
     parts = []
     for c in CONDS:

@@ -1,4 +1,4 @@
-"""Diagnostic rule 6 (brief 02 6.67 마): paired difference in high-HR MAE between each replicate (i-simple-rep) and the
+"""Diagnostic rule 6: paired difference in high-HR MAE between each replicate (i-simple-rep) and the
 original (i-simple) run of the same seed, per backbone and seed, with the seed mean and range, on both development sets.
 
 Inputs (read only): the guarded readouts of the original runs (outputs/guarded/1b, *_isimple_*) and of the replicates

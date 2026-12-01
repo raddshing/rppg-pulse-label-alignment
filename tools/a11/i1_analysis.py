@@ -1,5 +1,5 @@
-"""OPS2 7.23 (A11 items 9c, 9f, 9g, 10; I-1): analysis of the PURE checkpoints on UBFC-rPPG, run only after the SHA-256 of
-the prediction files are committed (A11 item 9d; tools/a11/pub723_i1_predsha.py).
+"""(I-1): analysis of the PURE checkpoints on UBFC-rPPG, run only after the SHA-256 of
+the prediction files are committed (tools/a11/pub723_i1_predsha.py).
 
 Readouts (eval5/stage3_check.read_hr, unchanged: the readout of the VIPL-HR and MCD-rPPG analyses; 300 samples of the
 30-Hz grid from the first frame, window j = samples 300 j .. 300 j + 299, float32 as stored, wide band (HAR); PhysNet keys
@@ -13,14 +13,14 @@ read as differenced):
 Population: verified windows (no signal defect, the three reference estimates agree; primary and strict: no interval
 > 200 ms), reference = h_FFT_HAR; high = reference >= 100 bpm, low < 100. Support: windows valid for every one of the 117
 checkpoints. Subjects: the UBFC-rPPG subject of each recording.
-Statistics (item 10): tools/analysis_704.py m_all (M1-M3 of the test run and the high-HR hit rate, |readout - reference|
+Statistics: tools/analysis_704.py m_all (M1-M3 of the test run and the high-HR hit rate, |readout - reference|
 <= 3.515625 bpm) with the crossed subject x seed bootstrap of b1/boot.py (B = 10,000, default_rng(20261110)), seeds paired
 by index: six seeds (20261131-33, 20261148-50), three (20261131-33) for contrasts with (ii-lag); a contrast uses the windows
 valid for every key of both arms (stage3_analyze.pair_windows).
 Arms: (0), (i), (ii), (i-pc), (ii-pc), (i-simple) (six seeds), (ii-lag) (three seeds).
-Contrasts (item 9f): C1 = (ii-pc)-(0), (i-pc)-(0), (i-simple)-(0) (range augmentation); C2 = (ii-pc)-(ii), C3 = (i-pc)-(i),
+Contrasts: C1 = (ii-pc)-(0), (i-pc)-(0), (i-simple)-(0) (range augmentation); C2 = (ii-pc)-(ii), C3 = (i-pc)-(i),
 (ii-lag)-(ii-pc), (i)-(i-simple) (alignment).
-Descriptions (item 9f, fixed texts): premise from the (0) high-HR signed error; range augmentation: high-HR MAE
+Descriptions (fixed texts): premise from the (0) high-HR signed error; range augmentation: high-HR MAE
 lowered / raised / not established, low-HR and all-window MAE "no harm of 1 bpm or more" (upper bound < +1) and/or "raised
 the error" (interval above 0), otherwise "not established"; alignment: high-HR MAE and hit rate lowered / raised / not
 established; the all-arms-below-2-bpm condition per backbone.

@@ -1,4 +1,4 @@
-"""Bind frozen scientific helpers to the instruction05B operational namespace."""
+"""Bind frozen scientific helpers to the operational namespace."""
 import sys
 from src.st12 import ops
 

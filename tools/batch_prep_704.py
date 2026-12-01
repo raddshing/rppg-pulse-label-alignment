@@ -1,4 +1,4 @@
-"""Brief 02 7.04 다 (before training a batch): label SHA-256 list and configuration diff of one post hoc batch.
+"""(before training a batch): label SHA-256 list and configuration diff of one post hoc batch.
 
 For every arm of the batch, against its reference run (the run of the same backbone and arm with the negative Pearson
 loss and the same labels: confirmatory arms for S, M1 and M3; PhysNet-Std (batch S and rule 5) for M2):
@@ -59,7 +59,7 @@ BATCH = {  # batch: (backbone, arm table, arms, new environment, reference envir
     'M2': ('PhysNet', PHYS_STD_REF, ARMS7, dict(STD, **MCC), STD, 'loss'),
     'M3': ('FPm', FPM, ARMS7, MCC, {}, 'loss'),
 }
-# 7.07 다 / A6 item 3 (P): the second pool against the confirmatory run of the same arm (settings with the first seed for
+# the second pool against the confirmatory run of the same arm (settings with the first seed for
 # both; the seeds differ by design). Every key but pool_manifest must be equal; the originals' labels must be equal and
 # every pool item's label differs (new target HR; the loader's label of each second-pool item equals its manifest SHA,
 # checked by tools/pool_tensor_check_704.py). Reference pool labels from the confirmatory manifests.
@@ -74,7 +74,7 @@ def p_table(b, table):
 
 BATCH['P_PhysNet'] = ('PhysNet', p_table('PhysNet', PHYS), ARMS6, {}, {}, 'pool_manifest')
 BATCH['P_FPm'] = ('FPm', p_table('FPm', FPM), ARMS6, {}, {}, 'pool_manifest')
-# A6 item 9 / PI 7.07i item 4 (conditional runs, 11-24): RhythmFormer with the MCC time term (train/train_704r.py) against
+# (conditional runs): RhythmFormer with the MCC time term (train/train_704r.py) against
 # the confirmatory RhythmFormer runs (archived loss), seven arms, the pools of the confirmatory runs (their result.json
 # pool_manifest). Every key but loss must be equal and every label equal (same files).
 RF = {
@@ -87,7 +87,7 @@ RF = {
     '(ii-pc)': ('', 'ii', str(C / 'pools/RhythmFormer_polarity_explicit_all_manifest.csv'), str(C / 'pools/RhythmFormer_polarity_explicit_all_manifest.csv'), 'files'),
 }
 BATCH['R'] = ('RhythmFormer', RF, ARMS7, {'OPS2_704R': '1'}, {}, 'loss')
-# R part 2 (PI 7.07k item 3): the confirmatory (ii-lag) and (ii-pc) pools rebuilt by train/gen_pool.py into
+# R part 2: the confirmatory (ii-lag) and (ii-pc) pools rebuilt by train/gen_pool.py into
 # cache/pools_r704 (tensor SHA of every item equal to the confirmatory manifest, tools/pool_tensor_check_704.py); labels
 # against the SHA recorded in the confirmatory manifests (their files are no longer on the server). Allowed: loss and
 # pool_manifest (rebuilt pool file set).
@@ -96,7 +96,7 @@ RF2 = {
     '(ii-pc)': ('', 'ii', str(C / 'pools_r704/RhythmFormer_polarity_explicit_all_manifest.csv'), str(C / 'pools/RhythmFormer_polarity_explicit_all_manifest.csv'), 'manifest'),
 }
 BATCH['R2'] = ('RhythmFormer', RF2, ['(ii-lag)', '(ii-pc)'], {'OPS2_704R': '1'}, {}, 'loss')
-# 7.07 / A6 item 3 (P, RhythmFormer): second pools against the confirmatory RhythmFormer runs, as P_PhysNet and P_FPm.
+# second pools against the confirmatory RhythmFormer runs, as P_PhysNet and P_FPm.
 BATCH['P_RhythmFormer'] = ('RhythmFormer', p_table('RhythmFormer', RF), ARMS6, {}, {}, 'pool_manifest')
 
 
@@ -181,7 +181,7 @@ def main():
             ref_its, _ = items(backbone, man_ref)
             ref_rows = {(k, i): r for k, i, r in ref_its}
             setenv(env_new, ops2_arm, arm0)
-            # 7.04 fix (2026-11-23): the SHA is read from the row of the reference manifest itself. The merged row of
+            # fix (2026-11-23): the SHA is read from the row of the reference manifest itself. The merged row of
             # items() keeps only the file-path keys of the manifest, so its SHA columns were those of the stream's base
             # pool ((i) for (i-pc)); the first M3 run of this tool stopped on that (outputs moved aside, *_attempt1).
             ref_man = {} if man_ref == 'ORIGINAL' else {(q['chunk_id'], q['augmentation_index']): q for q in rows(man_ref)}

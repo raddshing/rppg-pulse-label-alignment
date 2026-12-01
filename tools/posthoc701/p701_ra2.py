@@ -1,4 +1,4 @@
-"""Brief 02 7.01 라-2: RhythmFormer (0B) (author built-in augmentation), October checkpoints and October stored predictions,
+"""RhythmFormer (0B) (author built-in augmentation), October checkpoints and October stored predictions,
 read again under the current window rule (no inference, no re-inference).
 
 (0B) predictions: the stored October waveforms of the three October runs st30t_RhythmFormer_PURE_0B_s2026113{1,2,3}
@@ -29,7 +29,7 @@ from p701_common import (B, SA, SEEDS, SRC_OCT, SRC_TEST, TEST, VENDOR, WORK, ke
 import stage3_check as S3  # noqa: E402
 import benchmark  # noqa: E402
 
-CFG = json.loads((Path(__file__).resolve().parents[2] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[2] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 BULK = Path(CFG['october_bulk']) / 'st30e'
 OCT_RESULTS = Path(CFG['october_project']) / 'reports' / 'st30t'
 RUN = 'st30t_RhythmFormer_PURE_0B_s{}'

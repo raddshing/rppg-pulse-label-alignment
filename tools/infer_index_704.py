@@ -1,9 +1,9 @@
-"""Brief 02 7.04 라 / A6 item 5: manifest and checkpoint index of the checkpoints evaluated by guarded inference.
+"""Manifest and checkpoint index of the checkpoints evaluated by guarded inference.
 
-The 84 checkpoints of A6 items 1 and 2 and of rule 5: batch S (PhysNet-Std, arms (0), (i), (i-pc), (i-simple)), rule 5
+The 84 checkpoints of and of rule 5: batch S (PhysNet-Std, arms (0), (i), (i-pc), (i-simple)), rule 5
 (PhysNet-Std (ii), (ii-lag), (ii-pc)), M1 (PhysNet-MCC), M2 (PhysNet-Std-MCC), M3 (FactorizePhys-MCC), seeds 20261131-33.
 Arm names carry the setting as in tools/a7_files_706.py: '(x-std)', '(x-mcc)', '(x-std-mcc)'. The retrained checkpoints of
-A6 item 4 are not evaluated (tensors equal to the confirmatory ones). P (item 3) is indexed later, after its training.
+are not evaluated (tensors equal to the confirmatory ones). P is indexed later, after its training.
 A checkpoint must have result.json status complete and final_epoch.pth; otherwise the tool exits 1 and writes nothing.
 Writes <out>/manifest_704.csv (kind,backbone,arm,seed,n,sha256) and <out>/checkpoint_index_704.csv
 (set,backbone,arm,seed,path,run_id,source). Usage: infer_index_704.py OUT_DIR

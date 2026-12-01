@@ -1,4 +1,4 @@
-"""OPS2 7.26b 2 (A12 E1): writes the U-low (i-D) labels of PhysNet and FactorizePhys. The checks of 7.26a are run again first
+"""(A12 E1): writes the U-low (i-D) labels of PhysNet and FactorizePhys. The checks of are run again first
 (tools/a12/id_labels.run: rule of 2d, zero-shift reproduction, same items, achieved phase, edge, context HR, bin property) and
 the labels are written only if every check passes; storage as tools/a11/t1_labels_v2.py --write for UBFC (raw float64 label,
 u8_store.save_array; manifest = the (i-pc) row with the new label path and its model-label SHA-256, columns as A11).

@@ -1,4 +1,4 @@
-"""Brief 02 7.02 마: B9 (frame-number template subtraction) results copied from the outputs finished on 11-12 (no recalculation).
+"""B9 (frame-number template subtraction) results copied from the outputs finished on 11-12 (no recalculation).
 
 Source: outputs/b9/b9_results.csv and b9_counts.csv (b9/analyze_b9.py), RhythmFormer MCD-dev, draft rule, wide band, seeds
 20261131-33, common windows of the 21 runs x 2 conditions; one bootstrap function for all arms and conditions (b1/boot.py,

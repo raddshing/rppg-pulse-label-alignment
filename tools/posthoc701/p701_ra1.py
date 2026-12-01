@@ -1,4 +1,4 @@
-"""Brief 02 7.01 라-1: loss swap results completed before A4 (PhysNet trained with the RhythmFormer author loss), development
+"""Loss swap results completed before A4 (PhysNet trained with the RhythmFormer author loss), development
 data only, saved guarded predictions only (no new run).
 
 Predictions: the guarded development readouts (outputs/guarded/1b: rehearsal part-1 stage-2 predictions and the guarded

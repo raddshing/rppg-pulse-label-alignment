@@ -1,4 +1,4 @@
-"""7.09b E1: UBFC original chunk tensor from the per-recording uint8 view (same arithmetic as train/gen_ubfc.original_tensor).
+"""E1: UBFC original chunk tensor from the per-recording uint8 view (same arithmetic as train/gen_ubfc.original_tensor).
 
 Light module for the training interpreter (numpy, train/u8_store.py and the archived transforms only).
 """

@@ -1,4 +1,4 @@
-"""OPS2 7.26b 1b: absolute MAE of every PURE training arm named in the manuscript (seeds 20261131-33, first pool), from stored
+"""Absolute MAE of every PURE training arm named in the manuscript (seeds 20261131-33, first pool), from stored
 readouts only. Arms: (0), (i), (i-pc), (i-simple), (ii), (ii-pc), (ii-lag) of the three backbones; RhythmFormer (0B);
 (sham-pc) (PhysNet, FactorizePhys); (roi-pc) (PhysNet); (os) (E4, three backbones); (ii-alpha) (E7, FactorizePhys,
 alpha 0.25/0.5/0.75); (i-M) on the first PURE pool (A11 T-1, three backbones). Label and loss settings (PhysNet-Std, MCC)

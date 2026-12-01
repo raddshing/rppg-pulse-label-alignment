@@ -1,4 +1,4 @@
-"""Model groups for MCD-dev/MMPD-A inference order (PI 11-10 evening) and the trained (ii-pc) models.
+"""Model groups for MCD-dev/MMPD-A inference order and the trained (ii-pc) models.
 
 g1 matched FactorizePhys (0)/(i)/(ii), g2 PhysNet (0)/(i)/(ii), g3 RhythmFormer (0)/(i)/(ii) -- seeds
 20261131-33 (the 1st-group contrast seeds); g4 the remaining 1b models (incl. PhysNet 5-seed extras).
@@ -31,22 +31,22 @@ def iipc(backbone):
 
 
 def ipc(backbone):
-    """The three trained (i-pc) runs of one backbone (brief 02 6.12), or None until all three completed."""
+    """The three trained (i-pc) runs of one backbone, or None until all three completed."""
     return trained(backbone, 'i-pc')
 
 
 def iinv(backbone):
-    """The three trained (ii-inv) runs of one backbone (brief 02 6.18), or None until all three completed."""
+    """The three trained (ii-inv) runs of one backbone, or None until all three completed."""
     return trained(backbone, 'ii-inv')
 
 
 def ilag(backbone):
-    """The three trained (ii-lag) runs of one backbone (brief 02 6.19), or None until all three completed."""
+    """The three trained (ii-lag) runs of one backbone, or None until all three completed."""
     return trained(backbone, 'ii-lag')
 
 
 def rfl(backbone='PhysNet'):
-    """Brief 02 6.19 C / 6.29 loss swap: PhysNet (ii) and (ii-pc) trained with the RhythmFormer author loss, 3 seeds
+    """Loss swap: PhysNet (ii) and (ii-pc) trained with the RhythmFormer author loss, 3 seeds
     each (cache/train/PhysNet_ii-rfl_s*, PhysNet_ii-pc-rfl_s*; strategies '(ii-rfl)', '(ii-pc-rfl)'), or None until
     all six completed."""
     a, b = trained(backbone, 'ii-rfl'), trained(backbone, 'ii-pc-rfl')
@@ -54,30 +54,30 @@ def rfl(backbone='PhysNet'):
 
 
 def rfli(backbone='PhysNet'):
-    """Brief 02 6.37 loss swap, resampling pair: PhysNet (i) and (i-pc) with the RhythmFormer author loss, 3 seeds each
+    """Loss swap, resampling pair: PhysNet (i) and (i-pc) with the RhythmFormer author loss, 3 seeds each
     (cache/train/PhysNet_i-rfl_s*, PhysNet_i-pc-rfl_s*; strategies '(i-rfl)', '(i-pc-rfl)'), or None until all six completed."""
     a, b = trained(backbone, 'i-rfl'), trained(backbone, 'i-pc-rfl')
     return a + b if a and b else None
 
 
-LAB_ARMS = ('ii-pc-g', 'ii-pc-g80', 'ii-pc-g2', 'i-pc-g80', 'sham-pc', 'roi-pc',  # brief 02 6.43 라
-            'ii-std', 'ii-lag-std', 'ii-pc-std')  # brief 02 6.45 다 3 PhysNet-Std (Standardized labels; readout without diff)
+LAB_ARMS = ('ii-pc-g', 'ii-pc-g80', 'ii-pc-g2', 'i-pc-g80', 'sham-pc', 'roi-pc',
+            'ii-std', 'ii-lag-std', 'ii-pc-std')  # PhysNet-Std (Standardized labels; readout without diff)
 
 
 def lab(backbone, arm):
-    """Brief 02 6.43 라: the three trained runs of one label/processing arm (cache/train/<B>_<arm>_s*), or None."""
+    """The three trained runs of one label/processing arm (cache/train/<B>_<arm>_s*), or None."""
     return trained(backbone, arm)
 
 
 def isimplerep(backbone):
-    """Brief 02 6.67 마 (diagnostic rule 6): the (i-simple) replicate runs of one backbone (learning rate x (1 + 1e-6), otherwise
+    """(diagnostic rule 6): the (i-simple) replicate runs of one backbone (learning rate x (1 + 1e-6), otherwise
     the original run; cache/train/<B>_i-simple-rep_s*), or None until all three completed. Group 'isimplerep_<B>' only:
     not in all_trained() and not in b1/analyze.py runs(), so no development analysis reads them."""
     return trained(backbone, 'i-simple-rep')
 
 
 def isimple(backbone):
-    """Brief 02 6.43 (i-simple): the three trained runs of one backbone (cache/train/<B>_i-simple_s*), or None until all
+    """(i-simple): the three trained runs of one backbone (cache/train/<B>_i-simple_s*), or None until all
     three completed."""
     return trained(backbone, 'i-simple')
 
@@ -87,7 +87,7 @@ S5F_DIR = Path('<MACHINE_PATH>')  # read-only October checkpoints (ST4 instr. 07
 
 
 def s5f():
-    """Brief 02 6.19 B4: the PhysNet + frequency-loss runs 0-F, TR-F, ED-F (3 seeds). Not part of all_trained()."""
+    """The PhysNet + frequency-loss runs 0-F, TR-F, ED-F (3 seeds). Not part of all_trained."""
     out = []
     for arm, st in S5F_ARMS.items():
         for seed in MAIN_SEEDS:
@@ -102,7 +102,7 @@ B8_RNG = (101, 102, 103, 104, 105)
 
 
 def b8():
-    """Brief 02 6.19 B8: matched FactorizePhys (0)/(i)/(ii)/(ii-pc), seeds 20261131-33, re-inferred with the inference
+    """Matched FactorizePhys (0)/(i)/(ii)/(ii-pc), seeds 20261131-33, re-inferred with the inference
     RNG seeded 101-105 (instead of 100) and once with FSAM off at inference (MD_INFERENCE False, seed 100).
     Keys '<run_id>__rng<seed>' / '<run_id>__fsamoff'; not part of all_trained(). base_run_id = the stored run's run_id
     (analysis); checkpoint_run_id = the run_id stored in the checkpoint (server check; differs for OPS2-trained runs)."""
@@ -118,7 +118,7 @@ def b8():
 
 
 def b8ipc():
-    """Brief 02 6.34 item 1: matched FactorizePhys (i-pc), seeds 20261131-33, FSAM off at inference (MD_INFERENCE False,
+    """Matched FactorizePhys (i-pc), seeds 20261131-33, FSAM off at inference (MD_INFERENCE False,
     seed 100), completing the B8 FSAM-off table. Keys '<run_id>__fsamoff'."""
     base = ipc('FPm') or []
     assert len(base) == 3, len(base)
@@ -127,7 +127,7 @@ def b8ipc():
 
 
 def by_group(g):
-    """'iipc_<B>' / 'ipc_<B>' / 'iinv_<B>' / 'ilag_<B>' trained OPS2 runs (None until complete); otherwise None."""
+    """'iipc_<B>' / 'ipc_<B>' / 'iinv_<B>' / 'ilag_<B>' trained runs (None until complete); otherwise None."""
     if g.startswith('iipc_'):
         return iipc(g[5:])
     if g.startswith('ipc_'):

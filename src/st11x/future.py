@@ -1,4 +1,4 @@
-"""AppendixC array/reference/aggregation paths, dormant until instruction06.
+"""AppendixC array/reference/aggregation paths, dormant until used.
 
 No discovery, decoding, checkpoint loading or dataset execution occurs on import.
 All dataset entry points check a future explicit authorization. Model adapters are

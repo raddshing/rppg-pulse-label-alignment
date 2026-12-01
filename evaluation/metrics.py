@@ -1,4 +1,4 @@
-"""1b metrics M1-M9 with subject x seed crossed bootstrap (brief 01 1b, brief 02 1b M9).
+"""1b metrics M1-M9 with subject x seed crossed bootstrap (M9).
 
 Input: long table W with one row per (run, window, layer):
   dataset, run_id, backbone, strategy, seed, window_id, subject_id, recording_id, state, layer,

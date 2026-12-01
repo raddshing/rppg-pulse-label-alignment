@@ -1,2 +1,2 @@
-"""Scoped shared instruction03 operational guards."""
+"""Scoped shared operational guards."""
 from src.st9.ops import *

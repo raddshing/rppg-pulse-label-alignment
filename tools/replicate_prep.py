@@ -1,4 +1,4 @@
-"""Brief 02 6.67 마 (diagnostic rule 6): checkpoint index and manifest of the nine (i-simple) replicate runs for
+"""(diagnostic rule 6): checkpoint index and manifest of the nine (i-simple) replicate runs for
 eval5/stage2_predict.py, in the format of tools/rehearsal_index.py (index: set,backbone,arm,seed,path,run_id,source;
 manifest: kind,backbone,arm,seed,n,sha256). Arm name '(i-simple-rep)', so the stage-2 keys differ from the original runs'.
 Writes cache/replicates/checkpoint_index.csv and cache/replicates/manifest_replicates.csv; exit 3 unless all nine

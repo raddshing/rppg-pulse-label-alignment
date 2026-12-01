@@ -1,4 +1,4 @@
-"""Common-window paired comparison for the keyframe line (brief 02 6.18; CPU, saved window predictions, no inference).
+"""Common-window paired comparison for the keyframe line (CPU, saved window predictions, no inference).
 
 Line: predicted HR within 151.171875 +/- 1 HAR bin (147.65625-154.6875 bpm). Windows: report-4 populations and
 common support (b1/analyze.py), wide band (HAR). For a pair a - b of the same backbone and every seed, the windows on
@@ -31,12 +31,12 @@ PAIRS = [('(ii-pc)', '(ii)'), ('(ii-pc)', '(i)'), ('(ii-pc)', '(0)'),
          ('(ii-pc)', '(i-pc)'), ('(i-pc)', '(i)'), ('(i-pc)', '(0)'),
          ('(ii-inv)', '(ii-pc)'), ('(ii-inv)', '(ii)'), ('(ii-inv)', '(0)'),
          ('(ii-lag)', '(ii-pc)'), ('(ii-lag)', '(ii)'), ('(ii-lag)', '(0)'), ('(ii-inv)', '(ii-lag)')]
-PAIRS += [('(ii-pc-rfl)', '(ii-rfl)'), ('(i-pc-rfl)', '(i-rfl)'), ('(ii-pc-rfl)', '(i-pc-rfl)'), ('(ii-pc-rfl)', '(0)'),  # 6.37
+PAIRS += [('(ii-pc-rfl)', '(ii-rfl)'), ('(i-pc-rfl)', '(i-rfl)'), ('(ii-pc-rfl)', '(i-pc-rfl)'), ('(ii-pc-rfl)', '(0)'),
           ('(i-pc)', '(i)'), ('(ii-pc)', '(i-pc)'),
-          ('(i-rfl)', '(i)'), ('(i-pc-rfl)', '(i-pc)'), ('(ii-rfl)', '(ii)'), ('(ii-pc-rfl)', '(ii-pc)')]  # 6.42 loss effect
-PAIRS += [('(i-simple)', '(i-pc)'), ('(i-simple)', '(i)'), ('(ii-pc)', '(i-simple)'), ('(i-simple)', '(0)'),  # 6.43 da
+          ('(i-rfl)', '(i)'), ('(i-pc-rfl)', '(i-pc)'), ('(ii-rfl)', '(ii)'), ('(ii-pc-rfl)', '(ii-pc)')]  # loss effect
+PAIRS += [('(i-simple)', '(i-pc)'), ('(i-simple)', '(i)'), ('(ii-pc)', '(i-simple)'), ('(i-simple)', '(0)'),  # da
           ('(ii-pc-g80)', '(ii-pc)'), ('(ii-pc-g2)', '(ii-pc-g)'), ('(ii-pc-g)', '(ii-pc)'), ('(i-pc-g80)', '(i-pc)'),
-          ('(sham-pc)', '(0)'), ('(ii-pc)', '(sham-pc)'), ('(roi-pc)', '(ii-pc)'), ('(roi-pc)', '(0)')]  # 6.43 ra
+          ('(sham-pc)', '(0)'), ('(ii-pc)', '(sham-pc)'), ('(roi-pc)', '(ii-pc)'), ('(roi-pc)', '(0)')]  # ra
 NAMES = {'RhythmFormer': 'RhythmFormer', 'FPm': 'FactorizePhys (matched)', 'PhysNet': 'PhysNet'}
 KEEP = ['MAE_high', 'MAE_low', 'signed_error_high', 'signed_error_low']
 
@@ -57,7 +57,7 @@ def main():
     ap.add_argument('--backbones', default='RhythmFormer')
     ap.add_argument('--b', type=int, default=boot.B)
     a = ap.parse_args()
-    out = WORK / os.environ.get('OPS2_KEYFRAME_OUT', 'outputs/keyframe')  # 6.42: loss-swap runs write to outputs/lossswap/keyframe
+    out = WORK / os.environ.get('OPS2_KEYFRAME_OUT', 'outputs/keyframe')  # loss-swap runs write to outputs/lossswap/keyframe
     out.mkdir(parents=True, exist_ok=True)
     meta = analyze.runs()
     mm = analyze.load_mmpd(meta)

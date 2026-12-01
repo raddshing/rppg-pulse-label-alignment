@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8c (7.13 1): VIPL-HR PhysNet outputs, SNR at the reference HR and phase relative to the BVP.
+"""VIPL-HR PhysNet outputs, SNR at the reference HR and phase relative to the BVP.
 
 Windows and keys: every PhysNet arm evaluated on VIPL-HR when A9 was committed (stages (b1), (b2); seeds 20261131-20261133),
 the primary analysis windows (eval5/vipl_c.py: primary set, HAR, verified, no 200-ms flag, reference = gt_HR mean;

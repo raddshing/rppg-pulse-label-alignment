@@ -1,4 +1,4 @@
-"""OPS2 7.22b A.3 reference for the HR-readout and edge-hold checks: the existing arms' generator records (manifests only).
+"""Reference for the HR-readout and edge-hold checks: the existing arms' generator records (manifests only).
 Per pool and list: items whose 300-frame context HR (achieved_context_HR of the generator, HAR) of (i) equals that of
 (i-pc), and items with edge-hold samples per arm. UBFC B1: cache/b1_719/pools/<b>_{i,i-pc,i-simple}_all_manifest.csv;
 PURE first pool: cache/pools_i/<b>_i_d_all_manifest.csv ((i) value achieved_context_HR, (i-pc) achieved_context_HR_new);

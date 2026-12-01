@@ -1,4 +1,4 @@
-"""(i) / (i-pc) temporal-resampling items (brief 02 6.12): only the label shift differs.
+"""(i) / (i-pc) temporal-resampling items: only the label shift differs.
 
 Archived (i) generators (commit 6ebbc9cd), one per backbone:
   PhysNet  src/st9g/pool_worker.py arm i    rng [20261137,h]; PhysNet HC view; DiffNormalized input/label (128 frames)
@@ -8,9 +8,9 @@ All use shifted_start(start_frame, length, n, r, tau_rec): source positions s_j 
 Here the source positions are always the (i) ones (same input video); the label positions are
   shift_mode 'original': s_j + tau_rec*(r-1)   (the archived (i) label; default)
   shift_mode 'd'       : s_j + d*(r-1), d = +2 frames (the (ii-pc) value, all items)
-  shift_mode 'zero'    : s_j (brief 02 6.43 (i-simple): literature time resampling, video and label resampled at the same
+  shift_mode 'zero': s_j ((i-simple): literature time resampling, video and label resampled at the same
                          positions, label shift 0)
-Edge hold (brief 02 6.13): label positions outside the contact signal [0, n-1] take the nearest end value (the
+Edge hold: label positions outside the contact signal [0, n-1] take the nearest end value (the
 positions are clipped to [0, n-1] before interpolation); only those samples are affected. An item whose positions
 leave the signal by more than 3 frames stops the generator (EdgeHoldStop). The 300-frame achieved-HR context uses
 the same rule and is flagged; achieved HR is recorded only (no item is filtered by it).

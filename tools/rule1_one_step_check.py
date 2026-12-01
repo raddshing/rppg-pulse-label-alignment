@@ -1,4 +1,4 @@
-"""Diagnostic rule 1, 6.91 가 condition 2: before the six Pearson-only runs, one step of the standard RhythmFormer run and one step
+"""Diagnostic rule 1, condition 2: before the six Pearson-only runs, one step of the standard RhythmFormer run and one step
 of the wrapper (train/train_pc_pearson.py) with the same seed and pool must differ only in the loss.
 
 Runs train/train_pc.py and train/train_pc_pearson.py with max_steps = 1 into scratch folders (deleted afterwards), then compares:
@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 WORK = Path(__file__).resolve().parents[1]
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 REPRO = CFG['python_repro']
 SKIP = {'seconds', 'final_loss', 'checkpoint_sha256', 'worker_shutdown_error', 'loss', 'blas_threads', 'status'}
 
@@ -77,8 +77,8 @@ def main():
                step1_rows=dict(standard=sa[1:], pearson=sb[1:]), checkpoint_sha_differs=ra['checkpoint_sha256'] != rb['checkpoint_sha256'],
                result_fields_compared=sorted(k for k in set(ra) | set(rb) if k not in SKIP))
     da, db = dump('standard', seed, gpu), dump('pearson', seed, gpu)
-    orig = WORK / 'cache' / 'train' / f'RhythmFormer_{label}_s{seed}' / 'exposures.csv'  # OPS2 standard run, if it exists
-    if orig.exists():  # added for (ii-pc): its standard runs are OPS2 runs (the (ii) standard runs are archived October runs)
+    orig = WORK / 'cache' / 'train' / f'RhythmFormer_{label}_s{seed}' / 'exposures.csv'  # standard run, if it exists
+    if orig.exists():  # added for (ii-pc): its standard runs are the later runs (the (ii) standard runs are archived October runs)
         eo = orig.read_text().splitlines()
         res['first_batch_equals_original_standard_run'] = [eo[0]] + [x for x in eo[1:] if x.split(',')[0] == '1'] == ea
         res['original_standard_run_initial_weights_equal'] = (

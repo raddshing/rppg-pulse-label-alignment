@@ -1,4 +1,4 @@
-"""OPS2 7.15 2: posthoc descriptive table (not part of A9) of the f* phase error of the E1 UBFC-rPPG pool items of arms (ii)
+"""Posthoc descriptive table (not part of A9) of the f* phase error of the E1 UBFC-rPPG pool items of arms (ii)
 and (ii-lag), per backbone, from manifest values only (no pixels): |wrap(2 pi f* (tau + T*/2 - d) / 30)| with f* = h*/60,
 T* = 1800/h* frames, d = 1 (UBFC-rPPG), tau = tau_rec of the recording; (ii) +g*(t - tau) and (ii-lag) -g*(t - tau - T*/2)
 have the same fundamental phase error against the aligned -g*(t - d). Summary: mean and median (all items, target 70-100 and

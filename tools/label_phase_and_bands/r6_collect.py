@@ -1,5 +1,5 @@
-"""OPS2 7.24 C3/D: collects the aggregate outputs of tools/review6/ (outputs/724/A, outputs/724/B) into the result files of
-results/review6_reanalysis/ and the report bundle: the three backbone groups concatenated, integer counts written as
+"""Collects the aggregate outputs of tools/label_phase_and_bands/ (outputs/724/A, outputs/724/B) into the result files of
+results/label_phase_and_bands/ and the report bundle: the three backbone groups concatenated, integer counts written as
 integers, the point-only checks in their own files; values unchanged (no rounding). Server-only per-recording files are
 not read. Writes outputs/724/results/*.csv (refuses to overwrite).
 """

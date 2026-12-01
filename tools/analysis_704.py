@@ -1,26 +1,26 @@
-"""OPS2 brief 02 7.04 / amendment A6 (2026-11-20 entry), items 5-9: analysis of the post hoc block (settings of items 1-2
-and rule 5). Item 3 (P, new seeds and second pool) is analysed later, after its training and inference.
+"""Analysis of the post hoc block (its training settings and
+diagnostic rule 5). Item 3 (P, new seeds and second pool) is analysed later, after its training and inference.
 
 Data parts: test = MMPD-B and the MCD-rPPG test half (folders of the test run); dev = MMPD-A and the MCD-rPPG development
 half (folders of the rehearsal). Two commands per part:
 
   check PART     step (b) of the test run, unchanged (eval5/stage3_check.py, no October comparison), over the stage-2
-                 folders of the test run (confirmatory, exploratory) and the 7.04 guarded-inference folder: readouts of
+                 folders of the test run (confirmatory, exploratory) and the guarded-inference folder: readouts of
                  every key, defects, window support. Then the new outputs are compared with the step-(b) outputs stored
                  by the test run: support.csv must be equal, and every stored key's readouts must be equal (value and
                  validity); otherwise exit 1. Written to cache/train704/analysis/<PART>/check/<dataset>/.
 
-  analyze PART   A6 items 6-8 with the test-run analysis functions unchanged (eval5/stage3_analyze.py: load, confirmatory
+  analyze PART with the test-run analysis functions unchanged (eval5/stage3_analyze.py: load, confirmatory
                  support and the key's own valid windows, pairing on windows valid for every key of both arms, crossed
                  subject x seed bootstrap of b1/boot.py, B = 10,000, draws default_rng(20261110)); seeds paired by index.
                  Primary band (HAR) on the main population (MMPD: Q*, MCD-rPPG: draft rule); MCD-rPPG M7 on the windows
-                 of both states. Values only, no tiers (A6: post hoc).
-    settings     PhysNet: confirmatory arms with the exploratory (i-simple), (ii-lag) of the A4 manifest; PhysNet-Std:
-                 A6 item 1 with the rule-5 (ii), (ii-lag), (ii-pc); PhysNet-MCC, PhysNet-Std-MCC, FactorizePhys-MCC: A6
-                 item 2; FactorizePhys: confirmatory arms with the exploratory (i-simple), (ii-lag).
+                 of both states. Values only, no tiers (post hoc).
+    settings     PhysNet: confirmatory arms with the exploratory (i-simple), (ii-lag) of the exploratory manifest; PhysNet-Std:
+                 with the rule-5 (ii), (ii-lag), (ii-pc); PhysNet-MCC, PhysNet-Std-MCC, FactorizePhys-MCC: post hoc arms
+                 FactorizePhys: confirmatory arms with the exploratory (i-simple), (ii-lag).
     arms         per setting and arm: M1-M3 of the test run (arms.csv metrics), MAE over verified windows, and the
                  high-HR hit rate (|readout - reference| <= 3.515625 bpm, as the +-1-bin hit of the M4 family).
-    contrasts    per setting (A6 item 7): C1-C4 analogues, (ii-pc)-(i-simple), (ii-lag)-(ii-pc).
+    contrasts per setting: C1-C4 analogues, (ii-pc)-(i-simple), (ii-lag)-(ii-pc).
     interactions label: PhysNet-Std - PhysNet; loss: PhysNet-MCC - PhysNet, PhysNet-Std-MCC - PhysNet-Std,
                  FactorizePhys-MCC - FactorizePhys; each contrast, [a - c] in the setting minus [a - c] in the reference
                  setting, on the windows valid for every key of the four arms, same subject x seed resample.
@@ -28,11 +28,11 @@ half (folders of the rehearsal). Two commands per part:
                  after), contrasts and interactions on the subjects present for every key of the arms concerned.
     confirmatory For the two confirmatory settings the arms, contrasts and M7 arms are recomputed only to check that the
                  stored stage-(c) rows are reproduced (reproduction.csv); the reported confirmatory values are the stored
-                 ones (A6 item 5). The extra (exploratory-arm) contrasts are taken from the stored secondary.csv the same way.
-    statements   test part only: 8(a)-(c) per setting and test set from the high-HR MAE intervals, and the item 9
+                 ones. The extra (exploratory-arm) contrasts are taken from the stored secondary.csv the same way.
+    statements test part only: 8(a)-(c) per setting and test set from the high-HR MAE intervals, and the
                  condition (an 8(b) statement 'absorbed' for PhysNet or FactorizePhys). In 8(b), "the same contrast with
                  the negative Pearson loss lies below 0" means that the upper bound of its 95% interval is below 0 (T1);
-                 fixed by the PI before the results (7.07i item 3, 11-24). Statements and item 9 use this reading only;
+                 fixed by the authors before the results. Statements and use this reading only;
                  the column kind_if_point_reading (point estimate below 0) is for reference only.
 Outputs: outputs/704/analysis/<PART>/<dataset>/ arms.csv, contrasts.csv, interactions.csv, m7_arms.csv, m7_contrasts.csv,
 m7_interactions.csv, reproduction.csv; outputs/704/analysis/<PART>/statements.csv (test); analysis_hashes.txt, run.json.
@@ -57,7 +57,7 @@ import pandas as pd  # noqa: E402
 W = Path(__file__).resolve().parents[1]
 EVAL = W / 'eval5'
 VENDOR = W / 'vendor' / 'st8_6ebbc9cd'
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 PY_MAIN = CFG['python_main']
 INFER = W / 'cache' / 'train704' / 'infer'
 PARTS = {

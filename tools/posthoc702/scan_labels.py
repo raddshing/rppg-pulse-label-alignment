@@ -1,4 +1,4 @@
-"""7.02 다 preflight: for every trained arm, the pool item list as the trainer builds it (train/train_pc.py setup + manifest
+"""Preflight: for every trained arm, the pool item list as the trainer builds it (train/train_pc.py setup + manifest
 merge) and the label file each item would be read from; counts how many of those files exist on the server (read only)."""
 import csv
 import json

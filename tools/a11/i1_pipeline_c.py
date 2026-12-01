@@ -1,4 +1,4 @@
-"""OPS2 7.23 5.3 (c): rPPG-Toolbox settings (commit b7500b8: configs/train_configs/PURE_PURE_UBFC-rPPG_PHYSNET_BASIC.yaml,
+"""RPPG-Toolbox settings (commit b7500b8: configs/train_configs/PURE_PURE_UBFC-rPPG_PHYSNET_BASIC.yaml,
 configs/infer_configs/PURE_UBFC-rPPG_PHYSNET_BASIC.yaml, main.py, neural_methods/trainer/PhysnetTrainer.py, BaseLoader) beside
 ours (PhysNet (0): vendor reports/st9t/st9t_settings.json, which names the toolbox training config by SHA-256; evaluation:
 the rule-4 UBFC path and the I-1 main rule). Writes outputs/723/B/i1_pipeline_c.csv (refuses to overwrite)."""

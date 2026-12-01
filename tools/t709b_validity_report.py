@@ -1,4 +1,4 @@
-"""7.09b 가-4: the two UBFC 360-window checks with the decision rule of the October UBFC gate (src/st31u/gate.py).
+"""The two UBFC 360-window checks with the decision rule of the October UBFC gate (src/st31u/gate.py).
 
 October rule: the four PhysNet-view HAR cells (POS, CHROM) x (70-100, 100-140 bpm) must all have B1 (target-hit rate >=
 unedited hit rate - 0.12) and B2 (native-HR hit rate after editing <= unedited rate / 2). L0 cells are applicable only
@@ -11,8 +11,8 @@ from pathlib import Path
 import pandas as pd
 
 W = Path(__file__).resolve().parents[1] / 'outputs'
-import json  # 7.19
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 OCT = Path(CFG['october_project']) / 'outputs'
 
 

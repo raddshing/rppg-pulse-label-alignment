@@ -1,6 +1,6 @@
-"""Brief 02 7.04e 가 1: tensor SHA-256 check of a pool fetched back from Drive (or regenerated), item by item.
+"""Tensor SHA-256 check of a pool fetched back from Drive (or regenerated), item by item.
 
-Every row of the training manifest that names an OPS2 pool file (ops2_view_path) is loaded exactly as the training loader
+Every row of the training manifest that names an pool file (ops2_view_path) is loaded exactly as the training loader
 loads it (train/u8_store.item_input: stored uint8 view, raw label, stats, context offset and chunk length), and the
 SHA-256 of the resulting input and label tensors (u8_store.npy_sha) is compared with ops2_input_sha256 and
 ops2_label_sha256 of the manifest (recorded when the pool was generated). With REFERENCE_MANIFEST, the same SHA-256 are

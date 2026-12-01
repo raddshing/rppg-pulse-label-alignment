@@ -1,4 +1,4 @@
-"""Diagnostic rule 1 (brief 02 6.89 다 3, 6.90 라): run one of the unchanged development inference/readout scripts
+"""Diagnostic rule 1: run one of the unchanged development inference/readout scripts
 (b1/mmpd_infer.py, b1/mcd_infer.py, b1/mmpd_a.py, b1/mcd_windows.py) for the Pearson-only RhythmFormer runs.
 
 b1/model_sets.py is in the A4 hash list and stays unchanged. Its lab groups ('lab-<arm>_<backbone>', the three trained runs

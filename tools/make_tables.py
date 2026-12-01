@@ -92,7 +92,7 @@ def table1():
             ('r', 'pearson_r_all_mean'))
     head = ['Backbone', 'Variant'] + [f'{t} {c}' for _, t in TEST for c, _ in cols]
     win = ['Windows (high-HR; high-HR subjects)', '']
-    g = 'review7_counts/postexercise_overlap.csv'
+    g = 'postexercise_counts/postexercise_overlap.csv'
     for ds, t in TEST:
         a, sa = val(g, 'windows', dataset=ds, band='all')
         h, sh = val(g, 'windows', dataset=ds, band='high (>= 100 bpm)')
@@ -184,7 +184,7 @@ def table3():
                     r.append(cell('III', label, col, num(x, 1), src, value=x))
                     continue
                 if name == 'R4':
-                    rel = 'review4_reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv'
+                    rel = 'reaggregation/e1_iilag_minus_ii/E1_iilag_minus_ii.csv'
                     s, p, e = signed('III', label, col, rel, 1, dataset=ds, backbone=b, metric='MAE_high')
                 elif name:
                     s, p, e = signed('III', label, col, E1[b] + '_contrasts.csv', 1, dataset=ds, backbone=b, name=name,
@@ -212,7 +212,7 @@ def table3():
                     x, src = val('a10/B1_arms.csv', 'point', kind='arm', dataset=ds, backbone=b, arm='(0-b1low)', metric='MAE_high')
                     r.append(cell('III', label + ' (low-HR training)', col, num(x, 1), src, value=x))
                 elif flt == 'direct':
-                    r.append(signed('III', label, col, 'review5_reanalysis/c1_b1_direct.csv', 1, dataset=ds, backbone=b,
+                    r.append(signed('III', label, col, 'stored_contrasts/c1_b1_direct.csv', 1, dataset=ds, backbone=b,
                                     contrast='(i-simple-b1low)-(0-b1fullm)', metric='MAE_high')[0])
                 else:
                     r.append(signed('III', label + ' (low-HR training)', col, b1, 1, kind='contrast', dataset=ds, backbone=b,
@@ -337,7 +337,7 @@ def table_s2():
 def table_s3():
     v = 'audit/editor_validity/validity360_summary.csv'
     u = 'audit/editor_validity/ubfc/ubfc_validity_cells.csv'
-    d1 = 'review4_reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv'
+    d1 = 'reaggregation/ubfc_editor_d1/ubfc_validity_cells_d1.csv'
     head = ['Corpus, notch, injection', 'POS 70-100', 'POS 100-140', 'CHROM 70-100', 'CHROM 100-140']
     body = []
     cols = [(rd, rg) for rd in ('POS', 'CHROM') for rg in ('70-100', '100-140')]

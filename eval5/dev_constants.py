@@ -1,4 +1,4 @@
-"""Constant predictors (ACCESS_OPS2_BRIEF_02 6.46 가 7, 6.48 라): the reference-HR mean and median of the development part of the
+"""Constant predictors: the reference-HR mean and median of the development part of the
 same dataset, wide band (HAR): MMPD-A automatic Q* windows (723; the B rule) and MCD-rPPG development-half draft-rule
 windows (high and low), both from the stage-1 outputs of the development data (the rehearsal's stage 1).
 Usage: dev_constants.py STAGE1_DEV_DIR OUT_DIR  -> OUT_DIR/constants_MMPD.json, constants_MCD.json

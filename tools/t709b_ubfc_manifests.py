@@ -1,4 +1,4 @@
-"""7.09b 나-1: UBFC-rPPG chunk and pool-item manifests for E1 (no pixels or model outputs are read).
+"""UBFC-rPPG chunk and pool-item manifests for E1 (no pixels or model outputs are read).
 
 Originals: the October UBFC chunk list (outputs/st30r_ubfc_chunks.csv), chunks that pass the reference check: PhysNet
 555 (128 frames), RhythmFormer 436 (160 frames); FactorizePhys (matched) uses the RhythmFormer 160-frame chunks, as on PURE.
@@ -8,7 +8,7 @@ Pool items, as on PURE: 4 per chunk (k = 0..3), target h* = default_rng([2026115
 v = 0 (PhysNet) or 2 (RhythmFormer and FactorizePhys, which therefore share targets, as on PURE), c = chunk order; the PURE
 first pool used the same form with 20261127, the second pool 20261158. Rounding generator of item h:
 default_rng([20261159, j, h]), j = 1 PhysNet/RhythmFormer, 2 FactorizePhys, h = int(SHA-256('OPS2-709b|UBFC|<model>|<chunk_id>|<k>')[:8], 16).
-tau_rec: October UBFC delay rule per recording (outputs/st10l_ubfc_tau.csv); (i-pc)/(ii-pc) use s = -1, d = 1 (UBFC audit, 7.09b).
+tau_rec: October UBFC delay rule per recording (outputs/st10l_ubfc_tau.csv); (i-pc)/(ii-pc) use s = -1, d = 1 (UBFC audit).
 Writes cache/ubfc709/plan/<model>_originals.csv and <model>_items.csv. Usage: python3 -B t709b_ubfc_manifests.py
 """
 import csv
@@ -17,8 +17,8 @@ from pathlib import Path
 
 import numpy as np
 
-import json  # 7.19
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 OCT = Path(CFG['october_project']) / 'outputs'
 OUT = Path(__file__).resolve().parents[1] / 'cache' / 'ubfc709' / 'plan'
 KEY = 20261159

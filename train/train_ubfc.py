@@ -1,6 +1,6 @@
-"""7.09b E1: training on UBFC-rPPG, a wrapper around train/train_704.py (train_pc.py and u8_store.py unchanged).
+"""E1: training on UBFC-rPPG, a wrapper around train/train_704.py (train_pc.py and u8_store.py unchanged).
 
-Only the training corpus changes (7.09b 가-3): configuration, initial weights (same seeds), optimizer, scheduler, loss,
+Only the training corpus changes: configuration, initial weights (same seeds), optimizer, scheduler, loss,
 batch stream (arm (0): 4 originals; augmented arms: 2 originals + 2 pool items) and step counts are those of the PURE
 runs (PhysNet 5,580, RhythmFormer 4,470, FactorizePhys 1,490 steps).
 Originals: cache/ubfc709/pools/<backbone>_original_all_manifest.csv (train/gen_ubfc.py originals), sorted by chunk order;

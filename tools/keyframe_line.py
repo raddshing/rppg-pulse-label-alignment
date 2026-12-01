@@ -25,14 +25,14 @@ import analyze  # noqa: E402
 GRID = 3.515625
 CENTER = 43 * GRID          # 151.171875
 LO, HI = CENTER - GRID, CENTER + GRID
-ARMS = ['(0)', '(i)', '(ii)', '(ii-pc)', '(i-pc)', '(ii-inv)', '(ii-lag)']  # (ii-inv)/(ii-lag): brief 02 6.18/6.19
-ARMS += ['(i-rfl)', '(i-pc-rfl)', '(ii-rfl)', '(ii-pc-rfl)']  # loss swap: brief 02 6.37/6.42
-ARMS += ['(i-simple)', '(ii-pc-g)', '(ii-pc-g80)', '(ii-pc-g2)', '(i-pc-g80)', '(sham-pc)', '(roi-pc)', '(ii-g)', '(ii-g2)']  # brief 02 6.43
+ARMS = ['(0)', '(i)', '(ii)', '(ii-pc)', '(i-pc)', '(ii-inv)', '(ii-lag)']  # (ii-inv)/(ii-lag):
+ARMS += ['(i-rfl)', '(i-pc-rfl)', '(ii-rfl)', '(ii-pc-rfl)']  # loss swap:
+ARMS += ['(i-simple)', '(ii-pc-g)', '(ii-pc-g80)', '(ii-pc-g2)', '(i-pc-g80)', '(sham-pc)', '(roi-pc)', '(ii-g)', '(ii-g2)']
 BACKBONES = ['FactorizePhys (matched)', 'PhysNet', 'RhythmFormer']
 
 
 def main():
-    out = WORK / os.environ.get('OPS2_KEYFRAME_OUT', 'outputs/keyframe')  # 6.42: loss-swap runs write to outputs/lossswap/keyframe
+    out = WORK / os.environ.get('OPS2_KEYFRAME_OUT', 'outputs/keyframe')  # loss-swap runs write to outputs/lossswap/keyframe
     out.mkdir(parents=True, exist_ok=True)
     meta = analyze.runs()
     mm = analyze.load_mmpd(meta)

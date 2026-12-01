@@ -1,10 +1,10 @@
-"""Brief 02 6.97 가: export of analyses already done (no new model, no new data read).
+"""Export of analyses already done (no new model, no new data read).
 
 1. audit_PURE.csv: the 59 PURE recordings of the 1a natural audit (outputs/1a/natural_recordings.csv, face-mask signal);
    slope checks against 1a summary.json; tau - (d - T0/2) summaries.
 2. pc_items_phase.csv: the 120 items of outputs/2/pc_items.csv (PhysNet and FactorizePhys views), phase error of the
    injected component (edited minus A=0 twin) against the natural relation -g*(t - d), d = 2 frames.
-3. m9_dev.csv: byte copy of outputs/guarded_v2/m9.csv (development analysis, guarded predictions, 11-14).
+3. m9_dev.csv: byte copy of outputs/guarded_v2/m9.csv (development analysis, guarded predictions).
 Exploratory, post hoc, training/development data only, outside the pre-registration.
 """
 import csv

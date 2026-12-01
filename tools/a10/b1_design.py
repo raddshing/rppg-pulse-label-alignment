@@ -1,10 +1,10 @@
-"""OPS2 7.19 A: B1 design calculation (UBFC-rPPG training data only; no pixels, no model).
+"""B1 design calculation (UBFC-rPPG training data only; no pixels, no model).
 
-Inputs: the A9 item 1 (E1) chunk lists with their reference HR (frame units, as A9 item 1), tau_rec and frame counts:
+Inputs: the chunk lists with their reference HR (frame units, as), tau_rec and frame counts:
 cache/ubfc709/plan/{PhysNet,RhythmFormer}_originals.csv (555 and 436 chunks; FactorizePhys uses the RhythmFormer list),
 and the E1 pool plans cache/ubfc709/plan/{PhysNet,RhythmFormer}_items.csv (targets of key 20261159).
 
-New key K = 20261160 (unused before 7.19), in the A9 key format:
+New key K = 20261160 (unused before), in the A9 key format:
   target of item k (0-3) of chunk c: numpy.random.default_rng([K, v, c, k]).uniform(lo, hi)
      v = 0 PhysNet list, v = 2 RhythmFormer/FactorizePhys list (shared targets, as A9); c = chunk order in the A9 list.
   U-full-m: numpy.random.default_rng([K, 9, v]).choice(N, n, replace=False), sorted (n = U-low chunk count of the list).
@@ -18,7 +18,7 @@ Per candidate and list:
      items (uniform over the generated items; high = target >= 100, as train/u8_store.U8Tensors); U-full-m arm (0):
      4 originals, high share = share of high-HR chunks; with U-full-m subject counts.
 Reference row: the same on the E1 pool (whole list, U(70, 140), key 20261159; targets from the E1 plans).
-Selection (fixed by 7.19 before the table): candidates with mean phase error >= 55 deg on both lists; among them the one
+Selection (fixed by before the table): candidates with mean phase error >= 55 deg on both lists; among them the one
 with most U-low chunks; ties: cutoff 100, then U(70, 140). None: no selection.
 Check: the A9 targets are reproduced from the key formula (all items of both E1 plans).
 Writes outputs/719/A/{b1_candidates.csv, b1_phase_bins.csv, b1_batch_share.csv, b1_selection.csv, b1_checks.csv}

@@ -1,5 +1,5 @@
-"""OPS2 7.13 3-4: evaluation of the A9 groups E467 (items 4-6) and E1_<backbone> (item 1), run only after the SHA-256 lists of
-their prediction files are committed (tools/pub713_predsha.py; A9 item 7). Same code as tools/a9_eval/a9_e2e3.py (VIPL-HR
+"""Evaluation of the A9 groups E467 and E1_<backbone>, run only after the SHA-256 lists of
+their prediction files are committed (tools/pub713_predsha.py). Same code as tools/a9_eval/a9_e2e3.py (VIPL-HR
 readouts of eval5/vipl_c.py; step (b) of the test run; tools/analysis_704.py job_arm / job_contrast: M1-M3 of the test run,
 MAE over verified windows, high-HR hit rate; crossed subject x seed bootstrap, B = 10,000, default_rng(20261110), seeds
 20261131-20261133 paired by index). Test sets: MMPD-B (Q*), MCD-rPPG test half (draft rule), VIPL-HR primary set (HAR).

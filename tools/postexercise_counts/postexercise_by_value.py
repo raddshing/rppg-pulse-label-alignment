@@ -1,10 +1,10 @@
-"""OPS2 7.25d 3: counts of the confirmatory windows per metadata value (post hoc descriptive counts that publish the values
-first given in the 7.25c report; stored window lists and dataset metadata only, no inference). The windows and the reading
-of the metadata are those of tools/review7/postexercise_overlap.py (7.25c), imported unchanged: confirmatory windows of the
+"""Counts of the confirmatory windows per metadata value (post hoc descriptive counts that publish the values
+first given in the report; stored window lists and dataset metadata only, no inference). The windows and the reading
+of the metadata are those of tools/postexercise_counts/postexercise_overlap.py, imported unchanged: confirmatory windows of the
 45 confirmatory keys (HAR), MMPD-B the 'motion' variable of each .mat file, MCD-rPPG the session state, VIPL-HR the scene
 folder. Per test set and value: recordings, windows, high-HR windows (reference HR >= 100 bpm), their share of the test set's
 high-HR windows, and the subjects of those high-HR windows.
-Check: recordings, windows and high-HR windows equal the per-value table of 7.25c (outputs/725c/metadata_values.csv); any
+Check: recordings, windows and high-HR windows equal the per-value table of (outputs/725c/metadata_values.csv); any
 difference stops before writing.
 Writes outputs/725d/postexercise_overlap_by_value.csv (refuses to overwrite). Usage (main environment): postexercise_by_value.py
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import postexercise_overlap as PO  # noqa: E402  (7.25c, unchanged)
+import postexercise_overlap as PO  # noqa: E402 (unchanged)
 
 W = PO.W
 OUT = W / 'outputs' / '725d' / 'postexercise_overlap_by_value.csv'

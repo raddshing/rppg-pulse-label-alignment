@@ -1,4 +1,4 @@
-"""7.09b 나-1: frame units of the UBFC-rPPG pipeline (training data only; no video pixels are read).
+"""Frame units of the UBFC-rPPG pipeline (training data only; no video pixels are read).
 
 For each of the 42 recordings: the contact PPG (ground_truth.txt line 1) has one value per video frame (index frame count),
 and its timestamps (line 3) give the real frame rate. Every chunk h0 of the October UBFC chunk list is recomputed with the
@@ -16,8 +16,8 @@ WORK = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORK / 'audit'))
 from a1_common import common_hr  # noqa: E402  (src.st9e.signals.common_hr, fs 30)
 
-import json  # 7.19
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 OCT = Path(CFG['october_project'])
 OUT = WORK / 'outputs' / '709b'
 

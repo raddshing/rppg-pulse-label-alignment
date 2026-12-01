@@ -1,4 +1,4 @@
-"""Brief 02 6.48 다 2 / docs/STAGE5_DEV_DIAGNOSTICS.md rule 3 (descriptive): spectra of the mean absolute frame difference and
+"""The development diagnostics rule 3 (descriptive): spectra of the mean absolute frame difference and
 of the Laplacian energy in the face view of the development videos (CPU, no model).
 
 Face view: the RhythmFormer network view (HC 1.5 box of the first frame, 128 x 128 INTER_AREA), as b1/mcd_infer.py.
@@ -26,8 +26,8 @@ import mcd_infer as M  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-import json  # 7.08
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 MMPD = Path(CFG['mmpd_raw'])  # read-only, MMPD-A recordings only
 
 

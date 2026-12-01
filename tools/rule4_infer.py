@@ -1,4 +1,4 @@
-"""Diagnostic rule 4 (brief 02 6.89 다 2, 6.90 다): inference on the re-encoded and as-distributed UBFC-rPPG / PURE 09-10 videos
+"""Diagnostic rule 4: inference on the re-encoded and as-distributed UBFC-rPPG / PURE 09-10 videos
 through the MCD-rPPG development input path of b1/mcd_infer.py, unchanged (its job(): HC 1.5 face box on frame 0 for the 72 and
 128 views, INTER_AREA, endpoint-linear frame times over the given span, interpolation to 30 Hz, profile transform, full
 non-overlapping chunks; inference client with the allocator-OOM guard of audit/infer_client.py; model RNG reset per recording).
@@ -33,8 +33,8 @@ from concurrent.futures import ProcessPoolExecutor, FIRST_COMPLETED, wait  # noq
 
 import numpy as np  # noqa: E402
 
-import json  # 7.08
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 UBFC = Path(CFG['ubfc2_raw'])
 PURE = Path(CFG['pure_raw'])
 LIST = Path(CFG['october_project']) / 'outputs' / 'st15u_recordings.csv'

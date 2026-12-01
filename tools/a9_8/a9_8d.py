@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8d (7.13 1): VIPL-HR window flow: recordings and windows removed at each exclusion step, and the reference HR
+"""VIPL-HR window flow: recordings and windows removed at each exclusion step, and the reference HR
 and position within the recording (window 1-5) of included and excluded windows.
 
 Sources (stored, unchanged): stage (a) recordings.csv (recording exclusions, windows per recording) and references.csv (window

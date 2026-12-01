@@ -1,12 +1,12 @@
 """Step (c) of the Stage-5 evaluation: the analysis, run once after the stage-1 and stage-2 hashes are committed and step (b)
-(eval5/stage3_check.py) is complete (ACCESS_OPS2_BRIEF_02 6.43 마, 6.45 나 4, 6.46 가 4/6/7, 6.48 마).
+(eval5/stage3_check.py) is complete.
 
 Data: stage-1 populations (references), step-(b) readouts, validity and window support; for the notch rules the stage-2
 prediction files. Estimates and intervals use the code of the development analyses unchanged (b1/boot.py: crossed subject
 x seed bootstrap, 10,000 resamples, draws default_rng(20261110) on the numeric subject order; b1/analyze.py families).
 Window sets:
   confirmatory contrasts: the confirmatory support (step b); exploratory contrasts and sensitivity variants: the support
-  intersected with the windows where every key of both arms of the contrast is valid (6.46 가 4, 6.48 마 2).
+  intersected with the windows where every key of both arms of the contrast is valid.
   MMPD: Q* windows (in_Qstar of the population file); high = reference HR >= 100. MCD-rPPG: draft-rule windows (high =
   agreement and >= 100, low = < 100) and M7 (both states).
 Outputs (--out/<dataset>/<population>/):
@@ -14,12 +14,12 @@ Outputs (--out/<dataset>/<population>/):
                        Spearman (7g: rank-correlation difference), Kendall, Pearson, AUROC), grades on MAE_high and MAE_low:
                        T1 upper < 0; T2 point < 0 and the interval contains 0; T3 point >= 0 and the interval contains 0;
                        T4 lower > 0
-  secondary.csv        named secondary and exploratory contrasts, graded or 'values only' (A4 item 3), equivalence rule of
+  secondary.csv named secondary and exploratory contrasts, graded or 'values only', equivalence rule of
                        (i-simple)-(i-pc) (95% interval of the high-HR MAE difference within +-3.52 bpm on both datasets)
-  MAE_verified         (6.70 나, A4 item 5) in confirmatory.csv, secondary.csv and arms.csv: MAE over all verified windows
+  MAE_verified in confirmatory.csv, secondary.csv and arms.csv: MAE over all verified windows
                        (MMPD: every Q* window, the same windows as MAE_all; MCD-rPPG: the population windows whose three
                        reference estimates agree, high and low), same subjects, seeds and resampling; contrasts values only
-  sensitivity.csv      C1-C4 under each sensitivity (narrow band; FactorizePhys FSAM off; FactorizePhys batch 1; A2
+  sensitivity.csv      C1-C4 under each sensitivity (narrow band; FactorizePhys FSAM off; FactorizePhys batch 1;
                        background exclusion (MMPD); October and main-lobe notch rules (MCD); RhythmFormer blur (MCD, if
                        its keys are present)); grade_changes.csv: grade change and largest absolute change per contrast
   arms.csv             M1-M3 per arm (seeds 20261131-33), ge120.csv (windows >= 120 bpm), m4_bins.csv (per 10-bpm reference
@@ -27,7 +27,7 @@ Outputs (--out/<dataset>/<population>/):
                        line.csv (MCD key-frame line fraction 147.66-154.69 bpm by set), attraction.csv (MMPD background
                        bins 33-35 / 50-52, windows with reference outside those bins, flagged / unflagged recordings),
                        m7.csv (MCD within-person change: MAE, slope, CCC; and the contrasts on it)
-  benchmark.csv        recording-level scores in the benchmark convention (eval5/benchmark.py; 6.46 가 7, 6.54 다): per arm the
+  benchmark.csv recording-level scores in the benchmark convention (eval5/benchmark.py): per arm the
                        seed mean and sample SD of MAE, RMSE, Pearson r and the MAE of recordings with reference HR >= 100;
                        benchmark_per_key.csv, benchmark_recordings.csv (per key and recording); written when stage 1 has
                        contact signals (labels/)
@@ -60,7 +60,7 @@ GRID = 3.515625
 CONF = [('C1', '(ii-pc)', '(0)'), ('C2', '(ii-pc)', '(ii)'), ('C3', '(i-pc)', '(i)'), ('C4', '(ii-pc)', '(i-pc)')]
 SECONDARY = [('(i-pc)', '(0)', 'graded'), ('(i-simple)', '(0)', 'graded'), ('(i)', '(0)', 'values only'), ('(ii)', '(0)', 'values only'),
              ('(ii-pc)', '(i-simple)', 'graded'), ('(i-simple)', '(i-pc)', 'graded'),
-             ('(i)', '(i-simple)', 'graded'), ('(ii)', '(i-simple)', 'values only'),  # brief 02 6.67 가
+             ('(i)', '(i-simple)', 'graded'), ('(ii)', '(i-simple)', 'values only'),
              ('(ii-lag)', '(ii-pc)', 'graded'),
              ('(ii-lag)', '(ii)', 'graded')] + [(a, c, 'graded') for a, c in AN.CLAB if a not in ('(ii-g)', '(ii-g2)')]
 KEEP = ['MAE_high', 'MAE_low', 'MAE_all', 'signed_error_high', 'signed_error_low', 'signed_error_all',
@@ -70,7 +70,7 @@ BG = set(range(33, 36)) | set(range(50, 53))
 
 
 def verified(g):
-    """Brief 02 6.70 나, 6.71 가 (A4 item 5): windows with a verified reference, as the verification of Section 3, whatever the
+    """Windows with a verified reference, as the verification of Section 3, whatever the
     HR. MMPD: the Q* windows (no signal defect, three reference estimates agree), i.e. every window of the population;
     MCD-rPPG: the windows of the population (gap-free primary windows of stage 1) whose three reference estimates agree
     ('agreement'), high and low (the low set of the draft rule also holds windows without agreement). MAE_all is kept."""
@@ -90,7 +90,7 @@ def mark_verified(g):
 
 
 def values_only(bb, a, c):
-    """A4 item 3 (6.48 바): values without grades or sentences."""
+    """Values without grades or sentences."""
     if (a, c) in (('(i)', '(0)'), ('(ii)', '(0)'), ('(i-pc-g80)', '(i-pc)'), ('(roi-pc)', '(0)')):
         return True
     if bb == 'RhythmFormer' and (a, c) in (('(ii-lag)', '(ii-pc)'), ('(ii-lag)', '(ii)')):  # the two RhythmFormer mechanism contrasts
@@ -172,7 +172,7 @@ def contrast_rows(d, pairs, b, label):
                                     windows=nw // 1, subjects=ga.subject_id.nunique(), metric=k, point=pt.get(k, np.nan), ci_lo=lo, ci_hi=hi,
                                     grade='' if vo or k not in ('MAE_high', 'MAE_low') else grade(pt.get(k, np.nan), lo, hi),
                                     values_only=vo))
-                # 6.70 나 (A4 item 5): MAE over all verified windows, values only
+                # MAE over all verified windows, values only
                 ptv, civ = boot.contrast_ci(mark_verified(ga), mark_verified(gc), SEEDS, m_verified, b)
                 lo, hi = civ.get('MAE_verified', (np.nan, np.nan))
                 nv = len(set(map(tuple, ga[verified(ga)][['window_id', 'layer']].to_numpy())))
@@ -215,7 +215,7 @@ def interaction(x, fn, b):
 
 
 def bin_contrasts(pw, b):
-    """6.45 나 3: per reference-HR bin paired differences (MAE, signed error) of the label contrasts and the interaction
+    """Per reference-HR bin paired differences (MAE, signed error) of the label contrasts and the interaction
     [(ii-pc-g2)-(ii-pc-g)] - [(ii-pc-g80)-(ii-pc)], the four arms on the same resample (same subject and seed draws)."""
     out = []
     dd = restrict(pw)
@@ -341,7 +341,7 @@ def arm_rows(d, b, label):
                 lo, hi = ci.get(m, (np.nan, np.nan))
                 out.append(dict(analysis=label, dataset=ds, population=pop, layer=layer, backbone=bb, strategy=st, windows=len(w),
                                 subjects=g.subject_id.nunique(), metric=m, point=pt.get(m, np.nan), ci_lo=lo, ci_hi=hi))
-            # 6.70 나 (A4 item 5): MAE over all verified windows
+            # MAE over all verified windows
             ptv, civ = boot.point_ci(mark_verified(g), SEEDS, m_verified, b)
             lo, hi = civ.get('MAE_verified', (np.nan, np.nan))
             out.append(dict(analysis=label, dataset=ds, population=pop, layer=layer, backbone=bb, strategy=st,
@@ -484,7 +484,7 @@ def main():
         z = z[~z.ref_bin.isin(BG)]
         att = z.assign(in_bg=z.pred_bin.isin(BG)).groupby(['backbone', 'strategy', 'flag', 'seed']).in_bg.agg(['mean', 'size']).reset_index()
         att.to_csv(out / 'attraction.csv', index=False)
-    # constant predictors (6.46 가 7 / 6.48 라: development-part reference mean and median, same code path)
+    # constant predictors (development-part reference mean and median, same code path)
     if args.constants:
         c = json.loads(Path(args.constants).read_text())
         one = r[r.key.eq(r.key.iloc[0])][['window_id', 'subject_id', 'reference_HR', 'set']]

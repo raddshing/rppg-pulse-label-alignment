@@ -1,4 +1,4 @@
-"""Diagnostic rule 1 (docs/STAGE5_DEV_DIAGNOSTICS.md; brief 02 6.89 다 3): RhythmFormer trained with the negative Pearson loss only.
+"""Diagnostic rule 1 (the development diagnostics): RhythmFormer trained with the negative Pearson loss only.
 
 Runs train/train_pc.py (unchanged) with one substitution made before its main()
 starts: src.st12c.rhythm_backend_v2.initialize returns, instead of the author loss RhythmFormer_Loss (0.2 x negative Pearson +

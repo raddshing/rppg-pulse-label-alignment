@@ -1,4 +1,4 @@
-"""Brief 02 A6 item 9 / PI 7.07i item 4: unit tests a and d of the MCC term inside the RhythmFormer loss
+"""Unit tests a and d of the MCC term inside the RhythmFormer loss
 (train/rhythm_mcc.RhythmFormer_Loss_MCC), before any conditional RhythmFormer MCC run. Clip length 160 (RhythmFormer).
 
 The archived frequency and HR terms build tensors on CUDA (TorchLossComputer), so the full loss is tested on CUDA only;

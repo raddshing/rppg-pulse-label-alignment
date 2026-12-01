@@ -1,4 +1,4 @@
-"""OPS2 7.13 2 (A9 item 3): the values from the stored October (0B) predictions (posthoc 7.01 ra2, made without the guards)
+"""The values from the stored October (0B) predictions (posthoc ra2, made without the guards)
 beside the E3 values of the guarded inference.
 
 Why a separate step: the join inside a9_e2e3.py analyze looked up the October tables with the dataset names of the new run

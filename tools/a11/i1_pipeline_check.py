@@ -1,4 +1,4 @@
-"""OPS2 7.22b B.4: pipeline check of I-1 from stored outputs (no new inference): recording-level MAE of PhysNet (0) on
+"""Pipeline check of I-1 from stored outputs (no new inference): recording-level MAE of PhysNet (0) on
 UBFC-rPPG, beside the rPPG-Toolbox PURE -> UBFC-rPPG value (PhysNet, FFT, MAE 0.98 bpm).
 
 Predictions: the stored rule-4 waveforms of the as-distributed UBFC videos (cache/rule4/waveforms/distributed/rule4,
@@ -18,12 +18,12 @@ import numpy as np
 W = Path(__file__).resolve().parents[2]
 V = W / 'vendor' / 'st8_6ebbc9cd'
 sys.path.insert(0, str(V))
-sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # read only (evaluation/post_process.py); 7.23f: machine path, see config/paths.example.json
+sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # read only (evaluation/post_process.py); machine path, see config/paths.example.json
 os.environ.setdefault('ST9_NAMESPACE', 'st9g')
 from evaluation.post_process import calculate_metric_per_video  # noqa: E402
 from src.st9g.preprocess import diff_normalize_label  # noqa: E402
 
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 WAVE = W / 'cache' / 'rule4' / 'waveforms' / 'distributed' / 'rule4'
 OUT = W / 'outputs' / '722' / 'B' / 'i1_pipeline_check.csv'
 

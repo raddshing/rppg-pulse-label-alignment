@@ -1,5 +1,5 @@
 """Stage-5 evaluation, MCD-rPPG reference side: the 1b model-free pass per recording (frame-count class, raw-PPG clock groups,
-label-label alignment and the S5-3M2 10-s windows with reference estimates), the function job() copied unchanged from the OPS2
+label-label alignment and the S5-3M2 10-s windows with reference estimates), the function job copied unchanged from the
 development module b1/mcd_meta.py, which applies src/st5c/mcd_packets.py and mcd_align.py of commit b81f6c9e6 unchanged.
 The caller puts the archived source tree on sys.path and passes rows with absolute file paths (video, meta, ppg, ppg_sync).
 """

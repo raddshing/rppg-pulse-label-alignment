@@ -1,4 +1,4 @@
-"""Brief 02 6.97 나: cross-corpus natural audit (face green vs contact PPG lag), CPU only, no model.
+"""Cross-corpus natural audit (face green vs contact PPG lag), CPU only, no model.
 
 The PURE 1a audit code is used unchanged (audit/a1_natural.py job, audit/a1_common.py lag_curve/summarize, archived
 st9e face_masks / weighted_rgb / green / editor_band / common_hr): per non-overlapping complete 300-frame context from
@@ -31,7 +31,7 @@ WORK = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORK / 'audit'))
 from a1_common import *  # noqa: E402,F401,F403  (vendor st9e helpers, lag_curve, summarize, LAGS, pure_index, tau_table)
 
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 UBFC = Path(CFG['ubfc2_raw'])  # read-only
 MMPD = Path(CFG['mmpd_raw'])  # read-only, A recordings only
 MCD = Path(CFG['mcd_raw'])  # read-only, dev rows only

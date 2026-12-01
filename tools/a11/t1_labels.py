@@ -1,4 +1,4 @@
-"""OPS2 7.22b A.3: labels of the T-1 arms and the pre-training manipulation checks (contact PPG only, no pixels, no model).
+"""Labels of the T-1 arms and the pre-training manipulation checks (contact PPG only, no pixels, no model).
 
 For every item of an item plan written by tools/a11/t1_design.py (cache/a11/plan/item_plan_<corpus>_<pool>_<b>.csv) and its
 (i-pc) row (the manifests of t1_design.MANIFEST), the generator rule of the pool, unchanged except the added shift:

@@ -1,4 +1,4 @@
-"""OPS2 7.07t: figure 4 data for VIPL-HR, primary set (reference: mean of gt_HR, the primary analysis of A7/(c1)), mean
+"""Figure 4 data for VIPL-HR, primary set (reference: mean of gt_HR, the primary analysis (c1)), mean
 signed error per 10-bpm reference bin, arms (0), (ii-pc), (i-simple), three backbones, seeds 20261131-20261133.
 
 Same path as the M4 bins of stage (c1) (eval5/vipl_c.py -> families.fam_m4): windows of the population 'primary' (verified,
@@ -6,7 +6,7 @@ primary set, no 200-ms gap), HAR band, inside the (c1)/(c2) common support and v
 per seed the mean of (predicted - reference) over the bin's windows, then the mean over the three seeds; windows and
 subjects are those of the first seed (fam_m4). Readouts: stage (c2) (every key of (b1) and (b2)). Check: the rows of (0) and
 (ii-pc) equal the stored (c1) m4_bins.csv (HAR, primary) in windows, subjects and signed error.
-Backbone names as in the earlier figure data (PI 7.07u): FactorizePhys (the analysis tables' 'FactorizePhys (matched)'),
+Backbone names as in the earlier figure data: FactorizePhys (the analysis tables' 'FactorizePhys (matched)'),
 PhysNet, RhythmFormer; test_set VIPL-HR.
 Writes outputs/707/fig4_vipl_binned_signed_error.csv with columns test_set, backbone, arm, reference_HR_bin_bpm,
 bin_center_bpm, windows, subjects, mean_signed_error_bpm. Usage (main environment): vipl_fig4.py

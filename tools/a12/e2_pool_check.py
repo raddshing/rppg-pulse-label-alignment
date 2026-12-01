@@ -1,4 +1,4 @@
-"""OPS2 7.26b 3 (A12 E2): checks of the generated (ii-M) and (ii-D) pools against the 7.26a design (contact PPG and manifests
+"""(A12 E2): checks of the generated (ii-M) and (ii-D) pools against the design (contact PPG and manifests
 only; no pixels, no model). The checks of tools/a12/pure2x2_design.py, now on the generated pools:
   - the seven columns (target, context start, context offset, reference HR, tau, rounding key, recording) of every item equal
     to the (ii-lag) first-pool manifest, same 2384 items; model label SHA-256 equal to the (ii-pc) item's (same label);

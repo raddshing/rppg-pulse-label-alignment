@@ -1,5 +1,5 @@
-"""Brief 02 A6 item 9 (conditional runs; PI 7.07i item 4, 11-24): RhythmFormer with the MCC time term, seven arms of A6
-item 2, seeds 20261131-20261133, the pools and settings of the confirmatory RhythmFormer runs.
+"""RhythmFormer with the MCC time term, seven arms
+seeds 20261131-20261133, the pools and settings of the confirmatory RhythmFormer runs.
 
 Wrapper around train/train_704.py (whose bytes stay those used by the P runs): apply() makes two process-local
 substitutions before train_704.main starts, and nothing else:

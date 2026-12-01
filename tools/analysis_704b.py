@@ -1,28 +1,28 @@
-"""OPS2 brief 02 7.04 / A6 items 3, 8(d) and 9 (PI 7.07m item 2): analysis of the P runs (new seeds, second pool) and of the
+"""Analysis of the P runs (new seeds, second pool) and of the
 conditional RhythmFormer MCC runs (R), with tools/analysis_704.py imported unchanged (its bytes are those of the
-delivered 7.04 analysis): the same step-(b) code, loading, window support and pairing, crossed subject x seed bootstrap
+delivered analysis): the same step-(b) code, loading, window support and pairing, crossed subject x seed bootstrap
 (B = 10,000, draws default_rng(20261110)), metrics (M1-M3 of the test run, MAE over verified windows, high-HR hit rate)
-and M7. Values only, no tiers (A6: post hoc).
+and M7. Values only, no tiers (post hoc).
 
 Commands (main environment):
   check PART            step (b) of the test run (eval5/stage3_check.py, unchanged) over the stage-2 folders of the test run,
-                        the 7.04 inference folder and the P/R inference folders that exist (cache/train704/infer_<group>/
+                        the inference folder and the P/R inference folders that exist (cache/train704/infer_<group>/
                         <pass>); then the comparison with the stored step-(b) outputs (support equal, every stored key's
                         readouts equal; otherwise exit 1). Written to cache/train704/analysis_b/<PART>/check/<dataset>/.
-  r PART                R (A6 item 9): settings RhythmFormer (confirmatory arms with the exploratory (i-simple), (ii-lag))
-                        and RhythmFormer-MCC (arms '(x-mcc)'), seeds 20261131-33: arms, the contrasts of A6 item 7, the loss
+  r PART R: settings RhythmFormer (confirmatory arms with the exploratory (i-simple), (ii-lag))
+                        and RhythmFormer-MCC (arms '(x-mcc)'), seeds 20261131-33: arms, the contrasts, the loss
                         interaction RhythmFormer-MCC - RhythmFormer, MCD-rPPG M7; test part: statements 8(b) (C2, C3; the
-                        negative Pearson contrast 'lies below 0' = upper bound < 0, PI 7.07i item 3) and 8(c). The
+                        negative Pearson contrast 'lies below 0' = upper bound < 0) and 8(c). The
                         RhythmFormer contrasts are recomputed only to check the stored stage (c) rows (reported: stored).
-  p                     P (A6 items 3 and 8(d)), test part: per backbone (PhysNet, FactorizePhys, RhythmFormer), arms on
+  p P, test part: per backbone (PhysNet, FactorizePhys, RhythmFormer), arms on
                         the new seeds 20261148-50; C1-C4 on the new seeds and on all six seeds (paired by seed); 8(d): a
                         confirmatory contrast whose test-run high-HR interval excluded 0 is replicated if its new-seed
                         interval excludes 0 in the same direction, reversed if in the opposite one, not replicated
                         otherwise; for the other confirmatory contrasts only the intervals are given.
 Test switches (validation on existing outputs; never for reported values): p --dry-seeds uses the confirmatory seeds as
 the 'new' seeds (C1-C4 must equal the stored rows); r --dry-backbone PhysNet maps RhythmFormer(-MCC) to PhysNet(-MCC)
-(must equal the 7.04 PhysNet-MCC rows).
-Outputs: outputs/704/analysis_b/<PART>/{r,p}/... ; analysis_hashes.txt. No run.json in report bundles (PI 7.07m item 3).
+(must equal the PhysNet-MCC rows).
+Outputs: outputs/704/analysis_b/<PART>/{r,p}/...; analysis_hashes.txt. No run.json in report bundles.
 """
 import os  # noqa: E402
 os.environ.update(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1')

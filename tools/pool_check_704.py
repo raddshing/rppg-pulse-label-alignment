@@ -1,4 +1,4 @@
-"""Brief 02 7.04b 나 (A6 item 4): check a regenerated October FactorizePhys pool against the October manifest.
+"""Check a regenerated October FactorizePhys pool against the October manifest.
 
 Reads the manifest written by train/gen_pool.py (arm ii) or train/gen_i_pc.py (arm i, shift 'original'). Each row
 carries the SHA-256 of the input and label tensors as the training loader reloads them from the stored uint8 files
@@ -15,7 +15,7 @@ from pathlib import Path
 
 WORK = Path(__file__).resolve().parents[1]
 V = WORK / 'vendor' / 'st8_6ebbc9cd'
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 MAIN_OUT = Path(CFG['october_project']) / 'outputs'  # read only
 CONF = {'ii': (WORK / 'cache/pools/FPm_original_all_manifest.csv', V / 'outputs/st30g_FPm_ii_manifest.csv',
                'input_sha_equals_original', 'label_sha_equals_original'),

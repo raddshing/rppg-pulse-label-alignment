@@ -1,7 +1,7 @@
 """Shared setup for the 1a polarity/lag audit (PURE only, CPU only).
 
 Imports the editor modules archived from commit 6ebbc9cd unchanged (vendor/),
-with only src/st9/ops.py and src/mmpd_contract.py replaced by OPS2 stubs.
+with only src/st9/ops.py and src/mmpd_contract.py replaced by stubs.
 """
 import csv
 import json

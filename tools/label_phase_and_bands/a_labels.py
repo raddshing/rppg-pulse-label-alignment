@@ -1,5 +1,5 @@
-"""OPS2 7.24 A2 and A3 (sixth internal review; training-item records only: no pixels, no model, no new labels).
-Definitions in docs/REVIEW6_ANALYSES.txt (written before these values were computed). tools/a11/t1_design.py is imported
+"""Label phases of the training items (training-item records only: no pixels, no model, no new labels).
+tools/a11/t1_design.py is imported
 unchanged (items, phase_i, stats, circ, wrap_deg, bins, bands, lists).
 
 Item phase phi (deg) of the label against its (i-pc) label at the target frequency:

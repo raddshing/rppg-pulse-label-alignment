@@ -1,4 +1,4 @@
-"""OPS2 A9 items 8a and 8e (7.13 1, second): VIPL-HR primary analysis without the gt_HR 255 windows, and reference agreement.
+"""VIPL-HR primary analysis without the gt_HR 255 windows, and reference agreement.
 
 8a. The primary analysis of eval5/vipl_c.py stage (c1) (confirmatory arms (0), (i), (i-pc), (ii), (ii-pc), seeds
     20261131-20261133, primary variants; primary set, HAR, verified windows without the 200-ms flag, reference = gt_HR mean;

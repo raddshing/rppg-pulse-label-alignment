@@ -1,6 +1,6 @@
-"""OPS2 7.19 A (B1): family-(i) pools of the B1 U-low items with train/gen_ubfc.py job_family_i unchanged.
+"""(B1): family-(i) pools of the B1 U-low items with train/gen_ubfc.py job_family_i unchanged.
 
-The only differences from the A9 item 1 (E1) family-(i) build are the plan (cache/b1_719/plan/<backbone>_items.csv, written
+The only differences from the family-(i) build are the plan (cache/b1_719/plan/<backbone>_items.csv, written
 by tools/b1_719/b1_plan.py: the U-low items and their targets) and the key of the rounding generator, 20261160 instead of
 20261159 (gen_ubfc.KEY, set in every worker before its first item; generator default_rng([20261160, j, h])). Arms (i),
 (i-pc) with d = 1 and (i-simple) share one generated clip per item, as in E1.
@@ -14,7 +14,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'train'))  # 7.21: published in tools/a10/; gen_ubfc.py is in train/
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'train'))  # published in tools/a10/; gen_ubfc.py is in train/
 import gen_ubfc as G  # noqa: E402
 
 PLAN = G.WORK / 'cache' / 'b1_719' / 'plan'

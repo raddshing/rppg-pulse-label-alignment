@@ -1,12 +1,12 @@
-"""A8 (entry of 2026-11-23 written after stage (a), commit efa380c): sensitivity analysis on VIPL-HR, computed after stage
-(c2) by separate code. The A7 stage code is imported unchanged (eval5/vipl.py, eval5/vipl_c.py, eval5/stage3_analyze.py,
+"""A8 (written after stage (a), commit efa380c): sensitivity analysis on VIPL-HR, computed after stage
+(c2) by separate code. The VIPL-HR stage code is imported unchanged (eval5/vipl.py, eval5/vipl_c.py, eval5/stage3_analyze.py,
 eval5/stage3_check.py); nothing of it is modified.
 
-Reference: the BVP read at 60 Hz, as in the first comparison of A7 item 6: eval5/vipl.windows_for with fs = 60 (BVP placed
+Reference: the BVP read at 60 Hz, as in the first comparison of: eval5/vipl.windows_for with fs = 60 (BVP placed
 on the 30-Hz axis from the first frame, the readout used for the test sets, the verification of MMPD: no signal defect and
 the three model-independent estimates agree). Verified windows with a reference >= 100 bpm are high-HR, < 100 bpm low-HR.
 Windows: the stage (a) windows of the primary set (source1, source3), less those that do not lie within the BVP record at
-60 Hz (not returned by windows_for at 60 Hz) and those excluded by the 200-ms rule of A7 item 4 (gap200).
+60 Hz (not returned by windows_for at 60 Hz) and those excluded by the 200-ms rule.
 Checkpoints and predictions: the 45 confirmatory (primary) keys of stage (b1); their readouts are those of stage (c1)
 (readouts.csv.gz: the same per-window readout), the window support that of (c1) (windows valid for every primary key).
 Measures and contrasts of the primary analysis of (c1), with intervals and without tiers: C1-C4 (stage3_analyze.contrast_rows),
@@ -82,7 +82,7 @@ def cmd_refs(limit, workers):
     sa_recs = pd.read_csv(SA / 'recordings.csv', dtype={'subject_id': str})
     sa_win = pd.read_csv(SA / 'references.csv', dtype={'subject_id': str})
     prim = sa_win[sa_win.set.eq('primary')]
-    # every recording that stage (a) passed to windows_for (vipl.a_job returned data): the 60-Hz comparison of A7 item 6
+    # every recording that stage (a) passed to windows_for (vipl.a_job returned data): the 60-Hz comparison of
     # (bvp_rate.json, first row) is reproduced from them as a check of this path; A8 uses the primary-set windows only
     first = ('video not decodable', 'no time.txt', 'time.txt not one line per frame', 'frame times not strictly increasing', 'no BVP record')
     use = set(sa_recs[~sa_recs.exclusion.fillna('').isin(first)].recording_id)

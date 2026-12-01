@@ -1,7 +1,7 @@
-"""7.07a: RhythmFormer trainer check (additional check outside A6 item 4), epoch-1 tensors.
+"""RhythmFormer trainer check (additional check), epoch-1 tensors.
 
 The first one-epoch runs (run_707_rf_check2.sh, cache/train704/rfcheck_<arm>) trained 149 steps but kept no state:
-train/train_pc.py (A4 code, unchanged) saves a checkpoint only for a complete run. This script runs the same one epoch
+train/train_pc.py (unchanged) saves a checkpoint only for a complete run. This script runs the same one epoch
 again (same command as train/train_704.py RhythmFormer 20261131 ORIGINAL OUT 149) and, inside this process only, keeps
 the model, optimizer and scheduler that src.st12c.rhythm_backend_v2.initialize returns to train_pc.main; after the
 149 steps it saves their states to OUT/epoch_1_check.pth. Nothing else in the run changes.
@@ -9,7 +9,7 @@ the model, optimizer and scheduler that src.st12c.rhythm_backend_v2.initialize r
   run ARM OUT        ARM 0 | i | ii (environment as for train_704: OPS2_704_ARM=0 or OPS2_ARM=i|ii); OUT absolute
   compare            compares OUT=cache/train704/rfepoch1_<arm> with the October epoch-1 checkpoints (model tensors:
                      largest absolute difference; optimizer and scheduler states: equal or not) and writes
-                     outputs/707/rf_trainer_check_epoch1.csv. Epoch-1 loss: the OPS2 mean over the 149 steps; the
+                     outputs/707/rf_trainer_check_epoch1.csv. Epoch-1 loss: the mean over the 149 steps; the
                      October records keep the final loss only (no per-step or per-epoch loss), so no loss difference.
 """
 import csv

@@ -1,7 +1,7 @@
-"""OPS2 7.13 2: evaluation of E2 and E3 (A9 items 2, 3 and 7), run only after the SHA-256 lists of their prediction files are
-committed (A9 item 7; tools/pub709e_predsha.py). Values with 95% intervals, no tiers, no statements (A9 header).
+"""Evaluation of E2 and E3, run only after the SHA-256 lists of their prediction files are
+committed (tools/pub709e_predsha.py). Values with 95% intervals, no tiers, no statements (A9 header).
 
-Code reused unchanged: eval5/vipl_c.py (readout_job, populations: VIPL-HR primary analysis of the first entry of 2026-11-23),
+Code reused unchanged: eval5/vipl_c.py (readout_job, populations: VIPL-HR primary analysis of the first),
 eval5/stage3_check.py (step (b) of the test run), eval5/stage3_analyze.py (load, restrict, pair_windows), tools/analysis_704.py
 (job_arm, job_contrast, job_interaction: M1-M3 of the test run, MAE over verified windows, high-HR hit rate; crossed subject x
 seed bootstrap of b1/boot.py, B = 10,000, default_rng(20261110), seeds paired by index), tools/analysis_704b.py (execute, sel,
@@ -13,9 +13,9 @@ Commands (main environment):
                 (load failure, valid on less than half of the windows). --folder/--out: dry test on stored folders only.
   test_check    step (b) of the test run over the test-run folders (confirmatory, exploratory) and the E3 passes
                 (cache/infer709/E3/MMPD_B, MCD_test); the stored readouts and support must be reproduced.
-  analyze       E2 on VIPL-HR (primary set, HAR): P (A6 item 3) per backbone, arms on the new seeds 20261148-50, C1-C4 on
-                the new seeds and on all six seeds; R (A6 item 9), RhythmFormer-MCC (seeds 20261131-33): arms, the
-                contrasts of A6 item 7 and the loss interaction RhythmFormer-MCC - RhythmFormer. E3: (0B) on MMPD-B (Q*),
+  analyze E2 on VIPL-HR (primary set, HAR): P per backbone, arms on the new seeds 20261148-50, C1-C4 on
+                the new seeds and on all six seeds; R, RhythmFormer-MCC (seeds 20261131-33): arms, the
+                contrasts of and the loss interaction RhythmFormer-MCC - RhythmFormer. E3: (0B) on MMPD-B (Q*),
                 the MCD-rPPG test half (draft rule) and VIPL-HR (primary): arm values, (ii-pc)-(0B), (i-simple)-(0B),
                 (0)-(0B); beside them the values from the stored October predictions (outputs/posthoc701/ra2, made without
                 the guards; (0)-(0B) is the negated (0B)-(0)).
@@ -110,7 +110,7 @@ def cmd_test_check(workers):
 
 
 def ra2_beside():
-    """October stored-prediction values of (0B) (posthoc 7.01 ra2) in the E3 contrast orientation."""
+    """October stored-prediction values of (0B) (posthoc ra2) in the E3 contrast orientation."""
     p = W / 'outputs' / 'posthoc701' / 'ra2'
     arms = pd.read_csv(p / 'ra2_arms.csv')
     con = pd.read_csv(p / 'ra2_contrasts.csv')
@@ -133,7 +133,7 @@ def cmd_analyze(workers, b, dry=False):
     vf = C.SA.restrict(pd.concat([old, new], ignore_index=True).pipe(C.primary))
     vf = vf.drop_duplicates(['key', 'window_id', 'layer'])
     jobs = []
-    # E2 P (A6 item 3) on VIPL-HR
+    # E2 P on VIPL-HR
     for bb in BACK:
         for base in P_ARMS:
             g = AB.sel(vf, bb, base, NEW)
@@ -144,7 +144,7 @@ def cmd_analyze(workers, b, dry=False):
                 ga, gc = AB.sel(vf, bb, a, seeds), AB.sel(vf, bb, c, seeds)
                 if ga is not None and gc is not None:
                     jobs.append(('contrast', seeds, (dict(experiment='E2 P', dataset='VIPL-HR', backbone=bb, name=name, contrast=f'{a}-{c}', seeds=lab), ga, gc, b)))
-    # E2 R (A6 item 9) on VIPL-HR
+    # E2 R on VIPL-HR
     for base in A.BASES:
         g = AB.sel(vf, RF, A.arm_name(base, '-mcc'), CONF)
         if g is not None:

@@ -1,6 +1,6 @@
-"""OPS2 A9 item 8h (7.13 1): harmonic content of the edited pulse in the first PURE pool of (ii-pc). No face pixels are used.
+"""Harmonic content of the edited pulse in the first PURE pool of (ii-pc). No face pixels are used.
 
-Items: every item of the first PURE (ii-pc) pool of each backbone (OPS2 manifests cache/pools/<backbone>_polarity_explicit_all_
+Items: every item of the first PURE (ii-pc) pool of each backbone (manifests cache/pools/<backbone>_polarity_explicit_all_
 manifest.csv; PhysNet 2,972, RhythmFormer and matched FactorizePhys 2,384 items). For each item, the archived editor function
 ppg_vectors (src/st9e/inherited.py, unchanged; as train/gen_pool.py via audit/editor_pc.injection_wave) gives, from the contact
 PPG of the recording (src.st9e contact, PURE), the context start, the reference HR h0 of the chunk, the target h* and the

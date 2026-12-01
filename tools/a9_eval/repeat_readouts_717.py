@@ -1,6 +1,6 @@
-"""OPS2 7.17 4: HR readouts of the E1_PhysNet MCD-test repeat passes, run only after the prediction SHA commit and the
-evaluation (A9 item 7). Key PhysNet__ii-pc-ubfc__s20261131__std; three prediction folders: the main pass (used by the
-evaluation), the first repeat (moved aside; one file differed), the repeat inferred again (7.17 1). The readout is that of
+"""HR readouts of the E1_PhysNet MCD-test repeat passes, run only after the prediction SHA commit and the
+evaluation. Key PhysNet__ii-pc-ubfc__s20261131__std; three prediction folders: the main pass (used by the
+evaluation), the first repeat (moved aside; one file differed), the repeat inferred again. The readout is that of
 step (b): eval5/stage3_check.py mcd_job (float32 as stored, uniform 30 Hz frame grid, complete windows, 512-point
 periodogram peak, HAR and L0 bands), on every population window of the test-run stage 1, layer of the reference row.
 Checks: the main-pass readouts recomputed here equal the evaluation's step-(b) readouts of this key. Writes the aggregate

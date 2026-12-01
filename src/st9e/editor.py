@@ -174,7 +174,7 @@ def measured_rows(base,before,after,original,goal_ref,condition):
     return result
 
 
-INJECTION_SIGN = -1        # brief 02 2.1 (ii-pc): s = -1 for every item
+INJECTION_SIGN = -1        # (ii-pc): s = -1 for every item
 INJECTION_DELAY_FRAMES = 2  # d = +2 frames: median |corr|-max lag of the 49 negative-sign PURE recordings
 
 

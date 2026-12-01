@@ -1,4 +1,4 @@
-"""Stage-5 evaluation: metric families of the development analyses, copied unchanged from the OPS2 development analysis
+"""Stage-5 evaluation: metric families of the development analyses, copied unchanged from the development analysis
 module (b1/analyze.py: constants, models, seedsets, rowify, fam_m4, m7_table, fam_m7, fam_m9, boot_wrap, circular_ci), so that
 the evaluation script does not depend on the development workspace. Estimation uses evaluation/boot.py (same as b1/boot.py).
 """
@@ -17,14 +17,14 @@ M8 = [('(ii)', '(0)'), ('(i)', '(0)'), ('(ii)', '(i)'), ('(iii)', '(i)'), ('(iv)
       ('(ii)', '(iv)'), ('(ii)', '(vii)'), ('(iv-d)', '(ii)'), ('(iv-d)', '(0)'), ('(ii-f)', '(ii)'),
       ('(ii-g)', '(ii)'), ('(ii-g2)', '(ii-g)'), ('(iv-d)', '(ii-g2)'), ('(0B)', '(0)'), ('(0B)', '(ii)')]
 C25 = [('(ii-pc)', '(ii)'), ('(ii-pc)', '(i)'), ('(ii-pc)', '(0)')]
-CINV = [('(ii-inv)', '(ii-pc)'), ('(ii-inv)', '(ii)'), ('(ii-inv)', '(0)')]  # brief 02 6.18
-CLAG = [('(ii-lag)', '(ii-pc)'), ('(ii-lag)', '(ii)'), ('(ii-lag)', '(0)'), ('(ii-inv)', '(ii-lag)')]  # brief 02 6.19
-CIPC = [('(i-pc)', '(i)'), ('(i-pc)', '(0)'), ('(ii-pc)', '(i-pc)')]  # brief 02 6.12
-CSIMPLE = [('(i-simple)', '(i-pc)'), ('(i-simple)', '(i)'), ('(ii-pc)', '(i-simple)'), ('(i-simple)', '(0)')]  # brief 02 6.43 다
+CINV = [('(ii-inv)', '(ii-pc)'), ('(ii-inv)', '(ii)'), ('(ii-inv)', '(0)')]
+CLAG = [('(ii-lag)', '(ii-pc)'), ('(ii-lag)', '(ii)'), ('(ii-lag)', '(0)'), ('(ii-inv)', '(ii-lag)')]
+CIPC = [('(i-pc)', '(i)'), ('(i-pc)', '(0)'), ('(ii-pc)', '(i-pc)')]
+CSIMPLE = [('(i-simple)', '(i-pc)'), ('(i-simple)', '(i)'), ('(ii-pc)', '(i-simple)'), ('(i-simple)', '(0)')]
 CLAB = [('(ii-pc-g80)', '(ii-pc)'), ('(ii-pc-g2)', '(ii-pc-g)'), ('(ii-pc-g)', '(ii-pc)'), ('(i-pc-g80)', '(i-pc)'),
         ('(sham-pc)', '(0)'), ('(ii-pc)', '(sham-pc)'), ('(roi-pc)', '(ii-pc)'), ('(roi-pc)', '(0)'),
-        ('(ii-g)', '(ii)'), ('(ii-g2)', '(ii-g)')]  # brief 02 6.43 라 (last two: October reference arms)
-# brief 02 6.37/6.42 loss swap (PhysNet with the RhythmFormer author loss): contrasts inside the loss-swap arms, the same
+        ('(ii-g)', '(ii)'), ('(ii-g2)', '(ii-g)')]  # (last two: October reference arms)
+# loss swap (PhysNet with the RhythmFormer author loss): contrasts inside the loss-swap arms, the same
 # contrasts under the standard loss, and the loss effect on each arm (same arm, same seed)
 CRFL = [('(ii-pc-rfl)', '(ii-rfl)'), ('(i-pc-rfl)', '(i-rfl)'), ('(ii-pc-rfl)', '(i-pc-rfl)'), ('(ii-pc-rfl)', '(0)')]
 CSTD = [('(ii-pc)', '(ii)'), ('(i-pc)', '(i)'), ('(ii-pc)', '(i-pc)'), ('(ii-pc)', '(0)')]

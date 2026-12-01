@@ -1,8 +1,8 @@
-"""OPS2 7.19 A: pool manifests (plans) of B1 for the candidate selected by tools/b1_719/b1_design.py, and the chunk lists.
+"""Pool manifests (plans) of B1 for the candidate selected by tools/b1_719/b1_design.py, and the chunk lists.
 
 Selected candidate: outputs/719/A/b1_selection.csv (selected = True); refuses to run if none is selected.
 Plans (A9 format, train/gen_ubfc.py columns): cache/b1_719/plan/{PhysNet,RhythmFormer,FPm}_items.csv, one row per item
-(4 per U-low chunk), copied from the A9 item 1 plan row of the same chunk and k, with these columns replaced:
+(4 per U-low chunk), copied from the plan row of the same chunk and k, with these columns replaced:
   target_HR   = numpy.random.default_rng([20261160, v, c, k]).uniform(lo, hi); v = 0 PhysNet, 2 RhythmFormer and FPm
                 (shared targets); c = chunk order in the A9 list; target_key '[20261160,v,c,k]'
   rounding_h  = int(first 8 hex digits of SHA-256('OPS2-719|UBFC|<model>|<chunk_id>|<k>'), 16); rounding_key

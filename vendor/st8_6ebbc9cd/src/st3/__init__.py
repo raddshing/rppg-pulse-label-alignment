@@ -1,1 +1,1 @@
-"""Only the work authorized by ST3-PI-INSTR-01."""
+"""Only the work authorized."""

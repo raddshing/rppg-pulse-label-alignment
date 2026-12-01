@@ -1,4 +1,4 @@
-"""OPS2 7.22 A / 7.22b A (T-1 design calculation; training data only, no pixels, no model).
+"""(T-1 design calculation; training data only, no pixels, no model).
 
 Phase of an item's (i) label against its (i-pc) label at the target frequency (A10 formula, signed):
     phi = wrap(2 pi (tau - d)(h* - h0) / 1800)      [= wrap(2 pi (tau - d)(r - 1) / T0), T0 = 1800 / h0, r = h* / h0]
@@ -7,7 +7,7 @@ Pools: PURE first pool (cache/pools_i/<bb>_i_d_all_manifest.csv, seeds 20261131-
 (cache/pools_p2/<bb>_p2_i-pc_manifest.csv, seeds 20261148-50), B1 U-low (cache/b1_719/pools/<bb>_i-pc_all_manifest.csv).
 Lists: PhysNet; RhythmFormer/FactorizePhys (the two backbones share items and targets; checked).
 
-Arms (7.22b A.1):
+Arms:
   (i-R)  each U-low recording j (31, sorted by subject number) gets PURE training recording
          P[numpy.random.default_rng([20261162, a]).choice(47, 31, replace=False)[j]] (P = the 47 first-pool recordings
          sorted by recording ID; a = 0, the next value a + 1 if the distribution check fails, at most 3 changes);
@@ -19,7 +19,7 @@ Arms (7.22b A.1):
          PURE: per pool (first, second) and list, the same from that pool's (i) phases; shift = 2 (r - 1) + mu_b T0 / (2 pi).
          Merge rule (R_b < 0.3): the group with the smallest R below 0.3 is merged with its neighbouring group of larger R
          (equal: the lower one), recomputed, repeated until every group has R >= 0.3.
-Distribution check (7.22b A.3): targets 100-120 and 120-140 bpm, both lists: |mean |phi|(i-R) - mean |phi|(PURE (i), first
+Distribution check: targets 100-120 and 120-140 bpm, both lists: |mean |phi|(i-R) - mean |phi|(PURE (i), first
 pool, same list)| <= 5 deg and |R(i-R) - R(PURE (i))| <= 0.05.
 Writes outputs/722/A/{t1_phase_bins.csv, t1_assignment_attempts.csv, t1_assignment_summary.csv, t1_iM_groups.csv,
 t1_checks_design.csv} and server-only cache/a11/plan/{iR_assignment.csv, item_plan_<corpus>_<pool>_<backbone>.csv}

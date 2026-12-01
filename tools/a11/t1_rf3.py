@@ -1,12 +1,12 @@
-"""OPS2 7.23f item 1: RhythmFormer PURE-side contrasts with three seeds (20261131-33), the registered reading of A11 item 7
+"""RhythmFormer PURE-side contrasts with three seeds (20261131-33), the registered reading of
 ("six seeds, three for RhythmFormer on PURE"). tools/a11/t1_eval.py is imported unchanged; only the seed rule of RhythmFormer
 is set to three seeds for every PURE-side contrast (seeds_for), and the outputs go to a new folder.
 
 Recomputed (stored predictions only, same code and bootstrap settings, B = 10,000, default_rng(20261110)):
-  (i)-(i-pc) PURE, RhythmFormer                                    -> contrasts.csv, descriptions.csv (item 8a/8b)
+  (i)-(i-pc) PURE, RhythmFormer -> contrasts.csv, descriptions.csv (/8b)
   [(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE, RhythmFormer (UBFC seeds 20261131-33 paired by number)
-                                                                   -> interactions.csv, sentences.csv (item 8g)
-  output phase of (i)-(i-pc) PURE, RhythmFormer (items 7e, 8h)     -> phase/output_phase.csv
+                                                                   -> interactions.csv, sentences.csv
+  output phase of (i)-(i-pc) PURE, RhythmFormer -> phase/output_phase.csv
 Path check (same wrapper, computations already made with three seeds in the 4th report, compared with the stored files):
   (i)-(i-M) PURE, [(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE, output phase of (i-M)-(i-pc) PURE  -> check.csv
 Commands (main environment): analyze | phase | check

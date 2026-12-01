@@ -1,4 +1,4 @@
-"""Editor with an injection-mode argument (brief 02, section 2.1).
+"""Editor with an injection-mode argument.
 
 `edited` below is the archived st9e/editor.py `edited` (commit 6ebbc9cd) with one
 added keyword argument `inject`: the waveform that is injected. The amplitude A is
@@ -8,8 +8,8 @@ With inject=None (default) the function is the original editor.
 `ii_context` mirrors the archived pool path (st9g/pool_worker.py, arm ii-h) and adds
 `injection` ('original', 'polarity_explicit' or 'polarity_inverted'). For 'polarity_explicit'
 (ii-pc) the injected term is s * g*(t - d) with s = -1 and d = D_FRAMES for every item; for
-'polarity_inverted' (ii-inv, brief 02 6.18) it is s * g*(t - d) with s = +1 and the same d. For 'lag_shift'
-(ii-lag, brief 02 6.19) it is -g*(t - tau_rec - T*/2) with T* = 1800/h* frames (the item's target period); the
+'polarity_inverted' (ii-inv) it is s * g*(t - d) with s = +1 and the same d. For 'lag_shift'
+(ii-lag) it is -g*(t - tau_rec - T*/2) with T* = 1800/h* frames (the item's target period); the
 fractional delay is linear interpolation of the same target waveform g* (archived ppg_vectors context, 330 samples).
 """
 import sys
@@ -36,7 +36,7 @@ def edited(clip, notched, face, roi, g0, goal, direction, original, combination,
         R = pulse
         A = R / (v[1] * np.sqrt(np.mean(goal**2)) * w)
     check('Finite nonnegative editor amplitude', np.isfinite(A) and A >= 0)
-    wave = goal if inject is None else np.asarray(inject, dtype=np.float64)  # OPS2: injection-mode argument
+    wave = goal if inject is None else np.asarray(inject, dtype=np.float64)  # injection-mode argument
     value = np.empty(clip.shape, np.float32)
     n_clipped_values = n_clipped_pixels = 0
     for i in range(300):

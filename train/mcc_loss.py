@@ -1,4 +1,4 @@
-"""Maximum cross-correlation (MCC) loss of Gideon and Stent (ICCV 2021), for brief 02 7.04 (A6 item 2).
+"""Maximum cross-correlation (MCC) loss of Gideon and Stent (ICCV 2021),.
 
 Source: Toyota Research Institute, RemotePPG, commit 38cfde203b38867caea37cb9bfb8314180803cb9,
 iccv/src/losses/NegativeMaxCrossCov.py (SHA-256 d8467d878f54ff014147932730562a0a5c14cb3cd8e2c0b2a6b8c42a08806dc7) and

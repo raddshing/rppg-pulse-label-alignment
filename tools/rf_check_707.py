@@ -1,4 +1,4 @@
-"""7.07 (RhythmFormer P): trainer check of the OPS2 code for RhythmFormer arms (0), (i), (ii), seed 20261131, one epoch.
+"""(RhythmFormer P): trainer check of the code for RhythmFormer arms (0), (i), (ii), seed 20261131, one epoch.
 The runs of run_707_rf_check.sh (train/train_704.py, MAX_STEPS = steps per epoch) are compared with the October epoch-1
 checkpoints of the confirmatory runs (model, optimizer and scheduler tensors; tools/trainer_check_704.tensor_diff).
 Writes outputs/707/rf_trainer_check.csv."""

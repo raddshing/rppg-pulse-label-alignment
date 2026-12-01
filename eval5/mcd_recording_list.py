@@ -1,4 +1,4 @@
-"""Step (a) (ACCESS_OPS2_BRIEF_02 6.69 가 2): the MCD-rPPG recording list of one half, made from the half's subject list of the
+"""Step (a): the MCD-rPPG recording list of one half, made from the half's subject list of the
 pre-registration manifest with the code used for the development half.
   1. Candidates: the rows of db.csv of the listed subjects (rows of other subjects are dropped before use), front view,
      FullHDwebcam camera, one recording per subject and state (recording_id = <subject>_<state>), as

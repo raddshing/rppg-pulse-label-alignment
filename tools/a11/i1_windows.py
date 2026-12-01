@@ -1,11 +1,11 @@
-"""OPS2 7.22b B (I-1): UBFC-rPPG evaluation windows (contact PPG and frame times only; no pixels, no model).
+"""(I-1): UBFC-rPPG evaluation windows (contact PPG and frame times only; no pixels, no model).
 
 Recordings: the 42 of UBFC-rPPG DATASET_2 (all used in calculations; no recording is shown individually). Contact PPG: ground_truth.txt line 1 (one value per frame); frame times: line 3 (s).
 Main (real-time bpm), the VIPL-HR stage (a) rule of eval5/vipl.py applied to UBFC: frame times relative to the first frame
 must be strictly increasing (eval5/vipl.frame_times); grid = src.st11x.pathways.uniform_frame_grid(t) (30 Hz); the
 reference on the grid = np.interp(grid, t, PPG) (PPG sampled at the frame times); windows of 10 s starting at 0, 10, 20, ...
 s (complete_windows: 300 grid samples), consecutive from the first; gap200: a window that contains an interval > 200 ms
-between consecutive frames is excluded (A7 item 4); readout and checks of eval5/vipl.windows_for: common_hr (HAR, L0),
+between consecutive frames is excluded; readout and checks of eval5/vipl.windows_for: common_hr (HAR, L0),
 the three model-independent estimators (FFT, ACF, IBI; classify), the defect map of src/st3/c4.py, verified = no defect and
 agreement (mmpd_b_membership Qstar_HAR). High-HR window: verified and h_FFT_HAR >= 100 bpm.
 Variants of the main rule (the frame-time question of the report):
@@ -27,7 +27,7 @@ import numpy as np
 W = Path(__file__).resolve().parents[2]
 VENDOR = str(W / 'vendor' / 'st8_6ebbc9cd')
 sys.path.insert(0, str(W / 'eval5'))
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 OUT = W / 'outputs' / '722' / 'B'
 SRV = W / 'cache' / 'a11' / 'i1'
 

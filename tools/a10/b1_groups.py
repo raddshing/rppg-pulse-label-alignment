@@ -1,20 +1,20 @@
-"""OPS2 7.20 4: evaluation of the A10 (B1) groups B1_PhysNet, B1_FPm and B1_RhythmFormer, run only after the SHA-256 lists of
-their prediction files are committed (tools/pub720_predsha.py; A10 item 6c). The A9 evaluation code is imported unchanged
+"""Evaluation of the A10 (B1) groups B1_PhysNet, B1_FPm and B1_RhythmFormer, run only after the SHA-256 lists of
+their prediction files are committed (tools/pub720_predsha.py). The A9 evaluation code is imported unchanged
 (tools/a9_eval/a9_groups.py and a9_e2e3.py: VIPL-HR readouts of eval5/vipl_c.py, step (b) of the test run, loading;
 tools/analysis_704.py job_arm / job_contrast: M1-M3 of the test run, MAE over verified windows, high-HR hit rate; crossed
 subject x seed bootstrap of b1/boot.py, B = 10,000, default_rng(20261110), seeds 20261131-20261133 paired by index, also
 between U-low and U-full-m runs). Test sets as for E1: MMPD-B (Q*), MCD-rPPG test half (draft rule), VIPL-HR primary set
-(HAR). This file adds the inference folders of A10 (cache/infer720/) and the contrasts of A10 items 7 and 8:
+(HAR). This file adds the inference folders of A10 (cache/infer720/) and the contrasts of:
 
   arms: (0-b1low), (i-simple-b1low), (i-b1low), (i-pc-b1low) on U-low and (0-b1fullm) on U-full-m: values (job_arm).
   contrasts (job_contrast): C3 = (i-pc)-(i); (i)-(i-simple); (i-simple)-(0); (i-pc)-(0) (all on U-low);
     (0, U-full-m)-(0, U-low).
-  recovery ratio (item 7d): [(i-simple)-(0)] / [(0, U-full-m)-(0, U-low)] of the high-HR MAE, the two differences and their
+  recovery ratio: [(i-simple)-(0)] / [(0, U-full-m)-(0, U-low)] of the high-HR MAE, the two differences and their
     ratio computed within each bootstrap replicate (the same draws as boot.summarize), on the windows valid for every key
     of the three arms (analysis_704.four). Its percentile interval is reported only if the interval of the denominator
     lies below 0; otherwise the two differences are reported without the ratio. Check: numerator and denominator (point
     and interval) equal boot.summarize on the same windows.
-  descriptions (item 8a-d) for the high-HR MAE, with the fixed texts; summary sentences (item 8e) by the command summary
+  descriptions for the high-HR MAE, with the fixed texts; summary sentences by the command summary
     over the three groups.
 
 Commands (main environment): vipl_readouts GROUP | test_check GROUP | analyze GROUP [--dry] | summary
@@ -28,7 +28,7 @@ import time
 import warnings
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'a9_eval'))  # 7.21: published in tools/a10/; a9_e2e3.py and a9_groups.py are in tools/a9_eval/
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'a9_eval'))  # published in tools/a10/; a9_e2e3.py and a9_groups.py are in tools/a9_eval/
 import a9_e2e3 as E  # noqa: E402
 import a9_groups as G9  # noqa: E402
 from a9_e2e3 import A, AB, C, CONF, np, pd, W  # noqa: E402
@@ -77,7 +77,7 @@ def frames(g, dry=False):
 
 
 def describe(key, arm, lo, hi):
-    """A10 item 8 (a-d), fixed texts."""
+    """Fixed texts."""
     below, above = hi < 0, lo > 0
     if key == 'C3':
         return ('correcting the delay rule lowered the high-HR error of resampling' if below else 'raised it' if above
@@ -119,7 +119,7 @@ def pct(v):
 
 
 def ratio_job(base, simple, low, full, b):
-    """A10 item 7d on the high-HR MAE: [(i-simple)-(0)] / [(0, U-full-m)-(0, U-low)] within each replicate."""
+    """On the high-HR MAE: [(i-simple)-(0)] / [(0, U-full-m)-(0, U-low)] within each replicate."""
     boot = A.boot
     parts, nw = A.four([simple, low, full])
     subjects = boot.numeric_subject_order(set().union(*[set(q.subject_id) for q in parts]))

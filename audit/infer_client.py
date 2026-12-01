@@ -39,7 +39,7 @@ class Infer:
         n = int(np.prod(meta['shape'])) * 4
         raw = self.p.stdout.read(n)
         assert len(raw) == n
-        if meta.get('num_ooms'):  # brief 02 6.54 나 2: no output after an allocator OOM is used (cuDNN silently changes plan)
+        if meta.get('num_ooms'):  # no output after an allocator OOM is used (cuDNN silently changes plan)
             msg = f"GPU memory shortage: allocator OOM count {meta['num_ooms']} in the inference server; run stopped, outputs of this request not returned"
             with (LOGS / 'gpu_oom_events.log').open('a') as f:
                 f.write(f"{time.strftime('%Y-%m-%dT%H:%M:%S%z')} pid {os.getpid()} {msg}\n")

@@ -1,4 +1,4 @@
-"""Separate original, actual pool-index and selector streams for instruction03."""
+"""Separate original, actual pool-index and selector streams."""
 import random
 import numpy as np
 

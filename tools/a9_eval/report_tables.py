@@ -1,4 +1,4 @@
-"""OPS2 7.13: markdown tables (Korean report body) from the aggregate outputs of tools/a9_eval (values only; no new numbers).
+"""Markdown tables (Korean report body) from the aggregate outputs of tools/a9_eval (values only; no new numbers).
 Usage: report_tables.py RUN_DIR > draft.md
 Prints, for each file present: arms and contrasts as 'point [ci_lo, ci_hi]' for MAE_high, MAE_low, MAE_all (bpm) and hit_high.
 """

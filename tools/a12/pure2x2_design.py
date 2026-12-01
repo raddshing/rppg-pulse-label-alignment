@@ -1,5 +1,5 @@
-"""OPS2 7.26a 2 (A12 design): PURE editing 2x2 on the FactorizePhys first pool, contact PPG only (no pixels, no model, no pool
-written). Items, contexts, targets, notch, masks and amplitude are those of the (ii-alpha) pools (cache/pools_e7, 7.09b E7), i.e.
+"""(A12 design): PURE editing 2x2 on the FactorizePhys first pool, contact PPG only (no pixels, no model, no pool
+written). Items, contexts, targets, notch, masks and amplitude are those of the (ii-alpha) pools (cache/pools_e7, E7), i.e.
 the first-pool FactorizePhys (ii-pc)/(ii-lag) items (cache/pools/FPm_lag_shift_all_manifest.csv); only the injected term differs.
 
 Injected term -g*(t - delay) read from the item's 330-sample target context (archived ppg_vectors context; linear
@@ -8,7 +8,7 @@ interpolation at fractional positions, as editor_pc.lag_shift_wave / editor_frac
   (ii-lag) delay = tau_k + T*/2                         (tau_k = int tau_rec of the recording, T* = 1800 / h* frames)
   (ii-M)   delay = d + delta_k, delta_k = (mu_b / 2 pi) T*_k
   (ii-D)   delay = d + delta_k, delta_k = (wrap(phi_k - mu_b) / 2 pi) T*_k
-Item phase against (ii-pc) at f* (7.26a 2): phi_k = wrap(2 pi (tau_k + T*/2 - d) / T*) for (ii-lag); mu_b = circular mean of
+Item phase against (ii-pc) at f*: phi_k = wrap(2 pi (tau_k + T*/2 - d) / T*) for (ii-lag); mu_b = circular mean of
 the (ii-lag) phases of the item's 5-bpm target bin (70-140 bpm); (ii-M) has mu_b, (ii-D) wrap(phi_k - mu_b), (ii-pc) 0.
 Checks per item (all 2384):
   - items, targets, contexts, reference HR, tau and rounding keys equal in the (ii-lag), (ii-pc) and three (ii-alpha) manifests;
@@ -20,7 +20,7 @@ Checks per item (all 2384):
   - positions arange(300) + 15 - delay inside the 330-sample context for (ii-M) and (ii-D);
   - achieved phase: angle of the Hann-windowed DFT at f* = h*/1800 of the (ii-pc) wave minus that of the arm's wave, minus the
     design phase (median, share within 10 deg, maximum);
-  - overall mean |phi| of (ii-lag) = 78.27 deg of the 7.15 posthoc table (outputs/715/ubfc_phase_error.csv, PURE FactorizePhys).
+  - overall mean |phi| of (ii-lag) = 78.27 deg of the posthoc table (outputs/715/ubfc_phase_error.csv, PURE FactorizePhys).
 Pool time: wall times of the earlier FactorizePhys first-pool generations (logs; train/gen_pool.py and gen_pool_frac.py).
 Writes outputs/726a/pure2x2_bands.csv, pure2x2_bins5.csv, pure2x2_checks.csv, pure2x2_pool_time_sources.csv and the
 server-only plan cache/a12/plan/item_plan_PURE_first_FPm_2x2.csv (refuse to overwrite).
@@ -112,7 +112,7 @@ def main():
     ph = {'(ii-pc)': np.zeros(len(h)), '(ii-lag)': phL, '(ii-M)': phM, '(ii-D)': phD}
     delay = {'(ii-pc)': np.full(len(h), float(D_)), '(ii-lag)': tau + Ts / 2,
              '(ii-M)': D_ + phM / 360.0 * Ts, '(ii-D)': D_ + phD / 360.0 * Ts}
-    # 7.15 posthoc value
+    # posthoc value
     ref = {r['targets']: r for r in csv.DictReader(open(W / 'outputs' / '715' / 'ubfc_phase_error.csv', newline=''))
            if r['corpus'] == 'PURE' and r['backbone'] == 'FactorizePhys'}
     for n, lo, hi in (('all', 70, 140.0001), ('target 70-100 bpm', 70, 100), ('target 100-140 bpm', 100, 140.0001)):

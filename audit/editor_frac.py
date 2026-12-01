@@ -1,4 +1,4 @@
-"""7.09b E7: partial misalignment, injection modes between (ii-pc) and (ii-lag) (audit/editor_pc.py unchanged).
+"""E7: partial misalignment, injection modes between (ii-pc) and (ii-lag) (audit/editor_pc.py unchanged).
 
 Mode 'lag_frac_<alpha>' injects -g*(t - d - alpha (tau + T*/2 - d)), with d = D_FRAMES (2) and T* = 1800/h* frames:
 alpha = 0 gives the (ii-pc) term -g*(t - d), alpha = 1 the (ii-lag) term -g*(t - tau - T*/2). The fractional delay is read

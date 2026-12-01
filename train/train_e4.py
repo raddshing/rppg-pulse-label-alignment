@@ -1,4 +1,4 @@
-"""7.09b E4: high-HR oversampling baseline (arm (0-os)), a wrapper around train/train_704.py (train_pc.py unchanged).
+"""E4: high-HR oversampling baseline (arm (0-os)), a wrapper around train/train_704.py (train_pc.py unchanged).
 
 Batches as in the augmented arms: 2 originals from the unchanged original stream (default_rng([seed, 0]) permutations)
 plus 2 more ORIGINAL chunks in place of the 2 pool items. Each of these 2 is drawn with the augmentation stream

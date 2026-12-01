@@ -1,4 +1,4 @@
-"""7.26b 3 (A12 E2): pools of the PURE editing 2x2 arms (ii-M) and (ii-D) (FactorizePhys first pool items; train/gen_pool.py
+"""(A12 E2): pools of the PURE editing 2x2 arms (ii-M) and (ii-D) (FactorizePhys first pool items; train/gen_pool.py
 unchanged; train/gen_pool_frac.py copied, only the injection module differs).
 
 Runs gen_pool.job with its injection function replaced, in each worker process, by audit/editor_a12.injection_wave, which adds

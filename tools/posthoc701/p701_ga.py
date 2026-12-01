@@ -1,4 +1,4 @@
-"""Brief 02 7.01 가: level-shift controls, offset and affine recalibration of arm (0) (post hoc; existing outputs only).
+"""Level-shift controls, offset and affine recalibration of arm (0) (post hoc; existing outputs only).
 
 Fit (per backbone and seed, on the guarded development predictions of arm (0), wide band HAR, primary variant):
   windows: the development windows of the paper's development analysis (rehearsal part 2 step (c): MMPD-A automatic Q*

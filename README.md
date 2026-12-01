@@ -21,7 +21,7 @@ bootstrap, and the aggregate results behind every table and figure of the paper.
 | `train/` | Pool generation and label shifts of the later experiments (`gen_pool.py`, `gen_p2.py` second pool, `gen_pool_frac.py`, `gen_ubfc.py`, `gen_ubfc_ii.py`, `gen_pool_a12.py`), training wrappers of rPPG-Toolbox (`train_704.py`, `train_704r.py`, `train_pc.py`, `train_ubfc.py`, `train_e4.py` oversampling), the MCC loss (`mcc_loss.py`, `rhythm_mcc.py`) |
 | `eval5/` | Evaluation: windows, reference HR and its verification (`stage1_reference.py`), predicted waveforms of every checkpoint (`stage2_predict.py`, `server.py`), readout and analysis (`stage3_check.py`, `stage3_analyze.py`), recording-level scores (`benchmark.py`), VIPL-HR (`vipl.py`, `vipl_c.py`, `vipl_a8.py`) |
 | `evaluation/`, `b1/` | Crossed bootstrap over subjects and seeds (10,000 resamples, `default_rng(20261110)`) and the metric functions |
-| `tools/` | Analyses of the stored outputs, audits across corpora, design and checks of each experiment (`a9_eval/`, `a9_8/`, `a10/`, `a11/`, `a12/`, `posthoc70*/`, `review*/`), figure data, `make_tables.py` (tables of the paper from `results/`), `make_checkpoint_index.py`, `splits/mmpd_split.py` |
+| `tools/` | Analyses of the stored outputs, audits across corpora, design and checks of each experiment (`a9_eval/`, `a9_8/`, `a10/`, `a11/`, `a12/`, `posthoc70*/`, `reaggregation/`, `stored_contrasts/`, `label_phase_and_bands/`, `postexercise_counts/`, `exercise_strata/`), figure data, `make_tables.py` (tables of the paper from `results/`), `make_checkpoint_index.py`, `splits/mmpd_split.py` |
 | `results/` | Aggregate results (`results/README.md`) |
 | `settings/` | Pool and training settings of the archived runs |
 | `docs/` | `NAMES.md` (names in the paper and in the code), `PAPER_MAP.md` and `PAPER_MAP_VALUES.csv` (each number of the paper: file and line), `SEEDS.csv` |
@@ -102,11 +102,38 @@ batch, so its batching matters. Seeds and random keys: `docs/SEEDS.csv`.
    (main comparisons), `eval5/vipl_c.py` (VIPL-HR), `tools/analysis_704.py` and `tools/analysis_704b.py p|r` (settings, new
    seeds), `tools/a9_eval/a9_groups.py`, `tools/a10/b1_groups.py`, `tools/a11/t1_eval.py`, `tools/a11/i1_analysis.py`,
    `tools/a12/e_eval.py`; recording-level metrics and all variants `tools/a12/std_metrics.py`, `tools/a12/all_arms.py`;
-   analyses of the stored outputs `tools/posthoc701/` ... `tools/posthoc703/`, `tools/a9_8/`, `tools/review*/`.
+   analyses of the stored outputs `tools/posthoc701/` ... `tools/posthoc703/`, `tools/a9_8/`, `tools/reaggregation/`,
+   `tools/stored_contrasts/`, `tools/label_phase_and_bands/`, `tools/postexercise_counts/`, `tools/exercise_strata/`.
 7. **Tables.** `python tools/make_tables.py` rebuilds Tables I-IV and S1-S6 from `results/` (standard library only).
 
-The tools write to `outputs/` and `cache/` under the repository root (not committed); file and folder names in the
-scripts (environment variables `OPS2_*`, folders named after experiments) are those of the runs that produced the results.
+The tools write to `outputs/` and `cache/` under the repository root (not committed); output folder names in the scripts
+(for example `outputs/704/`, `cache/a12/`) are those of the runs that produced the results.
+
+### Environment variables
+
+The scripts read these variables (names as in the runs that produced the results; unset means the default):
+
+| Variable | Read by | Meaning |
+|---|---|---|
+| `OPS2_ARM` | `train/train_704.py`, `train/train_pc.py` | Augmented stream of a training run: `ii` (editing pool, default) or `i` (time-resampling pool); the pool manifest argument gives the variant |
+| `OPS2_704_ARM` | `train/train_704.py` | `0`: no augmentation (four original chunks per step, no pool) |
+| `OPS2_704_LOSS` | `train/train_704.py` | `mcc`: MCC loss (0.6-3.3 Hz) in place of the negative Pearson term; unset or `pearson`: unchanged |
+| `OPS2_LABEL_REPR` | `train/train_704.py`, `train/u8_store.py` | `std_cumsum`: PhysNet-Std (standardized instead of differenced labels) |
+| `OPS2_LOSS` | `train/train_pc.py` | `rf_author`: PhysNet trained with the RhythmFormer authors' loss (development loss swap) |
+| `OPS2_LR_FACTOR` | `train/train_pc.py` | Factor applied to the learning rate (replicate runs of the development diagnostics) |
+| `OPS2_PARTIAL_POOL` | `train/train_pc.py` | `1`: only the pool items that the sampler draws exist (equivalence check) |
+| `OPS2_DATA_WORKERS` | `train/train_pc.py`, `train/train_704.py` | Data-loader workers (default 4) |
+| `OPS2_THREADS` | training and inference | `one` (default): one BLAS/OpenMP thread; `default`: library default |
+| `OPS2_WORKERS` | pool generation, audits | Worker processes |
+| `OPS2_POOL_COMPRESS` | `train/u8_store.py` | Storage of the uint8 pool items: `0` (none), `1`, `delta-zlib` |
+| `OPS2_UBFC_NOTCH` | `audit/a2_validity_ubfc.py` | Notch of the UBFC-rPPG editor check: `source` (f0, 2f0) or `target` (also f*, 2f*) |
+| `OPS2_GPU` | `audit/infer_client.py` | GPU of the inference server |
+| `OPS2_CUDNN_DETERMINISTIC` | `audit/infer_server.py` | `1` (default): deterministic cuDNN; `0` only for the batch check |
+| `OPS2_DIAG_MD_INFERENCE` | `audit/infer_server.py` | FactorizePhys FSAM at inference on (`1`) or off (`0`); diagnostic only |
+| `OPS2_OUT1B` | `b1/analyze.py` | Folder of the development readouts |
+| `OPS2_MCD_CACHE`, `OPS2_RULE4_COND` | `tools/rule4_infer.py` | Output folder and condition of the re-encoding diagnostic (rule 4) |
+| `OPS2_KEYFRAME_OUT`, `OPS2_BLUR_*`, `OPS2_LAB_ITEMS`, `OPS2_IPC_VALIDATE` | development diagnostics | Output folders, input lists and test subsets of these diagnostics |
+| `OPS2_ALERT` | `tools/p2_label_check.py` | File to which a failed label check is appended |
 
 ## Names and numbers
 

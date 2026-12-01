@@ -1,6 +1,6 @@
-"""Second pool of A6 item 3 (7.04, 7.07 다): the code of the first pool with its random keys replaced.
+"""Second pool: the code of the first pool with its random keys replaced.
 
-Keys (A6 item 3): target HRs default_rng([20261158, v, c, k]).uniform(70, 140) in place of [20261127, v, c, k]
+Keys: target HRs default_rng([20261158, v, c, k]).uniform(70, 140) in place of [20261127, v, c, k]
 (v = 0 PhysNet, 2 FactorizePhys and RhythmFormer; c = chunk order, k = augmentation index; check: the old key reproduces
 every first-pool target); per-item rounding generators [20261158, 1, h] in place of [20261137, h] (PhysNet, RhythmFormer)
 and [20261158, 2, h] in place of [20261202, h] (FactorizePhys); h = the item's rounding_h, unchanged. Items, chunks and
@@ -15,7 +15,7 @@ family ii (arms (ii), (ii-pc)): train/gen_pool.py job unchanged, modes 'original
           given the second-pool rows; its rounding generator is redirected to the new key by a numpy proxy in the worker
           (only default_rng([old seed, h]) calls are changed).
 Check mode (--first-pool ITEM_LIST): the same code with the first-pool keys on listed first-pool items; the tensors are
-compared with the first-pool manifests (family i: the October (i) manifest and the OPS2 (i-pc)/(i-simple) manifests).
+compared with the first-pool manifests (family i: the October (i) manifest and the (i-pc)/(i-simple) manifests).
 Usage: gen_p2.py BACKBONE FAMILY OUT_ROOT [--first-pool ITEM_LIST.csv]   (OPS2_WORKERS, OPS2_POOL_COMPRESS as the others)
 Writes OUT_ROOT/<BACKBONE>_p2_<arm>_manifest.csv (or <BACKBONE>_check_<arm>_manifest.csv).
 """
@@ -41,7 +41,7 @@ J = {20261137: 1, 20261202: 2}
 V = {'PhysNet': 0, 'RhythmFormer': 2, 'FPm': 2}
 ARMS_I = {'original': '(i)', 'd': '(i-pc)', 'zero': '(i-simple)'}
 ARMS_II = {'original': '(ii)', 'polarity_explicit': '(ii-pc)'}
-FIRST_I_LABELS = {  # OPS2 first-pool (i-pc)/(i-simple) manifests (label SHA of the loader label)
+FIRST_I_LABELS = {  # first-pool (i-pc)/(i-simple) manifests (label SHA of the loader label)
     'd': {'PhysNet': 'cache/pools_i/PhysNet_i_d_all_manifest.csv', 'RhythmFormer': 'cache/pools_i/RhythmFormer_i_d_all_manifest.csv',
           'FPm': 'cache/pools_i/FPm_i_d_all_manifest.csv'},
     'zero': {'PhysNet': 'cache/pools_i/PhysNet_i_zero_all_manifest.csv', 'RhythmFormer': 'cache/pools_i/RhythmFormer_i_zero_all_manifest.csv',

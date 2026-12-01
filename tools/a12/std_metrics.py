@@ -1,4 +1,4 @@
-"""OPS2 7.26b 1a: standard metrics of the Table I arms, from stored predictions and readouts only (no model, no new
+"""Standard metrics of the Table I arms, from stored predictions and readouts only (no model, no new
 inference). Arms: (0), (i-simple), (ii-pc) of PhysNet, FactorizePhys (matched) and RhythmFormer, and RhythmFormer (0B);
 seeds 20261131-33; test sets MMPD-B (Q*), MCD-rPPG test half (draft rule), VIPL-HR (primary set), HAR band.
 
@@ -8,7 +8,7 @@ confirmatory support, the key's own valid windows), then the windows valid for e
 a9_common.arm_windows). Per seed: MAE, RMSE, MAPE (100 |p - r| / r), Pearson r over all windows; RMSE over the high-HR
 windows (reference >= 100 bpm; MCD-rPPG: agreement and >= 100, the population's 'high' set). Mean and sample SD over seeds.
 Check: the per-seed mean of MAE_high, MAE_low, MAE_all equals the stored point (Table I) of each arm: arms.csv of the test
-run and of VIPL-HR stage (c1); VIPL-HR (i-simple) 8g_arms.csv (A9 item 8g); (0B) E3_arms.csv.
+run and of VIPL-HR stage (c1); VIPL-HR (i-simple) 8g_arms.csv; (0B) E3_arms.csv.
 Recording level (the paper's definition, eval5/benchmark.py: one HR per recording from the whole predicted waveform and the
 whole contact signal, 0.75-2.5 Hz): MMPD-B and MCD-rPPG test half; the stored per-key recording rows of the test-run analysis
 (benchmark_recordings.csv) for (0), (i-simple), (ii-pc), and benchmark.run on the E3 pass for (0B). Per seed over the

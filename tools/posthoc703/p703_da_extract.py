@@ -1,4 +1,4 @@
-"""Brief 02 7.03 다 (part 1): per-frame face-mask weighted RGB of the recordings of the cross-corpus audit (6.97 나,
+"""(part 1): per-frame face-mask weighted RGB of the recordings of the cross-corpus audit (
 Table VI), CPU only, no model. Post hoc, existing outputs and training/development data only.
 
 The audit tool tools/audit_cross.py is imported unchanged (recording lists, readers, decoder, archived st9e face masks).

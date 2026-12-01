@@ -1,4 +1,4 @@
-"""OPS2 7.24 B (sixth internal review; stored outputs only, no inference): the rPPG-Toolbox reference value of I-1.
+"""(stored outputs only, no inference): the rPPG-Toolbox reference value of I-1.
 
 B1  For each path, the module that defines calculate_metric_per_video as that path imports it, its file and SHA-256, and,
     by wrapping the module's butter and _calculate_fft_hr during one real call (first recording), the filter order,
@@ -25,7 +25,7 @@ B3  Our PhysNet (0), six seeds, our path (main environment, as i1_toolbox.mae): 
     three confirmatory seeds (stored 4.78) and over the six seeds, and the same largest-error exclusion.
 Commands: b1 ours | b1 toolbox | b2 ours | b2 toolbox. ours in the main environment, toolbox in the repro environment
 (python -B -s). Outputs: outputs/724/B/b1_<path>.json, b2_<path>.csv; per-recording errors server-only in
-cache/a11/review6/b/ (new folders; refuses to overwrite).
+cache/a11/label_phase_and_bands/b/ (new folders; refuses to overwrite).
 """
 import glob
 import hashlib
@@ -39,17 +39,17 @@ import numpy as np
 
 W = Path(__file__).resolve().parents[2]
 V = W / 'vendor' / 'st8_6ebbc9cd'
-OCT = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project'])  # 7.24: machine path, see config/paths.example.json
+OCT = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project'])  # machine path, see config/paths.example.json
 TB_OURS = OCT / 'third_party' / 'rPPG-Toolbox'
 TB_REPO = W / 'cache' / 'a11' / 'toolbox_b7500b8' / 'repo'
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.24: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 WAVE_TB = W / 'cache' / 'a11' / 'i1_toolbox' / 'waveforms' / 'distributed' / 'rule4'
 WAVE_R4 = W / 'cache' / 'rule4' / 'waveforms' / 'distributed' / 'rule4'
 WAVE_S2 = W / 'cache' / 'a11' / 'i1_infer' / 'rule4_s2' / 'rule4'
 PICKLE = glob.glob(str(W / 'cache' / 'a11' / 'toolbox_run' / 'log' / '*' / 'saved_test_outputs' / '*.pickle'))
 RUN_ID = 'rPPG-Toolbox_b7500b8_PURE_PhysNet_DiffNormalized'
 OUT = W / 'outputs' / '724' / 'B'
-SRV = W / 'cache' / 'a11' / 'review6' / 'b'
+SRV = W / 'cache' / 'a11' / 'label_phase_and_bands' / 'b'
 BANDS = {'a 0.6-3.3 Hz': (0.6, 3.3), 'b 0.75-2.5 Hz': (0.75, 2.5)}
 EXECUTED = 'a 0.6-3.3 Hz'
 STORED = {'toolbox weights': 2.6785714285714284, 'st9t_PhysNet_0_20261131': 7.198660714285714,

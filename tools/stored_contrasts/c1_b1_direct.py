@@ -1,4 +1,4 @@
-"""OPS2 7.22 C.1 (stored outputs only; no training or inference; post hoc, after the fifth review, no tiers): B1 direct
+"""(stored outputs only; no training or inference; post hoc, no tiers): B1 direct
 contrasts against the recorded-high-HR reference arm.
 
   (i-simple, U-low) - (0, U-full-m)   and   (i-pc, U-low) - (0, U-full-m)

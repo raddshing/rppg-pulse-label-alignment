@@ -1,4 +1,4 @@
-"""Brief 02 7.03 다 (part 2): harmonic phase audit of the cross-corpus audit recordings (Table VI; 6.97 나), no model.
+"""(part 2): harmonic phase audit of the cross-corpus audit recordings (Table VI), no model.
 
 Input: the per-frame face-mask weighted RGB and contact PPG of every complete 300-frame context, kept by
 p703_da_extract.py (audit tool unchanged). Per recording: v = G / mean(G) - 1 over the recording's contexts (all contexts
@@ -31,7 +31,7 @@ AUD = WORK / 'outputs' / 'audit_cross'
 OUT = WORK / 'outputs' / 'posthoc703' / 'da'
 CACHE = WORK / 'cache' / 'posthoc703' / 'da'
 CORPORA = [('PURE', 'PURE'), ('UBFC', 'UBFC-rPPG'), ('MMPD', 'MMPD-A'), ('MCD', 'MCD-rPPG dev')]
-TABLE_VI_NEG = {'PURE': (49, 59), 'UBFC-rPPG': (40, 42), 'MMPD-A': (74, 220), 'MCD-rPPG dev': (16, 89)}  # 6.97 나 report
+TABLE_VI_NEG = {'PURE': (49, 59), 'UBFC-rPPG': (40, 42), 'MMPD-A': (74, 220), 'MCD-rPPG dev': (16, 89)}  # report
 SRC = 'training/development data (audit recordings, Table VI)'
 DEC = ['negative', 'positive', 'undecidable (intermediate Delta)', 'undecidable (coherence)']
 

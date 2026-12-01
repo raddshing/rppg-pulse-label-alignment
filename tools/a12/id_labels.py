@@ -1,5 +1,5 @@
-"""OPS2 7.26a 1 (A12 design): pre-training label checks of U-low (i-D), contact PPG only (no pixels, no model, no label file
-written). The per-item steps are those of tools/a11/t1_labels_v2.py (A11 7.23, unchanged), with arm iD added:
+"""(A12 design): pre-training label checks of U-low (i-D), contact PPG only (no pixels, no model, no label file
+written). The per-item steps are those of tools/a11/t1_labels_v2.py (A11, unchanged), with arm iD added:
   (i-D): label shift e = phi_D / 360 T0 (phi_D of cache/a12/plan/item_plan_UBFC_B1_<b>_iD.csv, tools/a12/id_design.py);
   one-cycle swap (A11 2d): when the design positions leave the contact signal [0, n - 1], the item takes phi_D - sgn(phi_D) 360
   deg if that reduces the part outside the signal (largest distance, then number of samples); edge hold as the generator.
@@ -9,7 +9,7 @@ swap (5-bpm circular mean 0, R_b of (i-R)).
 Reproduction of the reimplementation: the same loop is also run for the A11 arms (i-R) and (i-M) of UBFC B1 and every field is
 compared with the recorded row of outputs/723/A/t1_checks_v2.csv.
 Writes outputs/726a/iD_label_checks.csv and iD_label_reproduction.csv (refuse to overwrite).
-7.26b: run(..., keep=True) also returns the per-item records (tools/a12/e1_labels.py writes the labels). Usage (main environment):
+run(..., keep=True) also returns the per-item records (tools/a12/e1_labels.py writes the labels). Usage (main environment):
 id_labels.py
 """
 import csv

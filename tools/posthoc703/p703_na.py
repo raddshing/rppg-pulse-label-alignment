@@ -1,4 +1,4 @@
-"""Brief 02 7.03 나: output SNR of the saved test predictions (post hoc; saved test step (c) stage-2 waveforms only,
+"""Output SNR of the saved test predictions (post hoc; saved test step (c) stage-2 waveforms only,
 no re-inference).
 
 Windows and waveforms: the test step (c) primary analysis windows (wide band HAR, primary variant; MMPD-B Q*, MCD-rPPG test
@@ -13,7 +13,7 @@ prepared segment; numerator = power within +-0.1 Hz of the reference HR and of t
 band); denominator = the remaining power within 0.6-3.3 Hz; reference HR = the stage-1 window reference of the analysis.
 Arms (0), (i), (ii), (i-pc), (ii-pc), (i-simple), (ii-lag) x three backbones: seed mean of the window-mean SNR on the high,
 low and all windows, 95% crossed subject x seed bootstrap (b1/boot.py, B = 10,000, default_rng(20261110)), windows valid
-for every key of the arm (as 7.02 가). Contrasts C1-C4 and (ii-pc)-(i-simple): same-seed pairs on the windows valid for
+for every key of the arm (as). Contrasts C1-C4 and (ii-pc)-(i-simple): same-seed pairs on the windows valid for
 every key of both arms (pair_windows). No grades.
 Writes outputs/posthoc703/na/{na_arms,na_contrasts,na_checks}.csv (+ server-only window SNR table in cache/posthoc703).
 """
@@ -132,7 +132,7 @@ def main():
                                         source=SRC_TEST))
             print(ds, bb, 'done', round(time.time() - t0), flush=True)
     arms, con = pd.DataFrame(arms_out), pd.DataFrame(con_out)
-    # window counts against 7.02 가 (same window rule)
+    # window counts against (same window rule)
     old = pd.read_csv(WORK / 'outputs' / 'posthoc702' / 'ga' / 'ga_arms.csv')
     old = old[old.metric.eq('hit_rate_all')][['dataset', 'backbone', 'strategy', 'windows', 'windows_high', 'windows_low']]
     m = arms[arms.metric.eq('SNR_all')].merge(old, on=['dataset', 'backbone', 'strategy'], suffixes=('', '_702'))

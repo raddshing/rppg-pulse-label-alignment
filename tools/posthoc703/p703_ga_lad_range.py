@@ -1,4 +1,4 @@
-"""Brief 02 7.03 가 (supplement): range of the LAD-optimal slopes (is the LAD fit unique?).
+"""(supplement): range of the LAD-optimal slopes (is the LAD fit unique?).
 
 Same fit data as p703_ga.py fits. For each backbone and seed: the LAD optimum (linprog HiGHS), then two further linear programs
 over the optimal set (sum |reference - (a predicted + c)| <= optimum x (1 + 1e-9) + 1e-9): minimum and maximum slope a, with the

@@ -1,4 +1,4 @@
-"""Brief 02 7.03 다: synthetic unit test of the sign and delay conventions of p703_da_common.harmonic_phase (no data).
+"""Synthetic unit test of the sign and delay conventions of p703_da_common.harmonic_phase (no data).
 
 p(t) = sin(2 pi f0 t) + 0.5 sin(2 pi 2 f0 t + 0.7) + 0.2 sin(2 pi 3 f0 t + 1.9) + noise_p;
 v(t) = s p_clean(t - d / fs) + noise_v (independent white noise, SD 0.3 each), 60 s, rng default_rng(20261110).

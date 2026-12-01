@@ -1,5 +1,5 @@
-"""OPS2 7.24 A1, A4-A7 (sixth internal review; stored predictions only, no training, no inference): T-1 re-analysis.
-Definitions in docs/REVIEW6_ANALYSES.txt (written before these values were computed). The T-1 evaluation code is imported
+"""T-1 re-analysis (stored predictions only, no training, no inference).
+The T-1 evaluation code is imported
 unchanged (tools/a11/t1_eval.py: frames, seeds, arm names; tools/analysis_704.py: m_all, job_contrast; b1/boot.py: crossed
 subject x seed bootstrap, B = 10,000, default_rng(20261110); stage3_analyze.pair_windows; tools/a9_8/a9_8f.py: subject_rows,
 m_sw), and the output folder is new (outputs/724/A/<command>/<GROUP>/).
@@ -47,7 +47,7 @@ A6_PAIRS = [('(i-R)-(i-pc) UBFC', UR, UP), ('(i-R)-(i-M) UBFC', UR, UM)]
 def seeds(rule, bb, arms):
     if rule == 's3':
         return S3_
-    if rule == 'rf3':   # 7.23f registered reading: RhythmFormer PURE-side contrasts on three seeds
+    if rule == 'rf3':   # registered reading: RhythmFormer PURE-side contrasts on three seeds
         return S3_ if bb == 'RhythmFormer' else T.seeds_for(bb, arms)
     return T.seeds_for(bb, arms)
 

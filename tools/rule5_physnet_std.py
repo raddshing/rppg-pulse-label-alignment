@@ -1,4 +1,4 @@
-"""Diagnostic rule 5 (docs/STAGE5_DEV_DIAGNOSTICS.md; brief 02 6.89 다 1): PhysNet trained with standardized labels.
+"""Diagnostic rule 5 (the development diagnostics): PhysNet trained with standardized labels.
 
 Runs: PhysNet standard (ii), (ii-pc), (ii-lag) and PhysNet-Std (ii-std), (ii-pc-std), (ii-lag-std), seeds 20261131-33.
 Readouts (read only): outputs/1b (the PhysNet-Std inference of run_std_infer.sh and the standard 1b readouts of the same

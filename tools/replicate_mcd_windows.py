@@ -1,4 +1,4 @@
-"""Brief 02 6.67 마 (diagnostic rule 6): b1/mcd_windows.py unchanged, for the replicate groups isimplerep_<B>; its run -> view
+"""(diagnostic rule 6): b1/mcd_windows.py unchanged, for the replicate groups isimplerep_<B>; its run -> view
 map (views(): roster and all_trained()) is extended by the replicate runs (b1/model_sets.isimplerep), which are kept out of
 all_trained(). Usage: replicate_mcd_windows.py GROUP...   (env as b1/mcd_windows.py: OPS2_MCD_CACHE, OPS2_WINDOWS_OUT)
 """

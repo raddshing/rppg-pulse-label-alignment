@@ -1,19 +1,19 @@
-"""Brief 02 7.03 가: MAE-optimal level calibration of arm (0) as a diagnostic control (post hoc; existing outputs only).
+"""MAE-optimal level calibration of arm (0) as a diagnostic control (post hoc; existing outputs only).
 
-Fit data: as 7.01 가 (tools/posthoc701/p701_ga.py fits, same lines): per backbone and seed, the guarded development
+Fit data: as in (tools/posthoc701/p701_ga.py fits, same lines): per backbone and seed, the guarded development
 predictions of arm (0), wide band (HAR), primary variant; MMPD-A automatic Q* windows (723) for MMPD-B, MCD-rPPG development
 half draft-rule windows (1,449, of which those with a valid prediction) for the MCD-rPPG test half; no selection by HR.
   (1) median offset  b = median(reference - predicted)                         -> predicted + b
   (2) LAD affine     (a, c) = argmin sum |reference - (a predicted + c)|       -> a predicted + c
       (linear program, scipy.optimize.linprog HiGHS; a vertex solution, i.e. a line through at least two fit points)
-  7.01, reproduced with the same lines: mean offset b = mean(reference - predicted); least-squares affine (numpy polyfit).
+  reproduced with the same lines: mean offset b = mean(reference - predicted); least-squares affine (numpy polyfit).
 Application: the same seed's (0) test predictions (window HR values only), windows and validity of (0) kept.
 Metrics (test step (c) code unchanged: eval5/stage3_analyze.py arm_rows / contrast_rows, eval5/families.py fam_m7,
 b1/boot.py crossed bootstrap B = 10,000, default_rng(20261110)): arms (0), the four calibrated (0), (i-simple), (i-pc),
 (ii-pc); contrasts (ii-pc) and (i-simple) minus each calibrated (0) (same-seed pairs, same windows); MCD-rPPG test half:
 within-person change (M7_MAE, M7_slope, M7_CCC). No grades.
-Checks: mean-offset and least-squares rows against the stored 7.01 outputs (fits, arms, contrasts, m7); uncalibrated arms
-and contrasts against the test step (c) outputs (7.01 checks function).
+Checks: mean-offset and least-squares rows against the stored outputs (fits, arms, contrasts, m7); uncalibrated arms
+and contrasts against the test step (c) outputs (checks function).
 Writes outputs/posthoc703/ga/{ga_fits,ga_arms,ga_contrasts,ga_m7,ga_checks}.csv.
 """
 import sys
@@ -24,7 +24,7 @@ from scipy.optimize import linprog
 
 from p703_common import B, DEV, NAMES, SA, SRC_DEV, SRC_TEST, TEST, WORK, load, main_population, np, pd, primary_har, stamp, write
 sys.path.insert(0, str(WORK / 'tools' / 'posthoc701'))
-import p701_ga as G1  # noqa: E402  (7.01 checks against the test step (c) outputs)
+import p701_ga as G1  # noqa: E402 (checks against the test step (c) outputs)
 
 KINDS = ['offset', 'affine', 'median', 'LAD']
 ARMS = ['(0)'] + [f'(0)+{k}' for k in KINDS] + ['(i-simple)', '(i-pc)', '(ii-pc)']
@@ -142,7 +142,7 @@ def main():
     write(con, 'ga_contrasts.csv', 'ga')
     if m7 is not None:
         write(m7, 'ga_m7.csv', 'ga')
-    # reproduction of 7.01 (mean offset, least squares): same code, same draws -> equal values
+    # reproduction of (mean offset, least squares): same code, same draws -> equal values
     of = pd.read_csv(OLD / 'ga_fits.csv')
     chk.append(dict(comparison='7.01 ga_fits.csv', **diff(fit, of[['dataset_fit', 'backbone', 'seed', 'offset_b', 'affine_a', 'affine_c']],
                                                        ['dataset_fit', 'backbone', 'seed'], 'fits (offset_b, affine_a, affine_c)')))

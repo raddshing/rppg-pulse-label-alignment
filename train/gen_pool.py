@@ -1,4 +1,4 @@
-"""(ii)/(ii-pc) pool items for PhysNet, RhythmFormer and matched FactorizePhys (brief 02, 2.1/2.4).
+"""(ii)/(ii-pc) pool items for PhysNet, RhythmFormer and matched FactorizePhys (2.1/2.4).
 
 Per-item steps mirror the archived generators exactly:
   PhysNet  st9g/pool_worker.py (arm ii-h): rng [20261137,h]; PhysNet HC view; DiffNormalized input/label
@@ -6,10 +6,10 @@ Per-item steps mirror the archived generators exactly:
   FPm      st30g/pool_A_worker.py (arm ii): rng [20261202,h]; PhysNet HC 72 view; Raw input, Standardized label
 Only the injected waveform differs in modes 'polarity_explicit' (ii-pc), 'polarity_inverted' (ii-inv) and
 'lag_shift' (ii-lag) (editor_pc.edited inject argument).
-Storage (brief 02 sections 6.1/6.6): kept uint8 frames of the editor output's model view, the
+Storage (sections 6.1/6.6): kept uint8 frames of the editor output's model view, the
 context statistics and the raw float64 label (train/u8_store.py); model preprocessing at load time. Each item is reloaded
 and preprocessed here, and its tensor SHA is compared with the stored (ii) input SHA.
-MODE may list several modes separated by commas (brief 02 6.19: notch, masks and calibration computed once per item;
+MODE may list several modes separated by commas (notch, masks and calibration computed once per item;
 each mode gets a fresh rounding generator with the item's key, so every mode equals its single-mode run).
 Usage: gen_pool.py BACKBONE MODE[,MODE...] OUT_ROOT [ITEM_LIST.csv] ; writes OUT_ROOT/BACKBONE/MODE/<rid>/c{c}_k{k}_{view,rawlabel}.np[yz]
 """

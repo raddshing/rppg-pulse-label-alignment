@@ -1,8 +1,8 @@
-"""Diagnostic rule 1 (docs/STAGE5_DEV_DIAGNOSTICS.md; brief 02 6.89 다 3, 6.90 라): RhythmFormer trained with the negative
+"""Diagnostic rule 1 (the development diagnostics): RhythmFormer trained with the negative
 Pearson loss only, arms (ii) and (ii-pc), seeds 20261131-33 (cache/train/RhythmFormer_ii-pearson_s*, _ii-pc-pearson_s*).
 
 Runs compared: Pearson-only (ii-pearson), (ii-pc-pearson) and the standard RhythmFormer (ii) (archived October runs) and
-(ii-pc) (OPS2 runs), seeds 20261131-33. Readouts (read only): outputs/1b, loaded with b1/analyze.py load_mmpd / load_mcd
+(ii-pc) (runs), seeds 20261131-33. Readouts (read only): outputs/1b, loaded with b1/analyze.py load_mmpd / load_mcd
 (MMPD-A: 760 validation windows, high = draft 'high'; MCD-rPPG development half: draft-rule windows, high = agreement and
 reference >= 100). The two rule-1 arms are added to b1/model_sets.LAB_ARMS in this process only (model_sets.py unchanged).
 Support: per dataset and layer, the windows available in all twelve runs. Estimates: seed mean and 95% subject x seed crossed

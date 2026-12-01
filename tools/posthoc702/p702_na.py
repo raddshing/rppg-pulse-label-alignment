@@ -1,4 +1,4 @@
-"""Brief 02 7.02 나: paired contrasts of the within-person change on the MCD-rPPG test half (post hoc; saved test step (c)
+"""Paired contrasts of the within-person change on the MCD-rPPG test half (post hoc; saved test step (c)
 outputs only).
 
 Definition (m7, unchanged): test step (c) M7 population (both states), wide band (HAR), primary variant, confirmatory support

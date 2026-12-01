@@ -1,4 +1,4 @@
-"""OPS2 7.26b 1c: polarity (waveform asymmetry) of the contact PPG used for the labels, per recording; contact signals only.
+"""Polarity (waveform asymmetry) of the contact PPG used for the labels, per recording; contact signals only.
 Corpora and signals (the label signal of each corpus, 30 Hz):
   PURE        every recording of the PURE index: the pulse-oximeter waveform resampled to the frame count
               (src/st9e/native.contact, as the labels of every PURE pool);

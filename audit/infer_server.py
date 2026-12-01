@@ -13,7 +13,7 @@ one global chunk order); "reset" restarts every call from the post-load state (d
 Before 2026-11-10 23:00 the models shared one RNG stream; outputs of 2.3 were produced that way.
 """
 import os  # noqa: E402  (first: thread settings must precede numpy/torch/cv2 imports; children inherit)
-# brief 02 6.14/6.16: OPS2_THREADS=one (default) fixes BLAS/OpenMP to 1 thread; OPS2_THREADS=default states the
+# OPS2_THREADS=one (default) fixes BLAS/OpenMP to 1 thread; OPS2_THREADS=default states the
 # library defaults of the earlier unrestricted runs on this 16-CPU server explicitly (OpenMP 8, OpenBLAS 16,
 # MKL 8). OpenCV (pthreads) keeps its unrestricted default of 16 threads in both modes, also under CPU affinity.
 os.environ.update({'one': dict(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1'),
@@ -39,7 +39,7 @@ import yaml  # noqa: E402
 from yacs.config import CfgNode  # noqa: E402
 
 torch.set_num_threads(1)
-torch.backends.cudnn.deterministic = os.environ.get('OPS2_CUDNN_DETERMINISTIC', '1') == '1'  # brief 02 6.34: '0' only for the batch/determinism check
+torch.backends.cudnn.deterministic = os.environ.get('OPS2_CUDNN_DETERMINISTIC', '1') == '1'  # '0' only for the batch/determinism check
 torch.backends.cudnn.benchmark = False
 torch.backends.cuda.matmul.allow_tf32 = False
 torch.backends.cudnn.allow_tf32 = True
@@ -70,7 +70,7 @@ def cfg_for(view, md_inference=None):
     cfg.TEST.DATA.PREPROCESS = CfgNode(SETTINGS[view]['preprocessing'])
     if view in ('FPm', 'FactorizePhys') and os.environ.get('OPS2_DIAG_MD_INFERENCE') in ('0', '1'):  # diagnostic only
         cfg.MODEL.FactorizePhys.MD_INFERENCE = os.environ['OPS2_DIAG_MD_INFERENCE'] == '1'
-    if view in ('FPm', 'FactorizePhys') and md_inference is not None:  # brief 02 6.19 B8 (FSAM off at inference)
+    if view in ('FPm', 'FactorizePhys') and md_inference is not None:  # (FSAM off at inference)
         cfg.MODEL.FactorizePhys.MD_INFERENCE = bool(md_inference)
     cfg.freeze()
     return cfg
@@ -90,7 +90,7 @@ def main():
                 view = m['view']
                 name = SETTINGS[view]['architecture_name']
                 cfg = cfg_for(view, m.get('md_inference'))
-                seed = int(m.get('rng_seed', 100))  # brief 02 6.19 B8: inference RNG repeats; default 100
+                seed = int(m.get('rng_seed', 100))  # inference RNG repeats; default 100
                 torch.manual_seed(seed)
                 torch.cuda.manual_seed(seed)
                 np.random.seed(seed)
@@ -134,7 +134,7 @@ def main():
                     rng_put(states[k])
                     result[i, begin:begin + len(chunk)] = predict(model, name, tensor.clone(), cfg).detach().cpu().numpy()
                     states[k] = rng_get()
-        ooms = int(torch.cuda.memory_stats().get('num_ooms', 0))  # 11-14: cuDNN silently changes plan after an allocator OOM
+        ooms = int(torch.cuda.memory_stats().get('num_ooms', 0))  # cuDNN silently changes plan after an allocator OOM
         if ooms:
             print(f'WARNING allocator OOM count {ooms}: outputs of this server may depend on free GPU memory', file=sys.stderr, flush=True)
         out.write((json.dumps(dict(ok=True, keys=keys, shape=list(result.shape), num_ooms=ooms)) + '\n').encode())

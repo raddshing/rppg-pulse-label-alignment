@@ -1,1 +1,1 @@
-"""Instruction05 final-path preparation without external inference."""
+"""Final-path preparation without external inference."""

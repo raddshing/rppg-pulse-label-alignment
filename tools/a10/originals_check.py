@@ -1,5 +1,5 @@
-"""OPS2 7.20 2: regenerated UBFC-rPPG originals (cache/b1_719/pools, train/gen_ubfc.py originals) against those of A9
-item 1 (cache/ubfc709/pools manifests): per chunk, the input and label SHA-256 of the rebuilt chunk tensor and the
+"""Regenerated UBFC-rPPG originals (cache/b1_719/pools, train/gen_ubfc.py originals) against those of A9
+(cache/ubfc709/pools manifests): per chunk, the input and label SHA-256 of the rebuilt chunk tensor and the
 whole-recording check. Writes outputs/719/A10/originals_check.csv (refuses to overwrite); exit 1 if any differs."""
 import csv
 import sys

@@ -1,4 +1,4 @@
-"""OPS2 7.22 C.2 (stored manifests and contact PPG only; no face pixels, no model): source-frame range of the B1 U-low items.
+"""(stored manifests and contact PPG only; no face pixels, no model): source-frame range of the B1 U-low items.
 
 Per item of the B1 family-(i) pools (cache/b1_719/pools/<backbone>_i-pc_all_manifest.csv; the clip is shared by (i),
 (i-pc), (i-simple)): source positions s_j = source_start + j * scale (j = 0 .. chunk_length - 1; scale = target / reference
@@ -6,7 +6,7 @@ HR; generator train/gen_ubfc.py), source frames used = floor(min s) .. ceil(max 
 frames). Start chunk = the U-low chunk of the item, frames start_frame .. start_frame + chunk_length - 1.
 Reported per list (PhysNet; RhythmFormer/FactorizePhys, whose items and positions are equal):
   items with a source frame outside the start chunk (share), source frames outside the start chunk / all source frames;
-  reference HR of the outside frames: the reference HR (300-frame context, HAR) of the chunk of the A9 item 1 list that holds
+  reference HR of the outside frames: the reference HR (300-frame context, HAR) of the chunk of the list that holds
   the frame (cache/ubfc709/plan/<list>_originals.csv: every chunk of the 42 recordings with a reference); frames in no
   chunk of that list (chunks left out of the list, or the recording tail) are 'undeterminable';
   items whose outside frames touch a chunk with reference HR >= 100 bpm or an undeterminable frame (share);

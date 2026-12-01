@@ -1,11 +1,11 @@
-"""OPS2 7.22 C.3 (stored outputs only; post hoc after the fifth internal review, no tiers): level-independent measures of the
+"""(stored outputs only; no tiers): level-independent measures of the
 alignment contrasts, PURE and UBFC-rPPG training side by side.
 
 Contrasts: C2 = (ii-pc) - (ii), C3 = (i-pc) - (i), (i) - (i-simple), (ii-lag) - (ii-pc).
 Measures: mean signed error high / low (prediction - reference), high-HR hit rate (|p - r| <= 3.515625 bpm), high-HR
 Spearman rank correlation, MAE high / low / all.
 Scope: PURE training (MMPD-B Q*, MCD-rPPG test half, VIPL-HR primary set; seeds 20261131-33), E1 (UBFC-rPPG whole list,
-A9 item 1), B1 (UBFC-rPPG U-low, A10; arms (ii) are not in B1, so only C3 and (i) - (i-simple)).
+), B1 (UBFC-rPPG U-low, A10; arms (ii) are not in B1, so only C3 and (i) - (i-simple)).
 Stored values are collected: PURE MMPD-B / MCD-rPPG test: cache/test/analysis/<ds>/<tag>/{confirmatory,secondary}.csv
 (primary, HAR); PURE VIPL-HR: cache/vipl707/stage_c1/VIPL/confirmatory.csv and stage_c2/VIPL/secondary_checkpoints.csv
 (analysis exploratory_arms); E1: outputs/a9_eval/E1_<b>/run/contrasts.csv; B1: outputs/720/eval/B1_<b>/run/contrasts.csv.

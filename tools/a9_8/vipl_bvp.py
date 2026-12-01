@@ -1,4 +1,4 @@
-"""OPS2 A9 items 8g (recording level) and 8c (phase): the BVP record of every primary-set recording of VIPL-HR stage (a)
+"""The BVP record of every primary-set recording of VIPL-HR stage (a)
 placed on the 30-Hz axis from the first frame at 60 Hz, as in A8 (eval5/vipl_a8.py job: vipl.read, vipl.column,
 src.st11x.pathways.reference_30hz(wave, 60)); no video is decoded and no prediction is read.
 Server-only cache (window-level physiological signals of VIPL-HR, never exported): cache/a9_8/bvp60/<recording>.npz with

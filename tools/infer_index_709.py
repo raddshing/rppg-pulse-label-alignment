@@ -1,4 +1,4 @@
-"""7.09d / A9 item 7: manifest and checkpoint index of the A9 checkpoints for guarded inference (as tools/infer_index_704p.py).
+"""Manifest and checkpoint index of the A9 checkpoints for guarded inference (as tools/infer_index_704p.py).
 
 Groups:
   E467  E4 (os): PhysNet, FactorizePhys, RhythmFormer x seeds 20261131-33 (cache/train709/E4_<b>_0-os_s<seed>), arm '(os)';

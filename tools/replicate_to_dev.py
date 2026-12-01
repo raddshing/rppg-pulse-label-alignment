@@ -1,4 +1,4 @@
-"""Brief 02 6.67 마 (diagnostic rule 6): stage-2 predictions of the (i-simple) replicate runs written in the development
+"""(diagnostic rule 6): stage-2 predictions of the (i-simple) replicate runs written in the development
 layout, by eval5/stage2_to_dev.py unchanged except for its two lookups: the run of a key (view, '(i-simple-rep)', seed) is
 ops2_<B>_i-simple-rep_s<seed> (b1/model_sets.isimplerep; not in the b1/analyze.py registry) and its MCD group is
 isimplerep_<B>. Same array formats, same root layout. Usage: replicate_to_dev.py DATASET ROOT STAGE2_DIR

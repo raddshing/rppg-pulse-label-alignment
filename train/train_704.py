@@ -1,23 +1,23 @@
-"""Brief 02 7.04/7.04a (A6 items 1-4): wrapper around train/train_pc.py for the post hoc runs.
+"""Wrapper around train/train_pc.py for the post hoc runs.
 
 train/train_pc.py is not changed (its bytes unchanged). This wrapper imports it and makes,
 before its main() starts and inside this process only, the substitutions that a run needs:
   - arm (0) (OPS2_704_ARM=0): train_pc.setup returns the same configuration, originals, initial-weight record and key as
     for (ii), with an empty pool and stream arm '0' (four originals per step, src/st9s/streams.SourceStreams.batch, as in
     the October runs: st9t 'batch: 0/vii four original; augmented two original/two augmented').
-    Every other arm keeps train_pc.setup (OPS2_ARM=i or ii) and its pool manifest argument, as in the earlier OPS2 runs.
+    Every other arm keeps train_pc.setup (OPS2_ARM=i or ii) and its pool manifest argument, as in the earlier runs.
   - loss (OPS2_704_LOSS=mcc): the criterion returned by src.st9s.backend.initialize (PhysNet/FactorizePhys negative
     Pearson) is replaced by train/mcc_loss.MCCLoss (Fs 30, band 0.6-3.3 Hz). The archived step is unchanged: batch
     standardization of label and prediction, then criterion(pred, label). OPS2_704_LOSS unset or 'pearson': unchanged.
   - labels: OPS2_LABEL_REPR=std_cumsum (existing switch of train/u8_store.py, rule 5) for PhysNet-Std.
-  - new seeds (A6 item 3: 20261148-20261150): train_pc.main checks the initial weights against the recorded same-seed
+  - new seeds (20261148-20261150): train_pc.main checks the initial weights against the recorded same-seed
     digest; the records have none for new seeds. For these seeds only, the digest of a model built by the same
     initialize(...) with that seed on the run's device is computed first and added to the record read by main (process-local); the check
     then runs as for the recorded seeds. Recorded seeds are checked against the October records unchanged.
 Writes OUT_DIR/settings_704.json before training (every setting that a run uses, for the diff against its reference
-run) and OUT_DIR/loss_704.json after it. RhythmFormer (7.07, A6 item 3 P): confirmatory loss only (OPS2_704_LOSS unset);
+run) and OUT_DIR/loss_704.json after it. RhythmFormer (P): confirmatory loss only (OPS2_704_LOSS unset);
 its initial weights come from src.st12c.rhythm_backend_v2.initialize(config, seed), as in train_pc.main. The MCC loss
-for RhythmFormer (conditional item 9) is not handled here.
+for RhythmFormer (conditional) is not handled here.
 Usage: train_704.py BACKBONE SEED POOL_MANIFEST|ORIGINAL OUT_DIR [MAX_STEPS]
 """
 import os

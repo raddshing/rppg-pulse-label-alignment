@@ -1,4 +1,4 @@
-"""OPS2 7.19 B4: tables of the UBFC-rPPG editor check with d = 1, in the format of B02 (tools/t709b_validity_report.py:
+"""Tables of the UBFC-rPPG editor check with d = 1, in the format (tools/t709b_validity_report.py:
 cells() and the October gate rule, reused unchanged).
 
 Reads outputs/719/B/4/2u_d1 (audit/a2_validity_ubfc_d1.py) and, for comparison, outputs/2u (B02 f0/2f0 run, d = 2) and

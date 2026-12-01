@@ -1,7 +1,7 @@
-"""OPS2 7.23 5.1 (sensitivity 2) and the 7.23 incident: re-inference of the 21 rule-4 checkpoints on the 42 as-distributed
+"""Sensitivity 2 and the incident: re-inference of the 21 rule-4 checkpoints on the 42 as-distributed
 UBFC-rPPG videos through the rule-4 path, into a new folder, and its cell-by-cell comparison with the stored rule-4 outputs.
 
-The 7.23 toolbox run (tools/a11/i1_toolbox.py, first version) replaced 32 UBFC files of cache/rule4/waveforms/distributed/
+The toolbox run (tools/a11/i1_toolbox.py, first version) replaced 32 UBFC files of cache/rule4/waveforms/distributed/
 rule4 (the first 32 in folder order) with toolbox-only files; the remaining 10 UBFC files, the window readouts
 outputs/rule4/preds_distributed.csv.gz and the other conditions are unchanged.
 Commands:

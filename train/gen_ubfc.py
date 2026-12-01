@@ -1,4 +1,4 @@
-"""7.09b E1: UBFC-rPPG originals and time-resampling pools (family i), from cache/ubfc709/plan manifests.
+"""E1: UBFC-rPPG originals and time-resampling pools (family i), from cache/ubfc709/plan manifests.
 
 Frames: tools/ubfc_video_reader.py (OpenCV 4.5.2, as the October UBFC reader); contact PPG: ground_truth.txt line 1, one
 value per frame; all quantities in frame units with fs = 30 (as the October UBFC work and rPPG-Toolbox).
@@ -13,7 +13,7 @@ originals: per recording, the model view of the whole recording (PhysNet: ViewWo
   RhythmFormer, its SHA-256 with the October UBFC original manifest.
 family_i: per item, the archived (i) temporal resampling (shifted_start, linear interpolation of uint8 frames with stochastic
   rounding, generator default_rng([20261159, j, h])) and three labels: (i) shift tau_rec (r - 1), (i-pc) shift d (r - 1)
-  with d = 1 (UBFC audit, 7.09b), (i-simple) no shift; edge hold as train/gen_i_pc.py. Stored as in the second pool
+  with d = 1 (UBFC audit), (i-simple) no shift; edge hold as train/gen_i_pc.py. Stored as in the second pool
   (uint8 view frames of the chunk, raw float64 labels); model inputs at load time by train/u8_store.model_input.
 Usage: gen_ubfc.py BACKBONE originals|family_i OUT_ROOT [RECORDING ...]   (OPS2_WORKERS, OPS2_POOL_COMPRESS)
 """
@@ -37,7 +37,7 @@ import u8_store  # noqa: E402
 from src.st9g.preprocess import diff_normalize_data, diff_normalize_label, standardized_data, standardized_label  # noqa: E402
 
 PLAN = WORK / 'cache' / 'ubfc709' / 'plan'
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 REPRO = Path(CFG['python_repro'])
 KEY = 20261159
 J = {'PhysNet': 1, 'RhythmFormer': 1, 'FPm': 2}

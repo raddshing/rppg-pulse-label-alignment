@@ -1,4 +1,4 @@
-"""7.02 다 preflight 2: recorded processed-label SHA of every item, and whether a stored server file with that SHA exists."""
+"""Preflight 2: recorded processed-label SHA of every item, and whether a stored server file with that SHA exists."""
 import csv, os, sys, hashlib
 from collections import Counter
 from pathlib import Path

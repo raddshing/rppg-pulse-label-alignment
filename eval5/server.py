@@ -1,17 +1,17 @@
 """GPU inference server of the Stage-5 evaluation (stage 2). Copy of audit/infer_server.py (the same archived create/predict of
 src/st13/sealed_model.py at commit b81f6c9e6, the same architecture configs, cuDNN deterministic, TF32 off for matmul, the same
-per-model random state) with three additions for brief 02 6.45 / 6.48:
+per-model random state) with three additions for:
   - 'stream': the input stream a model reads (default: its view). A stream is one prepared input (e.g. 'RhythmFormer' and
     'RhythmFormer@blur15'); a predict request names a stream and runs every model of that stream.
   - 'batch': chunks per forward pass, 4 (default; the October batching) or 1 (matched FactorizePhys batch-1 sensitivity).
   - 'run_id' may be null (no check of the run name stored in the checkpoint; the file is checked by SHA-256 before loading).
-  A model that fails to load is reported with its error and not added (automatic defect, brief 02 6.48 마 4).
-  Every reply carries the CUDA caching-allocator OOM count (torch.cuda.memory_stats()['num_ooms']). Rehearsal 11-14: when
+  A model that fails to load is reported with its error and not added (automatic defect).
+  Every reply carries the CUDA caching-allocator OOM count (torch.cuda.memory_stats['num_ooms']). Rehearsal: when
   memory runs short, cuDNN (v8 API, torch 2.1.2, cuDNN 8.9.2) catches the workspace OOM and runs another deterministic plan
   with different rounding, without an error, and keeps that plan for later calls; the count is the only trace, so the client
   stops on any nonzero count. The cache is kept between requests (no empty_cache, as audit/infer_server.py) so that memory
   reserved by the first batches stays with this process.
-  Brief 02 6.67 다 3: every reply also carries 'ooms_by_key', the increase of that count during each checkpoint's load
+  every reply also carries 'ooms_by_key', the increase of that count during each checkpoint's load
   (load reply) or forward passes (predict reply), so that the client records the allocator OOMs per checkpoint.
 Protocol over stdin/stdout (one JSON line each, payload float32 THWC bytes):
   {"load": [{"key", "view", "checkpoint", "run_id", "stream", "batch", "md_inference", "rng_seed"}]} -> {"ok", "loaded", "failed"}
@@ -67,7 +67,7 @@ def cfg_for(view, md_inference=None):
     cfg.DEVICE = 'cuda:0'
     cfg.NUM_OF_GPU_TRAIN = 1
     cfg.TEST.DATA.PREPROCESS = CfgNode(SETTINGS[view]['preprocessing'])
-    if view in ('FPm', 'FactorizePhys') and md_inference is not None:  # FSAM at inference (A3 item 3)
+    if view in ('FPm', 'FactorizePhys') and md_inference is not None:  # FSAM at inference
         cfg.MODEL.FactorizePhys.MD_INFERENCE = bool(md_inference)
     cfg.freeze()
     return cfg
@@ -87,7 +87,7 @@ def main():
         if 'load' in req:
             loaded, failed, load_ooms = [], [], {}
             for m in req['load']:
-                n0 = num_ooms()  # brief 02 6.67 다 3: allocator OOMs per checkpoint
+                n0 = num_ooms()  # allocator OOMs per checkpoint
                 try:
                     view = m['view']
                     name = SETTINGS[view]['architecture_name']

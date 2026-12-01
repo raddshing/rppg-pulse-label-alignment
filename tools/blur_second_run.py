@@ -1,4 +1,4 @@
-"""Brief 02 6.54 나 5: the RhythmFormer (0) sigma-1.5 blur models were run twice under the guard: the rule-2 run (cache
+"""The RhythmFormer (0) sigma-1.5 blur models were run twice under the guard: the rule-2 run (cache
 gblur15_g3) and again in the remaining-arms run (cache hblur15_g3). Compare the two runs (saved arrays and readouts only).
 Arrays: every recording file present in both caches, every run key present in both (the three (0) checkpoints): byte equality
 and largest absolute difference. Readouts: outputs/guarded/blur_windows/mcd_dev_preds_gblur15_g3.csv.gz against

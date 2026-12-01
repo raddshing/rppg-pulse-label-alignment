@@ -1,4 +1,4 @@
-"""Brief 02 6.97 나: recording table and corpus summary of the cross-corpus natural audit (tools/audit_cross.py outputs).
+"""Recording table and corpus summary of the cross-corpus natural audit (tools/audit_cross.py outputs).
 
 Recording values follow audit/a1_analyze.py: the context curves of a recording are averaged (nanmean) and summarized
 (audit/a1_common.py summarize: |corr| maximum over lags -30..+30 with its sign; signed maximum within -15..+15 and

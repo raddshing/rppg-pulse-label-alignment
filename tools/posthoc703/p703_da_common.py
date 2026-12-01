@@ -1,6 +1,6 @@
-"""Brief 02 7.03 다: harmonic phase of the face pulsation against the contact PPG (definitions fixed in the instruction).
+"""Harmonic phase of the face pulsation against the contact PPG (definitions fixed in the instruction).
 
-Per recording: v = face-mask weighted G / mean(G) - 1 over the recording (the audit's signal, 6.97 나), p = the contact PPG
+Per recording: v = face-mask weighted G / mean(G) - 1 over the recording (the audit's signal), p = the contact PPG
 per frame of the audit reader; both through the audit filter (archived st9e editor_band: first-order 0.6-3.3 Hz zero-phase,
 coefficients for 30 Hz, as in the audit; in the ideal case the same real gain on both signals leaves the cross-spectrum
 phase and the coherence unchanged; the measured effect of the filter on the decisions is in da_checks.csv). Welch (fs = recording frame rate, 10 s Hann segments: nperseg = round(10 fs), 50% overlap,

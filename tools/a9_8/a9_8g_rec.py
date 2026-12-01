@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8g, recording level (7.13 1): VIPL-HR recording-level scores in the benchmark convention for every checkpoint
+"""Recording level: VIPL-HR recording-level scores in the benchmark convention for every checkpoint
 evaluated on VIPL-HR when A9 was committed (stages (b1), (b2); 177 keys of primary variants, seeds 20261131-20261133).
 
 Benchmark convention (eval5/benchmark.recording_row, unchanged; the October code src/eval/har.evaluate_arrays,

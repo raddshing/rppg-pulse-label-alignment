@@ -1,4 +1,4 @@
-"""Diagnostic rule 1 (brief 02 6.90 라): compare the regenerated RhythmFormer (ii-pc) pool manifest with the manifest of
+"""Diagnostic rule 1: compare the regenerated RhythmFormer (ii-pc) pool manifest with the manifest of
 the pool the standard (ii-pc) runs were trained on (kept as a copy before regeneration).
 
 Items are matched by (chunk_id, augmentation_index). Every column is compared as text except ops2_CPU_seconds (time taken).

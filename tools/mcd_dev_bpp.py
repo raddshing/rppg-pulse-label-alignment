@@ -1,4 +1,4 @@
-"""Rule 4 (6.89 다 2): bits per pixel of the MCD-rPPG development videos (CPU; AVI headers only, no pixel decoding).
+"""Rule 4: bits per pixel of the MCD-rPPG development videos (CPU; AVI headers only, no pixel decoding).
 
 For every recording of outputs/gop/mcd_dev_gop.csv (the 404 front FullHDwebcam development videos measured by tools/mcd_gop.py),
 read the video stream format chunk (strf, BITMAPINFOHEADER biWidth/biHeight) with the demultiplexer of tools/mcd_gop.py.

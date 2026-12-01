@@ -1,4 +1,4 @@
-"""1b model roster: the 88 PURE-trained draft models (brief 01 table + 5-seed extras)."""
+"""1b model roster: the 88 PURE-trained draft models (table + 5-seed extras)."""
 import csv
 from pathlib import Path
 

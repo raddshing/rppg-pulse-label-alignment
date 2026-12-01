@@ -1,4 +1,4 @@
-"""7.09b E1: tensors of the UBFC originals and family-i items rebuilt in the training interpreter (repro, numpy 1.22).
+"""E1: tensors of the UBFC originals and family-i items rebuilt in the training interpreter (repro, numpy 1.22).
 
 Originals: train/ubfc_tensor.original_tensor (the function train/train_ubfc.py uses) against ops2_input_sha256 /
 ops2_label_sha256 of the generator and against the October UBFC SHA-256 (PhysNet, RhythmFormer). Family i: train/u8_store

@@ -1,4 +1,4 @@
-"""OPS2 7.23 5.3 (b): the UBFC-rPPG recordings on which PhysNet (0) (seeds 20261131-33, stored rule-4 waveforms, 30-fps frame
+"""The UBFC-rPPG recordings on which PhysNet (0) (seeds 20261131-33, stored rule-4 waveforms, 30-fps frame
 units) errs by more than 3 bpm at recording level (rPPG-Toolbox calculate_metric_per_video, FFT; as tools/a11/i1_pipeline_check.py),
 described without recording IDs: per seed the count; per recording-seed cell the prediction / reference ratio class (~0.5:
 |q - 0.5| < 0.08; ~2: |q - 2| < 0.15; other); per recording the reference HR band of the recording and the share of its
@@ -13,12 +13,12 @@ import numpy as np
 
 W = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(W / 'vendor' / 'st8_6ebbc9cd'))
-sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # 7.23f: machine path, see config/paths.example.json
+sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # machine path, see config/paths.example.json
 os.environ.setdefault('ST9_NAMESPACE', 'st9g')
 from evaluation.post_process import calculate_metric_per_video  # noqa: E402
 from src.st9g.preprocess import diff_normalize_label  # noqa: E402
 
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 WAVE = W / 'cache' / 'rule4' / 'waveforms' / 'distributed' / 'rule4'
 OUT = W / 'outputs' / '723' / 'B' / 'i1_pipeline_b.csv'
 BANDS = [('< 80', 0, 80), ('80-100', 80, 100), ('100-120', 100, 120), ('>= 120', 120, 1e9)]

@@ -1,4 +1,4 @@
-"""OPS2 7.22 C.6 (stored outputs only; no new inference): one CSV for the E7 figure (FactorizePhys matched, alpha levels
+"""(stored outputs only; no new inference): one CSV for the E7 figure (FactorizePhys matched, alpha levels
 0, 0.25, 0.5, 0.75, 1 = (ii-pc), (ii-a0.25), (ii-a0.5), (ii-a0.75), (ii-lag); MMPD-B Q*, MCD-rPPG test half, VIPL-HR primary).
 
 Per alpha and test set: high-HR MAE (point = mean over seeds 20261131-33) with its interval, the difference against

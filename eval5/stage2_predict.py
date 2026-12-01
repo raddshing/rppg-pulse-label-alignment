@@ -1,5 +1,4 @@
-"""Stage 2 of the Stage-5 evaluation: predicted waveforms of every checkpoint (ACCESS_OPS2_BRIEF_02 6.43 마, 6.45 나 4,
-6.46 가, 6.48 마).
+"""Stage 2 of the Stage-5 evaluation: predicted waveforms of every checkpoint.
 
 This process receives no reference path and opens no reference signal (no PPG, no reference HR, no window list): it reads
 the checkpoint manifests, the checkpoint index, the subject list, the input plan (MMPD) or the recording list and the
@@ -15,7 +14,7 @@ that checkpoint defective (reason recorded; it is not used). Variants (output na
   128 x 128 input before the 30 Hz interpolation and standardization);
   matched FactorizePhys: 'fsam-on' (primary), with --fsam-off also 'fsam-off', with --batch1 also 'fsam-on-batch1'.
 
-Model input and batching (Amendment A3 item 1):
+Model input and batching:
   MMPD: the October input plan in its full order (one global chunk order per view), batches of four that may cross
   recording boundaries, each model's random state carried across batches from seed 100. Frames = round(video * 255) as
   uint8, HC 1.5 face box on frame 0, INTER_AREA 72 (PhysNet, FactorizePhys) / 128 (RhythmFormer), native 30 Hz,
@@ -26,9 +25,9 @@ Model input and batching (Amendment A3 item 1):
 Outputs (--out, relative names only in the records):
   <dataset>/pred/<key>/<recording>.npy   float32, the concatenated chunk outputs (np.save; byte-reproducible)
   <dataset>/recordings.csv               per recording: input samples, chunks per view, decoded frames, span, face box, and
-                                         the face-detection worker's pid, OpenCL in use and OpenCV threads (6.70 가)
+                                         the face-detection worker's pid, OpenCL in use and OpenCV threads
   <dataset>/checkpoints.csv              per output key: backbone, arm, seed, variant, set, manifest and file SHA-256,
-                                         allocator_ooms (brief 02 6.67 다 3: CUDA allocator OOMs counted during this
+                                         allocator_ooms (CUDA allocator OOMs counted during this
                                          checkpoint's loads and forward passes, all workers; any OOM stops stage 2),
                                          epoch, status (used / defective) and reason
   <dataset>/stage2_hashes.txt            'SHA-256  relative name' of every prediction file and of the two CSVs
@@ -37,7 +36,7 @@ Usage: see --help.
 """
 import os  # noqa: E402  (first: thread settings precede numpy / cv2 / torch imports; children inherit)
 os.environ.update(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1', OPENCV_FOR_THREADS_NUM='16',
-                  OPENCV_OPENCL_DEVICE='disabled')  # 6.70 가: no OpenCL in any worker (with cv2.ocl.setUseOpenCL(False))
+                  OPENCV_OPENCL_DEVICE='disabled')  # no OpenCL in any worker (with cv2.ocl.setUseOpenCL(False))
 import argparse  # noqa: E402
 import contextlib  # noqa: E402
 import csv  # noqa: E402
@@ -201,10 +200,10 @@ class Infer:
 # -------------------------------------------------------------------------------------------------- CPU input preparation
 def hc_box(frame):
     """HC face box (rPPG-Toolbox face_detection, larger box 1.5) with OpenCV restricted to 1 thread during the detection
-    (11-14, brief 02 6.54 나 4): with several threads the Haar cascade may return its detections in a different order, and
+    (11-14): with several threads the Haar cascade may return its detections in a different order, and
     when two detections share the largest width the toolbox keeps the first (MCD-dev 1298_after: 1 of 100 repeats with 16
     threads picked the other face). One thread fixes the order; the detections themselves do not change.
-    6.70 가: OpenCL is switched off (cv2.ocl.setUseOpenCL(False); OPENCV_OPENCL_DEVICE=disabled) and the state during the
+    OpenCL is switched off (cv2.ocl.setUseOpenCL(False); OPENCV_OPENCL_DEVICE=disabled) and the state during the
     detection is kept in FACE_STATE (worker pid, OpenCL in use, OpenCV threads), written per recording to recordings.csv."""
     import cv2
     cv2.ocl.setUseOpenCL(False)
@@ -558,7 +557,7 @@ def main():
         used = [m for m in models if m['status'] == 'used']
     print('outputs', len(models), 'used', len(used), 'defective', len(models) - len(used), flush=True)
     recs, ooms = run_mmpd(args, used, out, log) if args.dataset == 'MMPD' else run_mcd(args, used, out, log)
-    for m in models:  # brief 02 6.67 다 3: allocator OOMs per checkpoint (load check, loads and forward passes of all workers)
+    for m in models:  # allocator OOMs per checkpoint (load check, loads and forward passes of all workers)
         m['allocator_ooms'] = (probe_ooms.get(m['key'], 0) + ooms.get(m['key'], 0)) if m['status'] == 'used' else ''
     write_csv(out / 'recordings.csv', sorted(recs, key=lambda r: r['recording_id']))
     write_csv(out / 'checkpoints.csv', [{k: v for k, v in m.items() if k not in ('checkpoint', 'run_id', 'md_inference')} for m in models])

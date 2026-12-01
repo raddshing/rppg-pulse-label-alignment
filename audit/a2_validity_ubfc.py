@@ -1,4 +1,4 @@
-"""7.09a (training-data preparation for E1): the 360-window editor validity check of PURE (audit/a2_validity.py), run on
+"""(training-data preparation for E1): the 360-window editor validity check of PURE (audit/a2_validity.py), run on
 UBFC-rPPG. CPU only; no test data.
 
 Same path as audit/a2_validity.py (archived E3R-b, st9e/brange.py) with these UBFC inputs, all read-only from the October
@@ -12,7 +12,7 @@ project and identical to those of the October UBFC gate G-U (src/st31u/gate.py, 
 Views: PhysNet and FactorizePhys (as the PURE check) and RhythmFormer (as the October gate). Modes: (ii) and (ii-pc) of
 audit/editor_pc.py (s = -1, d = 2 frames, as for PURE); the HR readout does not depend on the delay of the injection.
 Writes outputs/2u/validity360_ubfc_readouts.csv, _baselines.csv, _summary.csv (summary as audit/a2_validity_arms_summary.py).
-OPS2_UBFC_NOTCH=target (7.09b 가-4): the notch also covers the target, bands_for(original HAR, target), as in the October
+OPS2_UBFC_NOTCH=target: the notch also covers the target, bands_for(original HAR, target), as in the October
 stage-5 gate (src/st5/editor_gate.py); computed per case, and the calibration uses that notched clip. Output folder 2u_target.
 Default 'source': bands_for(original HAR) (f0 and 2f0), as the pools and the PURE check.
 """
@@ -33,7 +33,7 @@ import pandas as pd  # noqa: E402
 from src.st9e.brange import view_signals, readout_rows, baseline_rows  # noqa: E402
 from src.st9e.masks import face_from_points  # noqa: E402
 
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 OCT = Path(CFG['october_project'])
 REPRO = Path(CFG['python_repro'])
 NOTCH = os.environ.get('OPS2_UBFC_NOTCH', 'source')

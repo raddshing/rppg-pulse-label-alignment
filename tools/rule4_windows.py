@@ -1,4 +1,4 @@
-"""Diagnostic rule 4 (brief 02 6.90 다 1): window HR of the rule-4 waveforms on the windows of the existing UBFC/PURE
+"""Diagnostic rule 4: window HR of the rule-4 waveforms on the windows of the existing UBFC/PURE
 evaluation (main study outputs/st15u_windows.csv, read only: 10 s windows, HAR and L0 layers).
 
 Readout exactly as b1/mcd_windows.py: model frame grid = uniform 30 Hz grid over the endpoint-linear frame times used at
@@ -22,7 +22,7 @@ os.environ['ST9_NAMESPACE'] = 'st9g'
 from src.eval import grid  # noqa: E402
 from src.st11x.pathways import uniform_frame_grid, complete_windows  # noqa: E402
 
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 WINDOWS = Path(CFG['october_project']) / 'outputs' / 'st15u_windows.csv'
 BANDS = {'HAR': (.6, 3.3), 'L0': (.75, 2.5)}
 VIEW = {'st9t_PhysNet': 'PhysNet', 'st30t_FPm': 'FPm'}

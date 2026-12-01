@@ -1,5 +1,5 @@
-"""MCD-rPPG GOP check (CPU; no pixel decoding, no installation). Brief 02 6.45 나 1 (development half, 2026-11-13);
-brief 02 6.82 나: the recording list, the data root and the output path became arguments; the measurement is unchanged.
+"""MCD-rPPG GOP check (CPU; no pixel decoding, no installation). (development half, 2026-11-13);
+the recording list, the data root and the output path became arguments; the measurement is unchanged.
 
 Usage: mcd_gop.py RECORDING_LIST DATA_ROOT OUT_CSV
 Recordings: the MCD-rPPG index (DATA_ROOT/db.csv) rows are first reduced to the recordings of RECORDING_LIST (column

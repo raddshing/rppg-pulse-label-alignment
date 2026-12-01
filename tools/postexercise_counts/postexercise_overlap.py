@@ -1,5 +1,5 @@
-"""OPS2 7.25c 2: overlap of the high-HR windows with post-exercise recordings (stored window lists and dataset metadata only;
-no inference). Definitions in docs/REVIEW7_COUNTS.txt (written before the counts).
+"""Overlap of the high-HR windows with post-exercise recordings (stored window lists and dataset metadata only;
+no inference).
 
 Windows: the confirmatory windows of each test set, from tools/a11/t1_eval.py frames (imported unchanged; the step-(b)
 readouts of the test run restricted to the confirmatory support and each key's valid windows, VIPL-HR primary set): wide band
@@ -25,7 +25,7 @@ import t1_eval as T  # noqa: E402
 
 W = Path(__file__).resolve().parents[2]
 OUT = W / 'outputs' / '725c'
-MMPD = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['mmpd_raw'])  # read only; the 'motion' variable only; 7.25c: machine path, see config/paths.example.json
+MMPD = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['mmpd_raw'])  # read only; the 'motion' variable only; machine path, see config/paths.example.json
 CONF_ARMS = ('(0)', '(i)', '(ii)', '(i-pc)', '(ii-pc)')
 BACKBONES = ('PhysNet', 'RhythmFormer', 'FactorizePhys (matched)')
 SEEDS = (20261131, 20261132, 20261133)

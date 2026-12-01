@@ -1,8 +1,8 @@
-"""OPS2 7.23 4: training manifest of PURE first-pool FactorizePhys (i-M). The labels of tools/a11/t1_labels_v2.py
+"""Training manifest of PURE first-pool FactorizePhys (i-M). The labels of tools/a11/t1_labels_v2.py
 (cache/a11/pools/PURE_first_FPm_iM_manifest.csv) were made from the rows of cache/pools_i/FPm_i_d_all_manifest.csv, whose clip
-files were removed; the clips are those of the 7.04 regeneration fetched from Drive (FPm_i-pc_704regen: cache/pools_i_704/
+files were removed; the clips are those of the regeneration fetched from Drive (FPm_i-pc_704regen: cache/pools_i_704/
 FPm_i_d_all_manifest.csv; every item's model-input and label SHA-256 equal to the first pool). Only ops2_view_path is taken
-from the 7.04 manifest (same chunk and augmentation index). Writes cache/a11/pools/PURE_first_FPm_iM_train_manifest.csv."""
+from the manifest (same chunk and augmentation index). Writes cache/a11/pools/PURE_first_FPm_iM_train_manifest.csv."""
 import csv
 import sys
 from pathlib import Path

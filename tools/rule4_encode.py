@@ -1,4 +1,4 @@
-"""Diagnostic rule 4 (docs/STAGE5_DEV_DIAGNOSTICS.md; brief 02 6.89 다 2): re-encoding of UBFC-rPPG and PURE 09-10.
+"""Diagnostic rule 4 (the development diagnostics): re-encoding of UBFC-rPPG and PURE 09-10.
 
 Recordings: the 54 of the existing UBFC/PURE evaluation list (main study outputs/st15u_recordings.csv, read only):
 UBFC-rPPG DATASET_2 subject* (42; vid.avi, raw bgr24) and PURE subjects 09 and 10 (12; PNG frames, names in time order).
@@ -26,7 +26,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 WORK = Path(__file__).resolve().parents[1]
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 FFMPEG = CFG['ffmpeg']
 UBFC = Path(CFG['ubfc2_raw'])
 PURE = Path(CFG['pure_raw'])

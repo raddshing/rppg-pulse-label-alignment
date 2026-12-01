@@ -1,4 +1,4 @@
-"""OPS2 7.20 2: the (i) phase-error measure of the A10 design table, |wrap(2 pi (tau - d)(r - 1) / T0)|, T0 = 1800 / h0,
+"""The (i) phase-error measure of the A10 design table, |wrap(2 pi (tau - d)(r - 1) / T0)|, T0 = 1800 / h0,
 r = h* / h0, on the first PURE pool (manifests only): the (i-pc) items of cache/pools_i/<backbone>_i_d_all_manifest.csv
 (target HR, reference HR, tau_rec of the recording, d = 2 frames), PhysNet list (2,972 items) and RhythmFormer list
 (2,384 items, the same items and targets as FactorizePhys). Mean and median, all items and by target interval.

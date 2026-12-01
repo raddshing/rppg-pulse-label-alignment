@@ -1,4 +1,4 @@
-"""Unchanged instruction02B strict-support time mapping and test rounding."""
+"""Unchanged strict-support time mapping and test rounding."""
 from src.st9e.generator import *
 
 def shifted_start(requested,length,n,scale,tau):

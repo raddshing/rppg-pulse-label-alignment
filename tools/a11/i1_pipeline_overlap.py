@@ -1,4 +1,4 @@
-"""OPS2 7.23b 2 / A11 9e: recordings on which the released rPPG-Toolbox PhysNet weights (our UBFC-rPPG path, stored waveforms of
+"""Recordings on which the released rPPG-Toolbox PhysNet weights (our UBFC-rPPG path, stored waveforms of
 tools/a11/i1_toolbox.py) err by more than 3 bpm at recording level, against those of our PhysNet (0) seeds (stored rule-4
 waveforms); counts only, no recording IDs; recording HR as tools/a11/i1_pipeline_check.py. Writes outputs/723/B/i1_pipeline_overlap.csv."""
 import csv
@@ -10,12 +10,12 @@ import numpy as np
 
 W = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(W / 'vendor' / 'st8_6ebbc9cd'))
-sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # 7.23f: machine path, see config/paths.example.json
+sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # machine path, see config/paths.example.json
 os.environ.setdefault('ST9_NAMESPACE', 'st9g')
 from evaluation.post_process import calculate_metric_per_video  # noqa: E402
 from src.st9g.preprocess import diff_normalize_label  # noqa: E402
 
-RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+RAW = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
 OUT = W / 'outputs' / '723' / 'B' / 'i1_pipeline_overlap.csv'
 
 

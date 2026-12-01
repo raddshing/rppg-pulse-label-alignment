@@ -1,4 +1,4 @@
-"""Brief 02 7.02 다: HR of the labels actually presented in training (training data only, no model).
+"""HR of the labels actually presented in training (training data only, no model).
 
 Items: per backbone, the original chunks and the pool items of every trained arm, built as the trainer builds them
 (train/train_pc.py setup + manifest merge; the (i) and (ii) arms use the archived pools of their October runs).

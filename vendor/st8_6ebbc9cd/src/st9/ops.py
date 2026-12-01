@@ -1,4 +1,4 @@
-"""OPS2 replacement for the original src/st9/ops.py (commit 6ebbc9cd).
+"""Replacement for the original src/st9/ops.py (commit 6ebbc9cd).
 
 Only paths, logging and guard plumbing are replaced so that nothing is written
 into the main project. Numeric constants (GRID, BANDS) and the environment
@@ -52,7 +52,7 @@ def rows(path):
 
 
 def source_hash(path):
-    # Original verified against a frozen manifest; OPS2 records the hash instead.
+    # Original verified against a frozen manifest; records the hash instead.
     return sha(ROOT / path)
 
 

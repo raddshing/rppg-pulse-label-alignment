@@ -1,13 +1,13 @@
-"""Brief 02 7.01 다: PURE natural audit statistics with subject clusters (training corpus only; saved audit outputs only).
+"""PURE natural audit statistics with subject clusters (training corpus only; saved audit outputs only).
 
-Inputs: the 59-recording audit table of 6.97 가 (outputs/facts_697/audit_PURE.csv, from outputs/1a/natural_recordings.csv)
+Inputs: the 59-recording audit table of (outputs/facts_697/audit_PURE.csv, from outputs/1a/natural_recordings.csv)
 and the 378 face contexts of 1a (outputs/1a/natural_contexts.csv, signal 'face'). Subject = the two digits before '-'.
 Slopes (OLS, frames): signed maximum lag within -15..+15 (tau) and lag of the |corr| maximum within -30..+30, each against
 the half period 900 / HR frames; recording level (59 rows; HR = median of the context HRs) and context level (378 rows;
-context HR), as in 6.97 가-1.
+context HR).
 Intervals: subject-cluster bootstrap (10 subjects resampled with replacement, all recordings / contexts of a drawn subject
-kept with its multiplicity), B = 10,000, numpy default_rng(20261110); beside it the t interval of 6.97 가-1, the recording
-bootstrap of 6.97 나 (B = 2,000, seed 20261117, copied from outputs/audit_cross/audit_cross_summary.csv) and a recording
+kept with its multiplicity), B = 10,000, numpy default_rng(20261110); beside it the t interval, the recording
+bootstrap of (B = 2,000, seed 20261117, copied from outputs/audit_cross/audit_cross_summary.csv) and a recording
 bootstrap with B = 10,000 and default_rng(20261110). 95% percentile intervals; replicates whose half periods are all equal
 are dropped (counted).
 d and negative recordings by subject subset (01-08, 09-10, all): recordings whose |corr| maximum is negative, and the

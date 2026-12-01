@@ -1,6 +1,6 @@
-"""OPS2 7.19 B4: the UBFC-rPPG 360-window editor check of B02 (audit/a2_validity_ubfc.py, unchanged) with d = 1 frame.
+"""The UBFC-rPPG 360-window editor check (audit/a2_validity_ubfc.py, unchanged) with d = 1 frame.
 
-Everything is that of the f0/2f0 run of B02 (outputs/2u: the same 360 windows of the October G-U sample, PhysNet,
+Everything is that of the f0/2f0 run (outputs/2u: the same 360 windows of the October G-U sample, PhysNet,
 FactorizePhys and RhythmFormer views, notch at f0 and 2f0, POS and CHROM readouts, ED2W-S editor, s = -1); the only change
 is the delay of the (ii-pc) injection, D_FRAMES = 1 instead of 2 (set in every worker before its first window). Mode (ii)
 does not use d; its readouts must equal those of outputs/2u. Reads the raw UBFC-rPPG videos and contact PPG (no stored
@@ -15,7 +15,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 os.environ['OPS2_UBFC_NOTCH'] = 'source'  # f0 and 2f0, as outputs/2u (read at import, also by the spawned workers)
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'audit'))  # 7.21: published in tools/review4/; a2_validity_ubfc.py is in audit/
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'audit'))  # published in tools/reaggregation/; a2_validity_ubfc.py is in audit/
 import a2_validity_ubfc as V  # noqa: E402
 
 D1 = 1

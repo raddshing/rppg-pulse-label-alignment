@@ -1,11 +1,11 @@
-"""OPS2 7.26b 3 (A12 E2): injection modes of the PURE editing 2x2 (design table results/a12/design/pure2x2_bins5.csv), beside the modes of
+"""(A12 E2): injection modes of the PURE editing 2x2 (design table results/a12/design/pure2x2_bins5.csv), beside the modes of
 audit/editor_frac.py (unchanged; every other mode is passed to it).
 
   'a12_M' (ii-M): -g*(t - d - delta), delta = (mu_b / 360) T*
   'a12_D' (ii-D): -g*(t - d - delta), delta = (wrap(phi_lag - mu_b) / 360) T*
 with d = D_FRAMES (2), T* = 1800 / h* frames, phi_lag = wrap(360 (tau + T*/2 - d) / T*) deg (tau = int tau_rec), wrap to
 (-180, 180] deg as tools/a11/t1_design.wrap_deg, and mu_b the circular mean of the (ii-lag) phases of the item's 5-bpm target
-bin (70-140 bpm), read from the 7.26a design table outputs/726a/pure2x2_bins5.csv (SHA-256 fixed below, 14 bins).
+bin (70-140 bpm), read from the design table outputs/726a/pure2x2_bins5.csv (SHA-256 fixed below, 14 bins).
 The fractional delay is read from the same 330-sample target context by linear interpolation, exactly as
 editor_frac.lag_frac_wave (positions arange(300) + 15 - delay). Amplitude A, g0, g*(t - tau), notch, masks, calibration,
 rounding and label are those of the other modes (gen_pool.job).

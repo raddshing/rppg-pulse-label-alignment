@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8b (7.13 1): VIPL-HR by scene (v1-v9): (ii-pc) - (i-simple), C2 = (ii-pc) - (ii) and (ii-lag) - (ii-pc), with
+"""VIPL-HR by scene (v1-v9): (ii-pc) - (i-simple), C2 = (ii-pc) - (ii) and (ii-lag) - (ii-pc), with
 window and subject counts.
 
 Keys: the checkpoints evaluated on VIPL-HR when A9 was committed, arms (ii-pc), (i-simple), (ii), (ii-lag) of the three

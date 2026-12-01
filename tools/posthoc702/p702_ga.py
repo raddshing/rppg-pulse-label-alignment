@@ -1,4 +1,4 @@
-"""Brief 02 7.02 가: hit rates, half-HR rates and bin-balanced MAE on the test sets (post hoc; saved test step (c) outputs only).
+"""Hit rates, half-HR rates and bin-balanced MAE on the test sets (post hoc; saved test step (c) outputs only).
 
 Windows: the test step (c) primary analysis (eval5/stage3_analyze.py, unchanged): wide band (HAR), primary variant,
 MMPD-B Q* windows (high = reference HR >= 100), MCD-rPPG test half draft-rule windows (high = agreement and >= 100,

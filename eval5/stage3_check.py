@@ -1,4 +1,4 @@
-"""Step (b) of the Stage-5 evaluation, between stage 2 and the analysis (ACCESS_OPS2_BRIEF_02 6.48 마 3-4, 6.46 가 4, 8):
+"""Step (b) of the Stage-5 evaluation, between stage 2 and the analysis:
 hashes, validity (automatic defect marks, window support) and the comparison of the original arms' MMPD HR readouts with the
 stored October MMPD predictions. Nothing else is computed here (line fractions, background-bin shares etc. are step (c)).
 
@@ -13,21 +13,21 @@ confirmatory manifests. Per dataset:
   3. automatic defects (until this step only): manifest hash mismatch, load failure (stage-2 checkpoints.csv), and an output
      that is not valid on more than half of the dataset's population windows. A defective key is excluded from the analyses
      that use it, with the reason; nothing is retrained. --exclude KEY=REASON adds a recorded exclusion (defective-checkpoint
-     path, 6.46 가 8).
+     path).
   4. window support: confirmatory = windows valid for every non-defective confirmatory primary key (PhysNet/RhythmFormer 'std',
      FactorizePhys 'fsam-on'; the 45 manifest checkpoints); exploratory keys and sensitivity variants (FSAM off, batch 1,
-     blur) = the confirmatory support intersected with the key's own valid windows (6.48 마 2). Removed counts are written.
+     blur) = the confirmatory support intersected with the key's own valid windows. Removed counts are written.
   5. MMPD: HR readout of the original arms (0), (i), (ii) against the stored October predictions (--october-mmpd: CSV with
      backbone, arm, seed, window_id, layer, predicted_HR).
-     MCD-rPPG (brief 02 6.67 다 5, technical): the same comparison against the October predictions of the MCD-rPPG half
+     MCD-rPPG (technical): the same comparison against the October predictions of the MCD-rPPG half
      (--october-mcd, same CSV columns). Both datasets: every window whose two readouts differ (unequal finite values, or finite
      on one side only) is listed in october_differences.csv; tools/rerun_differing.py re-runs the guarded inference of the MCD
      recordings concerned and compares its predictions byte for byte with these stage-2 predictions.
-     1% rule (6.70 다, both datasets): if, for any checkpoint, the windows with a different readout are more than 1% of
+     1% rule (both datasets): if, for any checkpoint, the windows with a different readout are more than 1% of
      that checkpoint's compared windows, october_stop.json is written and the check ends with exit code 3 after writing all
      its outputs; step (c) does not start until the cause has been found and reported (eval5/drive/step.sh: a release
-     note october_stop_release.txt beside it, written by OPS2 only after the cause report has been sent and the command has
-     instructed to proceed, with the instruction number, its time and a summary of the cause; 6.71 나).
+     note october_stop_release.txt beside it, written only after the cause report has been sent and the command has
+     instructed to proceed, with the instruction number, its time and a summary of the cause).
 Outputs (--out/<dataset>/): readouts.csv.gz (key, window_id, layer, predicted_HR, valid), defects.csv, support.csv (per
 population, layer, set: windows and the confirmatory support), support_removed.csv (per key: windows removed),
 october_comparison.csv and october_differences.csv (with --october-mmpd / --october-mcd), check_hashes.txt, run.json.

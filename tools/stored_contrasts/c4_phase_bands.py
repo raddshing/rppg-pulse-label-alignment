@@ -1,12 +1,12 @@
-"""OPS2 7.22 C.4 (manifests only; post hoc, no tiers): band-matched f* phase error of the time-resampling arm (i) and of the
+"""(manifests only; post hoc, no tiers): band-matched f* phase error of the time-resampling arm (i) and of the
 edit arms (ii)/(ii-lag), each against its aligned arm, on targets 100-120, 120-140 and 100-140 bpm.
 
   (i) vs (i-pc):          phi = wrap(2 pi (tau - d)(h* - h0) / 1800)                     (A10 formula)
-  (ii), (ii-lag) vs (ii-pc): phi = wrap(2 pi (h*/60)(tau + T*/2 - d) / 30), T* = 1800 / h*  (A9 E7 / 7.15 formula; (ii) and
+  (ii), (ii-lag) vs (ii-pc): phi = wrap(2 pi (h*/60)(tau + T*/2 - d) / 30), T* = 1800 / h* (A9 E7 / formula; (ii) and
                            (ii-lag) have the same fundamental phase error)
 PURE: tau = pool tau of the recording (audit/a1_common.tau_table), d = 2; items: first pool (i) (cache/pools_i/<b>_i_d_all_
 manifest.csv) and the first (ii-pc) pool (cache/pools/<b>_polarity_explicit_all_manifest.csv; the items of (ii), (ii-lag)).
-E1: the A9 item 1 plans cache/ubfc709/plan/<b>_items.csv (one plan for families (i) and (ii)), tau_rec, d = 1.
+E1: the plans cache/ubfc709/plan/<b>_items.csv (one plan for families (i) and (ii)), tau_rec, d = 1.
 B1: cache/b1_719/pools/<b>_i-pc_all_manifest.csv (U-low), tau_rec, d = 1.
 Lists: PhysNet; RhythmFormer/FactorizePhys (items equal on both backbones; checked).
 Per cell: items, mean |phi|, median |phi|, resultant length R and circular mean of the signed phi.

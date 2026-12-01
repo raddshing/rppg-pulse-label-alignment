@@ -1,4 +1,4 @@
-"""Recording-level scores in the benchmark convention (ACCESS_OPS2_BRIEF_02 6.46 가 7, 6.54 다): one HR per recording from
+"""Recording-level scores in the benchmark convention: one HR per recording from
 the whole predicted waveform and the whole contact signal, narrow band 0.75-2.5 Hz; MAE, RMSE and Pearson r over recordings
 per key, the MAE of the recordings with reference HR >= 100 bpm, and per arm the seed mean and sample SD. Descriptive.
 

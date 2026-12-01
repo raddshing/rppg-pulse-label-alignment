@@ -1,4 +1,4 @@
-"""Original UBFC-rPPG frame pipe (7.09a, UBFC editor validity check).
+"""Original UBFC-rPPG frame pipe (UBFC editor validity check).
 
 The body is that of the October src/st9s/video_reader.py (commit 237e07107^, used by the October UBFC gate G-U), run in
 the same frozen decoding environment (OpenCV 4.5.2, repro interpreter); only the allowed source root is fixed here
@@ -10,7 +10,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 allowed = Path(CFG['ubfc2_raw']).resolve()
 output = sys.stdout.buffer
 for line in sys.stdin.buffer:

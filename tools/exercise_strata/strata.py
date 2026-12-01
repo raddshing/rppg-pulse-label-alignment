@@ -1,7 +1,7 @@
-"""OPS2 7.25e: C1, C2 and (ii-lag) - (ii-pc) within the recordings before and after exercise (stored test outputs only; no
-inference, no training). Definitions in docs/REVIEW8_STRATA.txt (written before any stratified value).
+"""C1, C2 and (ii-lag) - (ii-pc) within the recordings before and after exercise (stored test outputs only; no
+inference, no training).
 
-Windows: the confirmatory windows of 7.25c (tools/review7/postexercise_overlap.py, imported unchanged; frames of
+Windows: the confirmatory windows of (tools/postexercise_counts/postexercise_overlap.py, imported unchanged; frames of
 tools/a11/t1_eval.py): MCD-rPPG test half 1,474 (616 high-HR), VIPL-HR primary set 2,657 (213), HAR. Each contrast on the
 windows valid for every key of both arms inside the step-(b) support (eval5/stage3_analyze.py pair_windows, unchanged),
 then divided by stratum: MCD-rPPG session state before / after; VIPL-HR scene v7 / other.
@@ -10,7 +10,7 @@ Contrasts C1 = (ii-pc) - (0), C2 = (ii-pc) - (ii), (ii-lag) - (ii-pc); high-HR M
 Intervals: b1/boot.py contrast_ci (crossed subject x seed bootstrap, B = 10,000, default_rng(20261110), 95% percentile)
 within the stratum; differences between strata C1(after) - C1(before), C1(v7) - C1(other) in the same replicate, subjects
 drawn from the union of the two strata (the form of tools/analysis_704.py diff4, with m1).
-Checks before writing: the high-HR windows and subjects of each stratum equal 7.25c; the set 'high' equals reference HR >= 100;
+Checks before writing: the high-HR windows and subjects of each stratum equal; the set 'high' equals reference HR >= 100;
 C1 and C2 pair on the confirmatory windows; the same computation on both strata together reproduces the stored full-set rows
 (results/test_run/MCD-test/{confirmatory,secondary}.csv, results/vipl/primary_c1/confirmatory.csv,
 results/vipl/secondary_checkpoints_c2/secondary_checkpoints.csv) to 1e-9. Any failure stops before writing.
@@ -28,8 +28,8 @@ from pathlib import Path  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'review7'))
-import postexercise_overlap as PO  # noqa: E402  (7.25c, unchanged)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'postexercise_counts'))
+import postexercise_overlap as PO  # noqa: E402 (unchanged)
 
 T = PO.T
 W = PO.W
@@ -201,7 +201,7 @@ def main():
             print(ds, bb, 'done', flush=True)
 
     counts, rows, inter = pd.DataFrame(counts), pd.DataFrame(rows), pd.DataFrame(inter)
-    # reporting rules 1 and 2 (docs/REVIEW8_STRATA.txt)
+    # reporting rules 1 and 2
     before = counts[(counts.dataset == 'MCD-rPPG test') & (counts.stratum == 'before')].iloc[0]
     est, notest, above = [], [], []
     c1 = rows[(rows.dataset == 'MCD-rPPG test') & rows.stratum.eq('before') & rows.contrast_name.eq('C1') & rows.metric.eq('MAE_high')]

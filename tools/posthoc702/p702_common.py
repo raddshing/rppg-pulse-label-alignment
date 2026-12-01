@@ -1,6 +1,6 @@
-"""Brief 02 7.02: post-hoc analyses 2 on existing outputs only (no training, no inference, no re-inference; CPU, one thread).
+"""Post-hoc analyses 2 on existing outputs only (no training, no inference, no re-inference; CPU, one thread).
 
-Same rules and loaders as 7.01 (tools/posthoc701/p701_common.py, imported unchanged): test data are the saved stage-2
+Same rules and loaders as (tools/posthoc701/p701_common.py, imported unchanged): test data are the saved stage-2
 predictions, step-(b) readouts and stage-1 references of the test run step (c) (cache/test); windows, validity, support,
 populations and the crossed subject x seed bootstrap (b1/boot.py: B = 10,000, draws default_rng(20261110) on the numeric
 subject order) are those of eval5/stage3_analyze.py. Outputs go to outputs/posthoc702/<part>/.

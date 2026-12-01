@@ -1,4 +1,4 @@
-"""Brief 02 6.10: label lag of the (i) time-resampling items, 1a step-3 method (CPU only, no training).
+"""Label lag of the (i) time-resampling items, 1a step-3 method (CPU only, no training).
 
 For each of the 120 1a sample chunks/targets, the matching PhysNet (i) pool item is regenerated along the
 archived pool path (6ebbc9cd src/st9g/pool_worker.py, arm 'i'); the lag/sign between the video pulsation and

@@ -3,27 +3,27 @@
 The step loop is the archived one (st9t/worker.py, st12c/rhythm_train_worker_v2.py and
 st30t/pooled_train.py share it): same initialize/step backends, same FixedBatches stream
 (2 originals + 2 pool items, default_rng([seed,0]) / ([seed,1])), same epochs and steps,
-last-epoch checkpoint only. Only output locations differ (OPS2 workspace).
+last-epoch checkpoint only. Only output locations differ (workspace).
 Usage: train_pc.py BACKBONE SEED POOL_MANIFEST OUT_DIR [MAX_STEPS]
   POOL_MANIFEST rows carry the original pool row plus ops2_view_path/ops2_rawlabel_path
-  (uint8 storage, brief 02 section 6.1; model preprocessing at load time in train/u8_store.py),
+  (uint8 storage,; model preprocessing at load time in train/u8_store.py),
   or 'ORIGINAL' to train on the original stored (ii) pool for the harness check.
-  OPS2_ARM=i (brief 02 6.12): the paired (i) run's pool, stream arm and order instead of (ii)
+  OPS2_ARM=i: the paired (i) run's pool, stream arm and order instead of (ii)
   (PhysNet st9t arm i, RhythmFormer st13x arm i, matched FactorizePhys st30t FPm_A PURE arm i);
   (i-pc) PhysNet/RhythmFormer rows add ops2_label_path (new label file, stored (i) input read as is),
   matched FactorizePhys rows add ops2_view_path/ops2_rawlabel_path (uint8 storage). Default OPS2_ARM=ii.
-  OPS2_LOSS=rf_author (brief 02 6.19 C / 6.29, PhysNet only): loss swap. The RhythmFormer author loss
+  OPS2_LOSS=rf_author (PhysNet only): loss swap. The RhythmFormer author loss
   (src/st12c/rhythm_loss_author.RhythmFormer_Loss: 0.2 x negative Pearson + 1.0 x frequency cross-entropy + 1.0 x HR
   distribution KL, Fs 30, computed per sample and averaged over the batch as in the archived RhythmFormer step) replaces
   PhysNet's negative Pearson. diff_flag = 1 because PhysNet labels are DiffNormalized (the toolbox RhythmFormer trainer
   sets diff_flag from the label type). Everything else is the PhysNet (ii) run: model, initial weights, optimizer,
   scheduler, batch stream, the PhysNet step's batch standardization of label and prediction, epochs and steps.
-  OPS2_LR_FACTOR=f (brief 02 6.67 마, diagnostic rule 6, replicate runs): the configured learning rate (the maximum of the
+  OPS2_LR_FACTOR=f (diagnostic rule 6, replicate runs): the configured learning rate (the maximum of the
   OneCycle schedule; also the optimizer's initial argument) is multiplied by f, e.g. 1.000001. Unset: unchanged.
   Applied after setup(), so every other setting, the initial-weight digest check, pool, order and stream stay as they are.
 """
 import os  # noqa: E402  (first: thread settings must precede numpy/torch/cv2 imports; children inherit)
-# brief 02 6.14/6.16: OPS2_THREADS=one (default) fixes BLAS/OpenMP to 1 thread; OPS2_THREADS=default states the
+# OPS2_THREADS=one (default) fixes BLAS/OpenMP to 1 thread; OPS2_THREADS=default states the
 # library defaults of the earlier unrestricted runs on this 16-CPU server explicitly (OpenMP 8, OpenBLAS 16,
 # MKL 8). OpenCV (pthreads) keeps its unrestricted default of 16 threads in both modes, also under CPU affinity.
 os.environ.update({'one': dict(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1'),
@@ -110,7 +110,7 @@ def main():
     config, original, pool, key, init_file, arm = setup(backbone)
     lr_factor = os.environ.get('OPS2_LR_FACTOR', '')
     lr_configured = float(config['learning_rate'])
-    if lr_factor:  # brief 02 6.67 마: replicate runs (diagnostic rule 6)
+    if lr_factor:  # replicate runs (diagnostic rule 6)
         config = dict(config, learning_rate=lr_configured * float(lr_factor))
     total = int(config['epochs']) * int(config['steps_per_epoch'])
     max_steps = int(sys.argv[5]) if len(sys.argv) > 5 else total
@@ -118,11 +118,11 @@ def main():
         new = {(r['chunk_id'], r['augmentation_index']): r for r in rows(pool_manifest)}
         partial = os.environ.get('OPS2_PARTIAL_POOL') == '1'  # equivalence check: only drawn items exist
         assert partial or len(new) == len(pool), 'complete pool required for training'
-        # stats: 6.6; label: 6.12; view_offset: (i-pc-g80) chunk-only views (train/u8_store.py item_input), '' elsewhere
+        # view_offset: (i-pc-g80) chunk-only views (train/u8_store.py item_input), '' elsewhere
         keys = ('ops2_view_path', 'ops2_rawlabel_path', 'ops2_stats_path', 'ops2_label_path', 'ops2_view_offset')
         pool = [dict(r, **{k: new[(r['chunk_id'], r['augmentation_index'])].get(k, '') for k in keys})
                 if (r['chunk_id'], r['augmentation_index']) in new else r for r in pool]
-        # brief 02 6.43 라: label arms with a changed target carry it in target_HR (target_HR_original = the pool's);
+        # label arms with a changed target carry it in target_HR (target_HR_original = the pool's);
         # it is used only for the exposure record (labels come from the item files)
         pool = [dict(r, target_HR=new[(r['chunk_id'], r['augmentation_index'])]['target_HR'])
                 if new.get((r['chunk_id'], r['augmentation_index']), {}).get('target_HR_original') not in (None, '') else r

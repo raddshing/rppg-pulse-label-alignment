@@ -1,4 +1,4 @@
-"""S4-1a contact-only audit and the single private PI review assignment."""
+"""S4-1a contact-only audit and the single private review assignment."""
 from src.st4.base import *
 from src.st4.signals import common_hr, reference_estimators, classify
 import hashlib  # public version: window IDs as SHA-256

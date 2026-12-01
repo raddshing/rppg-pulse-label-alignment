@@ -1,4 +1,4 @@
-"""Brief 02 6.43 라 / 6.44 나: label and processing arms built on the (ii-pc) generator (train/gen_pool.py), one pass per run.
+"""Label and processing arms built on the (ii-pc) generator (train/gen_pool.py), one pass per run.
 
 Everything is the (ii-pc) item of train/gen_pool.py (polarity_explicit: injection -g*(t - d), d = +2; same chunk, notch,
 face masks, v, calibration, PhysNet/FPm view, uint8 storage, rounding generator [SEED, rounding_h], label rule) except:

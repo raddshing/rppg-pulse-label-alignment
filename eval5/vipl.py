@@ -1,9 +1,9 @@
-"""Registered evaluation on VIPL-HR (amendment A7): stages (a) and (b).
+"""Evaluation on VIPL-HR: stages (a) and (b).
 
 The evaluation code of commit 19ecf5d is imported unchanged (eval5/stage2_predict.py: inference server, model list,
 manifest and checkpoint checks, allocator-OOM guard, per-recording inference; vendor src/st11x and src/st4/src/st3:
 30-Hz time axis, reference readout, reference estimators, defect map, Q* membership, bootstrap indices). This file only
-adds what VIPL-HR needs (A7 items 1-6):
+adds what VIPL-HR needs:
   - reading: the 14 original zips are read in memory; a video is passed to the decoder of the test run (OpenCV
     VideoCapture, FFmpeg) through a file in a memory file system (tmpfs), removed right after decoding; nothing is
     unpacked to disk.
@@ -13,14 +13,14 @@ adds what VIPL-HR needs (A7 items 1-6):
     linear interpolation in time onto the 30-Hz grid from the frame times (no extrapolation), then DiffNormalized 128
     (PhysNet) / Raw 160 (FactorizePhys) / Standardized 160 (RhythmFormer). If the HC detector finds no face in the first
     frame, the box is the whole frame (the toolbox's own fallback box is not used; other data paths are unchanged).
-  - windows (item 4): the first five non-overlapping 10-s windows (300 samples of the 30-Hz grid from the first frame)
+  - windows: the first five non-overlapping 10-s windows (300 samples of the 30-Hz grid from the first frame)
     inside both the video and the BVP record; exclusions: video not decodable, time.txt not one line per frame, frame
     times not strictly increasing, no complete window, source2 duration difference > 2 s; flag: an interval > 200 ms
     between consecutive original frames inside the window (primary analysis excludes, sensitivity keeps).
-  - reference (items 5, 6): BVP (wave.csv) placed on the 30-Hz axis from the first frame at rate fs (scipy resample_poly,
+  - reference: BVP (wave.csv) placed on the 30-Hz axis from the first frame at rate fs (scipy resample_poly,
     st11x.pathways.reference_30hz), window readout common_hr (HAR, L0), reference estimators and classification
     (src/st4/signals.py), defect map d1-d4 (src/st3/c4.py, exactly as the MMPD-B stage-1 path), verified = Q*_HAR;
-    gt_HR mean over the window (rows taken as one per second from the first frame). The BVP rate rule of item 6.
+    gt_HR mean over the window (rows taken as one per second from the first frame). The BVP rate rule.
 Public version: the study opened real VIPL-HR data only after its registration entry was committed on the remote
 repository (a check like the seal check of the test run); that check is removed. Synthetic test data are in a folder
 marked SYNTHETIC_VIPL_TEST.
@@ -153,7 +153,7 @@ def video_file(rec):
 
 def face_box(rgb):
     """HC box of the test path (stage2_predict.hc_box: toolbox face_detection, larger box 1.5, one OpenCV thread, OpenCL
-    off). If the same detector finds no face, the box is the whole frame (A7 item 3)."""
+    off). If the same detector finds no face, the box is the whole frame."""
     import cv2
     cv2.ocl.setUseOpenCL(False)
     n = cv2.getNumThreads()

@@ -1,4 +1,4 @@
-"""OPS2 7.23 (A11 items 6-8 and 10; T-1): evaluation of the T-1 groups T1_PhysNet, T1_FPm and T1_RhythmFormer, run only after
+"""(T-1): evaluation of the T-1 groups T1_PhysNet, T1_FPm and T1_RhythmFormer, run only after
 the SHA-256 lists of their prediction files are committed. The A9/A10 evaluation code is imported unchanged
 (tools/a9_eval/a9_e2e3.py: VIPL-HR readouts of eval5/vipl_c.py and the VIPL-HR frame; tools/analysis_704b.py: step (b) of the
 test run, loading, execute; tools/analysis_704.py job_arm / job_contrast / job_interaction: M1-M3 of the test run and the
@@ -9,20 +9,20 @@ Checkpoints (seeds paired by index; six seeds 20261131-33 and 20261148-50, three
 enters):
   UBFC-rPPG (U-low): (i-R-b1low), (i-M-b1low) (A11, cache/infer723/T1_<b>), (i-pc-b1low) (seeds 20261131-33 from A10,
     cache/infer720/B1_<b>; 20261148-50 from A11);
-  PURE: (i), (i-pc) (confirmatory seeds 20261131-33 and second-pool seeds 20261148-50 of A6 item 3, stored predictions of the
+  PURE: (i), (i-pc) (confirmatory seeds 20261131-33 and second-pool seeds 20261148-50, stored predictions of the
     test run and of A6/A9), (i-M) (A11).
-Contrasts (item 7, the A - B of each):
+Contrasts (the A - B of each):
   a/b UBFC-rPPG: (i-R)-(i-pc), (i-M)-(i-pc), (i-R)-(i-M);  PURE: (i-M)-(i-pc), (i)-(i-M), and (i)-(i-pc) (= -C3, beside them);
   c   between corpora (job_interaction: the two differences and their difference within each bootstrap replicate, on the
       same resampled test subjects and seeds, windows valid for every key of the four arms):
       [(i-R)-(i-pc)]UBFC - [(i)-(i-pc)]PURE and [(i-M)-(i-pc)]UBFC - [(i-M)-(i-pc)]PURE.
-Descriptions (item 8a-g, fixed texts) per backbone and test set from the 95% intervals; (i-R)-(i-pc) classes for PhysNet and
-FactorizePhys with the half-PURE-cost margins of item 8c; summary sentences of items 8d-8g.
-The output phase of item 7e (command phase): per test set, contrast and band (100-120, 120-140 bpm), the windows of reference
+Descriptions (fixed texts) per backbone and test set from the 95% intervals; (i-R)-(i-pc) classes for PhysNet and
+FactorizePhys with the half-PURE-cost margins; summary sentences.
+The output phase of (command phase): per test set, contrast and band (100-120, 120-140 bpm), the windows of reference
 HR 100-140 bpm that both runs (same seed) read within 3.515625 bpm; the stored waveform of each run in the window, prepared as
-for the readout (grid._prepare, HAR), mean removed, Hann window, DFT at the reference frequency (as item 4d); the phase of the
+for the readout (grid._prepare, HAR), mean removed, Hann window, DFT at the reference frequency (as); the phase of the
 first run relative to the second; circular mean and resultant length over windows and seed pairs, beside the circular mean
-of the imposed phase error of the training items (cache/a11/plan, targets in the band) and the item 8h description.
+of the imposed phase error of the training items (cache/a11/plan, targets in the band) and the description.
 Commands (main environment): vipl_readouts GROUP | test_check GROUP | analyze GROUP | phase GROUP | summary
 Outputs: outputs/723/A/t1_eval/<GROUP>/{arms,contrasts,interactions,descriptions}.csv and outputs/723/A/t1_eval/summary/;
 server-only readouts and step (b) outputs in cache/a11/t1_eval/<GROUP>/ (new folders).
@@ -220,7 +220,7 @@ def cmd_summary():
     print(pd.DataFrame(classes).to_string(), flush=True)
 
 
-# ------------------------------------------------------------------------------------------------ output phase (item 7e)
+# ------------------------------------------------------------------------------------------------ output phase
 PHASE_PAIRS = [('(i-R)-(i-pc) UBFC', 'UBFC-rPPG', UR, UP, 'iR'), ('(i-M)-(i-pc) UBFC', 'UBFC-rPPG', UM, UP, 'iM'),
                ('(i)-(i-pc) PURE', 'PURE', PI, PP, 'i'), ('(i-M)-(i-pc) PURE', 'PURE', PM, PP, 'iM')]
 BANDS7E = [('100-120', 100, 120), ('120-140', 120, 140)]
@@ -234,7 +234,7 @@ def circ(deg):
 
 
 def imposed(bb, corpus, kind, seeds):
-    """Phase errors (deg) of the training items of the arm against (i-pc), with their target HR (item 7e, beside)."""
+    """Phase errors (deg) of the training items of the arm against (i-pc), with their target HR (beside)."""
     b = FILEB[bb]
     P = W / 'cache' / 'a11' / 'plan'
     M = W / 'cache' / 'a11' / 'pools'

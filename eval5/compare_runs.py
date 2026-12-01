@@ -1,4 +1,4 @@
-"""Determinism check of stage 2 (ACCESS_OPS2_BRIEF_02 6.46 가 1): the same stage-2 command run twice; every prediction file
+"""Determinism check of stage 2: the same stage-2 command run twice; every prediction file
 of the second run is compared with the file of the same output key and recording of the first run.
 
 Per output key: files compared, files byte-identical, largest absolute difference of the predictions, and, when a file

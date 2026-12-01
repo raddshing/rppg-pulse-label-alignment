@@ -1,4 +1,4 @@
-"""OPS2 7.23 5.3 (a): the published rPPG-Toolbox PURE-trained PhysNet weights through our UBFC-rPPG evaluation path, and the
+"""The published rPPG-Toolbox PURE-trained PhysNet weights through our UBFC-rPPG evaluation path, and the
 recording-level MAE beside that of our PhysNet (0). No training.
 
 Source: ubicomplab/rPPG-Toolbox, commit b7500b848f84ad7f86e277b4612563b69f4f88f9 (the commit of the main project's
@@ -7,7 +7,7 @@ final_model_release/PURE_PhysNet_DiffNormalized.pth, configs/infer_configs/PURE_
 checked out. No toolbox code is run; the model is the vendored toolbox PhysNet of our inference server.
 Commands (repro environment for convert, main for infer and mae):
   convert  torch.load(weights_only=True) of the state dict; the same tensors are wrapped as our inference server reads
-           checkpoints (audit/infer_server.py, A4 hash list, unchanged: keys model, epoch, run_id) and saved to
+           checkpoints (audit/infer_server.py, hash list, unchanged: keys model, epoch, run_id) and saved to
            cache/a11/i1_toolbox/toolbox_PURE_PhysNet.pth (server only). The toolbox configuration asks for the input of our
            PhysNet view (DiffNormalized, chunk 128, HC face box 1.5 on the first frame, no dynamic detection, 72 x 72),
            so nothing else changes.
@@ -45,7 +45,7 @@ def infer():
     os.environ['OPS2_RULE4_COND'] = 'distributed'
     sys.path.insert(0, str(W / 'tools'))
     import rule4_infer as R  # noqa: E402  (sets OPS2_MCD_CACHE to the rule-4 folder at import)
-    # 7.23 incident: the first run set the folder before this import, so rule4_infer's import redirected the workers to
+    # incident: the first run set the folder before this import, so rule4_infer's import redirected the workers to
     # cache/rule4/waveforms/distributed; the folder is set after the import, and every worker checks it before any job.
     os.environ['OPS2_MCD_CACHE'] = str(D / 'waveforms' / 'distributed')
     import time
@@ -83,13 +83,13 @@ def mae():
     import numpy as np
     V = W / 'vendor' / 'st8_6ebbc9cd'
     sys.path.insert(0, str(V))
-    sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # read only (evaluation/post_process.py); 7.23f: machine path, see config/paths.example.json
+    sys.path.insert(0, str(Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['october_project']) / 'third_party' / 'rPPG-Toolbox'))  # read only (evaluation/post_process.py); machine path, see config/paths.example.json
     os.environ.setdefault('ST9_NAMESPACE', 'st9g')
     from evaluation.post_process import calculate_metric_per_video
     from src.st9g.preprocess import diff_normalize_label
     out = W / 'outputs' / '723' / 'B' / 'i1_toolbox_check.csv'
     assert not out.exists()
-    raw = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # 7.23f: machine path, see config/paths.example.json
+    raw = Path(__import__('json').loads((W / 'config' / 'paths.json').read_text())['ubfc2_raw'])  # machine path, see config/paths.example.json
     rids = sorted(os.listdir(raw), key=lambda x: int(x[7:]))
     r4 = W / 'cache' / 'rule4' / 'waveforms' / 'distributed' / 'rule4'
     tb = D / 'waveforms' / 'distributed' / 'rule4'

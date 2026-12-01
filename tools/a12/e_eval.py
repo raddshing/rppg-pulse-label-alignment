@@ -1,4 +1,4 @@
-"""OPS2 7.26b 5 (A12): evaluation of E1 (U-low (i-D), PhysNet and FactorizePhys) and E2 (PURE editing 2x2, FactorizePhys),
+"""(A12): evaluation of E1 (U-low (i-D), PhysNet and FactorizePhys) and E2 (PURE editing 2x2, FactorizePhys),
 run only after the SHA-256 lists of the A12 prediction files are committed. The A11 T-1 evaluation code is reused unchanged
 (tools/a11/t1_eval.py frames; tools/a9_eval/a9_e2e3.py VIPL-HR readouts; tools/analysis_704b.py step (b), load, sel, execute;
 tools/analysis_704.py job_arm / job_contrast / job_interaction: M1-M3 of the test run and the high-HR hit rate; crossed subject x
@@ -8,7 +8,7 @@ seed bootstrap of b1/boot.py, B = 10,000, default_rng(20261110), seeds paired by
 Arms (checkpoints):
   E1 UBFC-rPPG U-low: (i-pc-b1low) (A10 seeds 20261131-33, A11 20261148-50), (i-R-b1low), (i-M-b1low) (A11), (i-D-b1low) (A12).
   E2 PURE first pool, FactorizePhys: (ii-pc) and (ii-lag) = the confirmatory/exploratory first-pool keys of seeds 20261131-33 and
-     the A12 first-pool keys '(ii-pc-p1)', '(ii-lag-p1)' of seeds 20261148-50 (the second-pool keys of A6 item 3 with the same
+     the A12 first-pool keys '(ii-pc-p1)', '(ii-lag-p1)' of seeds 20261148-50 (the second-pool keys of with the same
      arm and seeds are not used); (ii-M), (ii-D) (A12, six seeds).
 Contrasts (windows with a prediction of every checkpoint of both arms, analysis_704.job_contrast):
   E1: (i-D)-(i-pc), (i-M)-(i-pc), (i-R)-(i-pc), (i-R)-(i-D), (i-R)-(i-M);

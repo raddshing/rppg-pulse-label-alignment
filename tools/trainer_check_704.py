@@ -1,10 +1,10 @@
-"""Brief 02 7.04a 다 (A6 item 4): compare the OPS2 retraining of arms (0), (i), (ii) (PhysNet, FactorizePhys) with the
+"""Compare the retraining of arms (0), (i), (ii) (PhysNet, FactorizePhys) with the
 confirmatory checkpoints trained by the October code.
 
-Per run: initial-weight digest (OPS2 result.json vs the October record), order of exposures (October records keep, per
+Per run: initial-weight digest (result.json vs the October record), order of exposures (October records keep, per
 step, the number of originals and pool items and of high-HR items, not the item indices: these counts are compared with
-the OPS2 exposures.csv; the item order itself is 'none' in the October records), per-step loss (OPS2 steps.csv vs the
-October steps.csv: equal steps and largest absolute difference), checkpoint SHA-256 (OPS2 vs checkpoints/manifest.csv,
+the exposures.csv; the item order itself is 'none' in the October records), per-step loss (steps.csv vs the
+October steps.csv: equal steps and largest absolute difference), checkpoint SHA-256 (vs checkpoints/manifest.csv,
 the manifest of the checkpoints compared) and, if they differ, the largest absolute difference of any tensor of the two state dicts.
 Writes outputs/704/trainer_check/{runs,steps_by_epoch}.csv. Usage (repro environment): trainer_check_704.py [SEED]
 """
@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 
 WORK = Path(__file__).resolve().parents[1]
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 OPS1 = Path(CFG['october_project']) / 'reports'  # read-only
 BULK = Path(CFG['october_bulk'])  # read-only October checkpoints
 OUT = WORK / 'outputs' / '704' / 'trainer_check'
@@ -64,7 +64,7 @@ def october_counts(r):
         h = int(r['high_original']) + int(r['high_augmented'])
     elif 'manifest_high' in r:  # FactorizePhys (i), (ii): high items by the manifest target HR
         h = int(r['manifest_high'])
-    else:  # FactorizePhys (0): high_original (reference HR, as the OPS2 count); high_actual is another definition
+    else:  # FactorizePhys (0): high_original (reference HR, as the count); high_actual is another definition
         h = int(r['high_original'])
     return int(o), int(a), h
 

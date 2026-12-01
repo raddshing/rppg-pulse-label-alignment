@@ -1,7 +1,7 @@
-"""OPS2 7.26a 1 (A12 design): U-low (i-D), the dispersion-only arm. Training data only (pool manifests and the A11 T-1 item
+"""(A12 design): U-low (i-D), the dispersion-only arm. Training data only (pool manifests and the A11 T-1 item
 plans; no pixels, no model, no label file written).
 
-Item phase of (i-D) (7.26a 1): phi_D = wrap(phi_k - mu_b) to (-180, 180] deg, where phi_k is the item's (i-R) phase
+Item phase of (i-D): phi_D = wrap(phi_k - mu_b) to (-180, 180] deg, where phi_k is the item's (i-R) phase
 (cache/a11/plan/item_plan_UBFC_B1_<b>.csv, phi_iR_deg = wrap(360 c), c = (tau_k - 2)(h* - h0_k) / 1800, key [20261162, 2])
 and mu_b the circular mean of the (i-R) phases of the item's 5-bpm target bin, same list. Label shift d (r - 1) +
 phi_D T0 / 360 source frames (UBFC: d = 1, T0 = 1800 / h0). Hence every bin of (i-D) has circular mean 0 and the

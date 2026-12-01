@@ -1,4 +1,4 @@
-"""Brief 02 6.43 라: (i-pc-g80) PhysNet items: the (i-pc) arm with the (ii-pc-g80) target mapping (CPU).
+"""(i-pc-g80) PhysNet items: the (i-pc) arm with the (ii-pc-g80) target mapping (CPU).
 
 (i-pc) = the archived PhysNet (i) item (src/st9g/pool_worker.py arm i: shifted_start source positions, frame interpolation
 with stochastic rounding rng [20261137, rounding_h], PhysNet HC view, DiffNormalized input) with the label read at the

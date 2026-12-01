@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8 (7.13 1): stored-output analyses on the predictions that existed when A9 was committed. Shared loaders.
+"""Stored-output analyses on the predictions that existed when A9 was committed. Shared loaders.
 
 No inference and no re-inference; CPU, one thread (OMP/BLAS 1), run with nice 19 so that the pool generators keep the CPU.
 VIPL-HR: the readouts of stage (c2) (every key of stages (b1) and (b2), read by eval5/vipl_c.py), the stage (a) references,

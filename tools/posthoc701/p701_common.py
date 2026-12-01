@@ -1,8 +1,8 @@
-"""Brief 02 7.01: post-hoc analyses on existing outputs only (no training, no inference, no re-inference; CPU, one thread).
+"""Post-hoc analyses on existing outputs only (no training, no inference, no re-inference; CPU, one thread).
 
 Shared loaders. Test data: the saved stage-2 predictions, step-(b) readouts and stage-1 references of the test run step (c)
 (cache/test). Development data: the guarded predictions of rehearsal part 2 (cache/rehearsal/part2), the source of the
-development values of the paper (6.93 나: rehearsal (c) equals the guarded development analysis to the last digit).
+development values of the paper (rehearsal (c) equals the guarded development analysis to the last digit).
 Windows, validity, support, populations and the crossed subject x seed bootstrap (b1/boot.py, B = 10,000, draws
 default_rng(20261110) on the numeric subject order) are those of eval5/stage3_analyze.py, imported unchanged.
 """

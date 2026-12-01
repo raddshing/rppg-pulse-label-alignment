@@ -1,5 +1,5 @@
 """Stage 1 of the Stage-5 evaluation: windows, reference HR, high-HR flag, populations, background flags and bootstrap
-indices (ACCESS_OPS2_BRIEF_02 6.43 마, 6.45 나 4, 6.46 가 5, 6.48 라). No model, no prediction.
+indices. No model, no prediction.
 
 Public version: no seal guard (eval5/stage2_predict.py seal_guard only records the subject-list SHA-256).
 
@@ -7,10 +7,10 @@ MMPD (the October MMPD-B path, st13b/prepare -> st11x.future.mmpd_b_references +
 6ebbc9cd, paths changed): per recording of the input plan, the contact signal ('GT_ppg' of the provider .mat, 30 Hz) in five
 300-sample windows; common HR (HAR, L0) and the reference estimators/classification of src/st4/signals.py, the defect map
 d1-d4 of src/st3/c4.py, the high-frequency ratio T1b_high_freq (threshold 0.10676), and the automatic Q* (defect-free and
-reference class 'agreement'; L0 also |h_L0 - h_HAR| <= one grid step). No PI-confirmation path. The only change to the
+reference class 'agreement'; L0 also |h_L0 - h_HAR| <= one grid step). No author-confirmation path. The only change to the
 October function is that the fixed population check (435 recordings / 22 subjects) is an argument
 (--expected-recordings/--expected-subjects): the rehearsal passes MMPD-A (220 / 11).
-  Background flags (Amendment A2; tools/bg_spectrum.py and tools/b2_flag_robust.py flags(), unchanged rule): per recording
+  Background flags; tools/bg_spectrum.py and tools/b2_flag_robust.py flags, unchanged rule): per recording
   the mean R, G, B outside the PhysNet HC face box of frame 0, Welch spectrum (300/150, nfft 512), unit power in 0.6-3.3 Hz;
   flagged = a local maximum with contrast >= 2 in bins 33-35 or 50-52; no background pixels -> 'no_background'.
 MCD-rPPG (the 1b model-free pass, b1/mcd_meta.py = src/st5c mcd_packets/mcd_align at b81f6c9e6, unchanged): per recording
@@ -21,14 +21,14 @@ least one wide-band (HAR) primary window with reference class agreement and refe
 and >= 100, low = < 100; M7 = subjects with both states confirmed, all primary windows (b1/analyze.py load_mcd).
 Bootstrap indices: st11x.pathways.paired_bootstrap_indices (subjects in numeric order, default_rng(20261110), 10,000 x
 subjects, then 10,000 x seeds), for 3 and 5 seeds, per population.
-Contact signals for the recording-level benchmark score (brief 02 6.46 가 7, 6.54 다): labels/<recording>.npy (float64) on
+Contact signals for the recording-level benchmark score: labels/<recording>.npy (float64) on
 the stage-2 prediction time axis and labels.csv (samples, finite samples, first/last finite index).
   MMPD: GT_ppg of the provider .mat (one sample per video frame), the whole recording.
   MCD-rPPG: recordings with a confirmed frame-to-PPG mapping; the synced contact PPG (ppg_sync column 0) at the meta frame
   times meta[k* : k* + len(sync)] (b1/mcd_windows.py), linearly interpolated to the stage-2 30 Hz input grid
   (uniform_frame_grid of [0, span], span from the meta file as in stage 2); grid points outside the mapped times are NaN.
   --labels-only writes only these files (and labels_hashes.txt) into an existing stage-1 output (MCD: its recordings.csv).
-First-frame face detections (brief 02 6.67 다 4; video only): per recording, the first frame exactly as stage 2 prepares it
+First-frame face detections (video only): per recording, the first frame exactly as stage 2 prepares it
 (MMPD round(video * 255) uint8 frame 0; MCD-rPPG first decoded frame, BGR -> RGB) and the Haar cascade call of the
 rPPG-Toolbox face_detection ('HC': detectMultiScale on the uint8 frame, the toolbox's cascade file) with OpenCV on one thread
 and no GPU visible (stage 2's CPU path);
@@ -60,7 +60,7 @@ import stage2_predict as S2  # noqa: E402  (seal guard, lists, hashes)
 STEP = 30 / 512 * 60  # 3.515625 bpm
 LOW, HIGH = (33, 34, 35), (50, 51, 52)
 VENDOR = None
-FIRST = [None]  # first-frame detection counts of this run (6.67 다 4)
+FIRST = [None]  # first-frame detection counts of this run
 
 
 def vendor_imports(vendor):
@@ -200,11 +200,11 @@ W = None
 
 def bg_init(vendor):
     global W
-    # A4 item 4(a) (brief 02 6.69 가): face detection on one CPU thread in every step. The October view worker
+    # face detection on one CPU thread in every step. The October view worker
     # (src/st9e/view_worker.py, unchanged; it already hides the GPU) inherits this environment: OpenCV 4.5.2 reads
     # OPENCV_FOR_THREADS_NUM=1 as one thread (stage 2 imported here sets 16 for its own workers).
     os.environ['OPENCV_FOR_THREADS_NUM'] = '1'
-    # 6.70 가: OpenCL off; the view worker loads eval5/face_guard/sitecustomize.py at start-up (cv2.ocl.setUseOpenCL(False), one
+    # OpenCL off; the view worker loads eval5/face_guard/sitecustomize.py at start-up (cv2.ocl.setUseOpenCL(False), one
     # thread) and records its state in STAGE5_FACE_GUARD_LOG (set by run_mmpd)
     os.environ['OPENCV_OPENCL_DEVICE'] = 'disabled'
     os.environ['PYTHONPATH'] = os.pathsep.join([str(HERE / 'face_guard')] + [x for x in os.environ.get('PYTHONPATH', '').split(os.pathsep) if x])
@@ -279,7 +279,7 @@ def run_mmpd(args, out):
         plan_bg = []
     else:
         plan_bg = plan
-    log = out / 'face_workers_background.csv'  # 6.70 가: one line per view worker (pid, OpenCL in use, OpenCV threads, ...)
+    log = out / 'face_workers_background.csv'  # one line per view worker (pid, OpenCL in use, OpenCV threads, ...)
     log.write_text('worker_pid,opencl,threads,opencv,cuda_visible_devices,opencv_opencl_device\n')
     os.environ['STAGE5_FACE_GUARD_LOG'] = str(log)
     with ProcessPoolExecutor(max_workers=args.workers, mp_context=mp.get_context('spawn'), initializer=bg_init, initargs=(str(VENDOR),)) as ex:
@@ -308,7 +308,7 @@ def run_mmpd(args, out):
 
 
 def first_frame_job(spec):
-    """Brief 02 6.67 다 4: Haar detections on the first frame of one recording (video only)."""
+    """Haar detections on the first frame of one recording (video only)."""
     dataset, path, rid = spec
     import cv2
     if dataset == 'MMPD':
@@ -320,7 +320,7 @@ def first_frame_job(spec):
         cap.release()
         assert ok, rid
         frame = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
-    cv2.ocl.setUseOpenCL(False)  # 6.70 가
+    cv2.ocl.setUseOpenCL(False)
     n = cv2.getNumThreads()
     cv2.setNumThreads(1)
     try:
@@ -342,7 +342,7 @@ def ff_init(vendor):
     With a GPU visible, OpenCV runs the Haar cascade through OpenCL on the GPU (a GPU context, and possibly other
     detections than stage 2's CPU path); hidden, it uses the CPU path of stage 2."""
     os.environ['CUDA_VISIBLE_DEVICES'] = ''
-    os.environ['OPENCV_OPENCL_DEVICE'] = 'disabled'  # 6.70 가 (with cv2.ocl.setUseOpenCL(False) in the job)
+    os.environ['OPENCV_OPENCL_DEVICE'] = 'disabled'  # (with cv2.ocl.setUseOpenCL(False) in the job)
     vendor_imports(vendor)
 
 

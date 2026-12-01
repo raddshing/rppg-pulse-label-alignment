@@ -1,4 +1,4 @@
-"""Instruction05B paths, immutable-input checks and scoped phase records."""
+"""Paths, immutable-input checks and scoped phase records."""
 import csv
 import datetime as dt
 import fcntl

@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8f (7.13 1): subject-weighted MAE on the three test sets.
+"""Subject-weighted MAE on the three test sets.
 
 Test sets and windows: MMPD-B (Q* windows) and the MCD-rPPG test half (draft-rule windows) of the test step (c) primary
 analysis (tools/posthoc701/p701_common.load, eval5/stage3_analyze.py, wide band HAR, primary variants), and the VIPL-HR primary

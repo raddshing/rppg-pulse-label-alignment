@@ -1,4 +1,4 @@
-"""Registered evaluation on VIPL-HR (amendment A7): stages (c1) and (c2), the analyses.
+"""Evaluation on VIPL-HR: stages (c1) and (c2), the analyses.
 
 Stage (c1) (--part primary, --stage-b the primary predictions of stage (b1)): every analysis of the primary checkpoints.
 Stage (c2) (--part remaining, --stage-b the outputs of (b1) and (b2)): the analyses of the secondary checkpoints, which use
@@ -13,15 +13,15 @@ default_rng(20261110) on the numeric subject order; contrast rows, grades T1-T4,
   - defects: load failures of stage (b), and a key not valid on more than half of the windows; support = windows valid for
     every non-defective primary-set confirmatory key (the 45 checkpoints, primary variants).
   - populations: 'primary' (source1 and source3; verified windows, i.e. no signal defect and the three estimates agree;
-    windows with an interval > 200 ms excluded), 'primary_with_gaps' (sensitivity, item 4), 'primary_gtHR' (sensitivity,
-    item 5: the gt_HR mean replaces the reference), 'secondary' (source2); high = reference >= 100, low = < 100.
-  - item 10: C1-C4 graded on the primary set (MAE_high and the low-HR grade of each contrast); everything else values only.
+    windows with an interval > 200 ms excluded), 'primary_with_gaps' (sensitivity), 'primary_gtHR' (sensitivity,
+    the gt_HR mean replaces the reference), 'secondary' (source2); high = reference >= 100, low = < 100.
+  -: C1-C4 graded on the primary set (MAE_high and the low-HR grade of each contrast); everything else values only.
     Summary: the number k of backbones with C1 in T1.
-  - item 9: within-subject change from v1 (rest) to v7 (after exercise) per subject and device with both recordings
+  -: within-subject change from v1 (rest) to v7 (after exercise) per subject and device with both recordings
     (additional recordings excluded), on the windows of the primary analysis: per run and (subject, device) the change of
     the mean reference and of the mean prediction; MAE, slope and CCC of the change (boot.m7) per arm, and C1-C4 on them;
     crossed bootstrap over subjects and seeds (as for the within-person change on MCD-rPPG).
-  - secondary checkpoints: the exploratory arms of the 2026-11-15 entry with the test run's secondary contrasts; the arms of
+  - secondary checkpoints: the exploratory arms with the test run's secondary contrasts; the arms of
     later settings (arm suffix, e.g. '-std', '-mcc', '-std-mcc') and the confirmatory arms with other seeds are grouped by
     suffix and seed set; per group the C1-C4 analogues, (ii-pc) - (i-simple) and (ii-lag) - (ii-pc). All values only.
 Outputs (--out/VIPL/): readouts.csv.gz, defects.csv, support.csv, analysis_hashes.txt, run.json, and
@@ -255,7 +255,7 @@ def secondary_checkpoints(prim, pw, b, out):
             r['grade'] = ''
             sc.append(r)
     S3.SEEDS = CONF_SEEDS
-    # exploratory arms of the 2026-11-15 entry (A4 manifest, confirmatory seeds): the test run's secondary contrasts
+    # exploratory arms (exploratory manifest, confirmatory seeds): the test run's secondary contrasts
     z = prim[prim.seed.isin(CONF_SEEDS) & prim.layer.eq('HAR') & prim.population.eq('primary')]
     for r in S3.contrast_rows(z, [('', a, c, 'values only') for a, c, k in S3.SECONDARY], b, 'exploratory_arms'):
         r['grade'] = ''

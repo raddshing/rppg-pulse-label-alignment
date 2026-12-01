@@ -1,4 +1,4 @@
-"""Brief 02 7.01 나: contrasts by motion condition on MMPD-B (post hoc; saved test step (c) outputs only).
+"""Contrasts by motion condition on MMPD-B (post hoc; saved test step (c) outputs only).
 
 Labels and cells: the supplementary S18 subgroup analysis (eval5/stage3_analyze.py mmpd_labels and subgroup_rows,
 unchanged): the MMPDLoader motion label of the original data (activity: Stationary, Rotation, Talking, Walking) from the

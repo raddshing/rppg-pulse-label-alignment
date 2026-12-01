@@ -1,8 +1,8 @@
-"""7.09b E1: UBFC-rPPG editing pools (ii), (ii-pc), (ii-lag), from cache/ubfc709/plan/<backbone>_items.csv.
+"""E1: UBFC-rPPG editing pools (ii), (ii-pc), (ii-lag), from cache/ubfc709/plan/<backbone>_items.csv.
 
 The per-item path of train/gen_pool.py (job), with UBFC inputs: frames and contact PPG as train/gen_ubfc.py (frame units,
 fs = 30); face masks, notch, calibration in the PhysNet view, ED2W-S edit, stochastic rounding, label raw_target_label,
-uint8 storage with context statistics (train/u8_store.pack). Corpus values (7.09b 가-1): direction v of UBFC (October
+uint8 storage with context statistics (train/u8_store.pack). Corpus values: direction v of UBFC (October
 outputs/st31u_direction.csv, 59 UBFC windows); tau = the October UBFC delay-rule value of the recording; (ii) injects
 +g*(t - tau), (ii-pc) -g*(t - 1) (s = -1, d = 1), (ii-lag) -g*(t - tau - T*/2). The amplitude A is computed from
 g*(t - tau) in every mode, as in gen_pool. Rounding generator of item h: default_rng([20261159, j, h]), fresh per mode.
@@ -27,8 +27,8 @@ import editor_pc as E  # noqa: E402
 np = GU.np
 u8_store = GU.u8_store
 D_UBFC, S_UBFC = 1, -1
-import json  # 7.19
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.19: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 DIRECTION = str(Path(CFG['october_project']) / 'outputs' / 'st31u_direction.csv')
 ARM = {'original': '(ii)', 'polarity_ubfc': '(ii-pc)', 'lag_shift': '(ii-lag)'}
 

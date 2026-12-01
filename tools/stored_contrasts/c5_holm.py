@@ -1,4 +1,4 @@
-"""OPS2 7.22 C.5 (stored predictions only; post hoc after the fifth internal review, no tiers): Holm correction over the 24
+"""(stored predictions only; no tiers): Holm correction over the 24
 confirmatory contrasts C1-C4 x PhysNet, RhythmFormer, FactorizePhys (matched) x MMPD-B (Q*) and MCD-rPPG test half, high-HR MAE.
 
 Bootstrap replicates were not stored by the test run (only point and percentile interval). They are recomputed with the same

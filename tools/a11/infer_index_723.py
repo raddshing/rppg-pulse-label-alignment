@@ -1,4 +1,4 @@
-"""OPS2 7.23 7 (A11 items 5 and 6): manifest and checkpoint index of the A11 T-1 checkpoints of one group, for guarded
+"""Manifest and checkpoint index of the A11 T-1 checkpoints of one group, for guarded
 inference. Groups (cache/train723/T1_<corpus>_<backbone>_<arm>_s<seed>):
   T1U_<backbone>  UBFC-rPPG (B1 pools): (i-R) and (i-M), seeds 20261131-33 and 20261148-50; (i-pc), seeds 20261148-50 (15);
                   arm names '(i-R-b1low)', '(i-M-b1low)', '(i-pc-b1low)' (the last as the A10 (i-pc) of seeds 20261131-33).
@@ -9,7 +9,7 @@ Usage: infer_index_723.py GROUP OUT_DIR   (GROUP: T1U_<b>, T1P_<b> or T1_<b>; b:
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # 7.23f: published in tools/a11/; infer_index_709.py is in tools/
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # published in tools/a11/; infer_index_709.py is in tools/
 import infer_index_709 as T  # noqa: E402
 
 C = Path(__file__).resolve().parents[2] / 'cache' / 'train723'

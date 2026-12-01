@@ -1,4 +1,4 @@
-"""OPS2 7.23: the T-1 training manifests read through the training loader's item path (CPU, no model).
+"""The T-1 training manifests read through the training loader's item path (CPU, no model).
 For every row: the loader label (train/u8_store.U8Tensors.__getitem__ branches: ops2_view_path -> item_input; ops2_label_path ->
 stored (i) input and the new label file) has the manifest's ops2_label_sha256; for the first 20 rows also the model input has
 the row's ops2_input_sha256 (that of the (i-pc) item, whose clip it shares) or, for PURE first-pool PhysNet/RhythmFormer,

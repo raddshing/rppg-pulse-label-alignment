@@ -1,8 +1,8 @@
-"""Brief 02 6.45 나 3: presented label HR distribution of RhythmFormer (0B) (no training), beside (ii-pc) and (ii-pc-g80).
+"""Presented label HR distribution of RhythmFormer (0B) (no training), beside (ii-pc) and (ii-pc-g80).
 
 (0B): the exposure records of the three October runs (main project outputs/st30t_st30t_RhythmFormer_PURE_0B_s*_label_exposures
 .csv, read only): label HR of every presented sample after the author augmentation (common HR rule on the chunk label).
-(ii-pc): the OPS2 training exposure records (cache/train/<B>_ii-pc_s*/exposures.csv): original chunks with their reference
+(ii-pc): the training exposure records (cache/train/<B>_ii-pc_s*/exposures.csv): original chunks with their reference
 HR, pool items with their nominal target HR; RhythmFormer and PhysNet (and matched FactorizePhys).
 (ii-pc-g80): the same (ii-pc) exposure sequence with the pool items' targets mapped by the (ii-pc-g80) rule
 (h* < 100 -> 70 + (h* - 70)/3); the arm uses the same order, seed and draws as (ii-pc), so this is the sequence it is shown
@@ -17,8 +17,8 @@ import numpy as np
 import pandas as pd
 
 WORK = Path(__file__).resolve().parents[1]
-import json  # 7.08
-CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # 7.08: machine paths, see config/paths.example.json
+import json
+CFG = json.loads((Path(__file__).resolve().parents[1] / 'config' / 'paths.json').read_text())  # machine paths, see config/paths.example.json
 MAIN_OUT = Path(CFG['october_project']) / 'outputs'  # read-only
 SEEDS = (20261131, 20261132, 20261133)
 GRID = 3.515625

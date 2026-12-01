@@ -1,4 +1,4 @@
-"""OPS2 7.26a 3a: MCD-rPPG ECG files of the MCD-dev recordings (read only; db.csv rows of non-dev subjects dropped before use).
+"""MCD-rPPG ECG files of the MCD-dev recordings (read only; db.csv rows of non-dev subjects dropped before use).
 Per dev recording (front FullHD webcam rows of the main project's split): ECG file present, JSON parse (first object and any
 trailing data), sampling frequency, samples, leads, finite values, time vector (dataX). Aggregates only.
 Writes outputs/726a/mcd_ecg_files.csv (one row per count) and prints it. Usage: python3 -B mcd_ecg_scan.py"""

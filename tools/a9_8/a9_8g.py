@@ -1,4 +1,4 @@
-"""OPS2 A9 item 8g (7.13 1, first): VIPL-HR arm-level values of every checkpoint evaluated on it when A9 was committed
+"""VIPL-HR arm-level values of every checkpoint evaluated on it when A9 was committed
 (stages (b1), (b2): 178 checkpoints, seeds 20261131-20261133), and an oracle constant predictor.
 
 Windows: the primary analysis of eval5/vipl_c.py (primary set, wide band HAR, primary variants, verified windows without

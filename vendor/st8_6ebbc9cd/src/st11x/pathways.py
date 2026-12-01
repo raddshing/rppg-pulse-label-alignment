@@ -1,7 +1,7 @@
-"""Fixed instruction06 pathways. This module performs no source discovery/inference.
+"""Fixed pathways. This module performs no source discovery/inference.
 
 Pure array functions are testable now. Dataset execution requires the future
-explicit PI instruction06 receipt and a committed reference/population manifest.
+explicit instruction and a committed reference/population manifest.
 """
 from fractions import Fraction
 import numpy as np
@@ -69,7 +69,7 @@ def complete_windows(grid,start_times):
 
 
 def mmpd_b_membership(defect,reference_class,h_har,h_l0):
-    """Automatic-only B Qstar; no PI-confirmation branch or access here."""
+    """Automatic-only B Qstar; no author-confirmation branch or access here."""
     wide=not bool(defect) and reference_class=='agreement'
     narrow=wide and np.isfinite([h_har,h_l0]).all() and abs(h_l0-h_har)<=GRID
     return dict(Qstar_HAR=bool(wide),Qstar_L0=bool(narrow),PI_confirmation_path=False)
